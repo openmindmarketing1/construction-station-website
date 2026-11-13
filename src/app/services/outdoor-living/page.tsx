@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import ServiceHero from "@/components/ServiceHero";
 import ProcessSteps from "@/components/ProcessSteps";
 import FAQAccordion from "@/components/FAQAccordion";
 import JsonLd from "@/components/JsonLd";
+import DesignConcepts from "@/components/DesignConcepts";
 import { CS } from "@/lib/constants";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
 
@@ -20,8 +20,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services/outdoor-living" },
 };
 
-const GALLERY = [
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/v3/outdoor-living-v3.jpg", alt: "California backyard with alumawood patio cover, outdoor kitchen, and drought-resistant landscaping" },
+// AI-generated renderings (Ideogram): shown only under DesignConcepts, never as built work.
+const CONCEPTS = [
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/v3/outdoor-living-v3.jpg", alt: "AI-generated rendering of a backyard with a patio cover and outdoor kitchen (design concept)" },
 ];
 
 const STEPS = [
@@ -225,41 +226,7 @@ export default function OutdoorLivingPage() {
       </article>
 
       {/* Gallery */}
-      <section className="bg-cream py-20 lg:py-24">
-        <div className="max-w-7xl mx-auto px-5 lg:px-10">
-          <div className="text-center mb-12">
-            <div className="flex items-center justify-center gap-3 mb-4">
-              <span className="w-10 h-px bg-gold" />
-              <span className="text-gold text-xs uppercase tracking-[0.4em]">
-                Recent Outdoor Builds
-              </span>
-              <span className="w-10 h-px bg-gold" />
-            </div>
-            <h2 className="font-display text-navy text-4xl md:text-5xl leading-[1]">
-              Backyards that{" "}
-              <span className="italic text-gold">earn their keep</span>.
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {GALLERY.map((img, i) => (
-              <div
-                key={img.src}
-                className={`relative overflow-hidden ${
-                  i === 0 ? "md:col-span-2 md:row-span-2 aspect-[4/3]" : "aspect-[4/3]"
-                }`}
-              >
-                <Image
-                  src={img.src}
-                  alt={img.alt}
-                  fill
-                  className="object-cover transition-transform duration-700 hover:scale-105"
-                  sizes={i === 0 ? "(max-width: 768px) 100vw, 66vw" : "(max-width: 768px) 100vw, 33vw"}
-                />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <DesignConcepts title="Outdoor living design ideas" images={CONCEPTS} />
 
       <ProcessSteps steps={STEPS} />
       <FAQAccordion faqs={FAQS} />

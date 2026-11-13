@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ServiceHero from "@/components/ServiceHero";
-import ServiceGallery from "@/components/ServiceGallery";
 import ProcessSteps from "@/components/ProcessSteps";
 import FAQAccordion from "@/components/FAQAccordion";
 import CtaSection from "@/components/CtaSection";
 import ServiceCityLinksStrip from "@/components/ServiceCityLinksStrip";
 import JsonLd from "@/components/JsonLd";
+import DesignConcepts from "@/components/DesignConcepts";
 import { BUSINESS_REF } from "@/lib/business-schema";
 import { PRICES, PRICE_NOTE } from "@/lib/prices";
 
@@ -17,12 +17,13 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services/bathroom-remodeling" },
 };
 
-const GALLERY = [
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-master-luxury-v3.jpg", alt: "Luxury master bathroom remodel with freestanding tub" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-modern-v3.jpg", alt: "Modern bathroom remodel with floating vanity" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-walkin-shower-v3.jpg", alt: "Custom walk-in shower with curbless entry and tile work" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-vanity-detail-v3.jpg", alt: "Double vanity detail with quartz countertop and custom mirrors" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-small-transformation-v3.jpg", alt: "Small bathroom transformation — Inland Empire remodel" },
+// AI-generated renderings (Ideogram): shown only under DesignConcepts, never as built work.
+const CONCEPTS = [
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-master-luxury-v3.jpg", alt: "AI-generated rendering of a primary bathroom with a freestanding tub (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-modern-v3.jpg", alt: "AI-generated rendering of a modern bathroom with a floating vanity (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-walkin-shower-v3.jpg", alt: "AI-generated rendering of a curbless walk-in shower (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-vanity-detail-v3.jpg", alt: "AI-generated rendering of a double vanity with a quartz countertop (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-small-transformation-v3.jpg", alt: "AI-generated rendering of a small remodeled bathroom (design concept)" },
 ];
 
 const STEPS = [
@@ -231,21 +232,7 @@ export default function BathroomRemodelingPage() {
       </article>
 
       {/* Gallery */}
-      <section className="bg-cream py-20 lg:py-24">
-        <div className="max-w-7xl mx-auto px-5 lg:px-10">
-          <div className="text-center mb-12">
-            <div className="flex items-center justify-center gap-3 mb-4">
-              <span className="w-10 h-px bg-gold" />
-              <span className="text-gold text-xs uppercase tracking-[0.4em]">Our Work</span>
-              <span className="w-10 h-px bg-gold" />
-            </div>
-            <h2 className="font-display text-navy text-4xl md:text-5xl leading-[1]">
-              Real bathrooms, <span className="italic text-gold">real homes</span>.
-            </h2>
-          </div>
-          <ServiceGallery images={GALLERY} />
-        </div>
-      </section>
+      <DesignConcepts title="Bathroom design ideas" images={CONCEPTS} />
 
       <ProcessSteps steps={STEPS} />
       <FAQAccordion faqs={FAQS} />

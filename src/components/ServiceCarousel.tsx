@@ -16,7 +16,7 @@ const SERVICES = [
     cta: "Get Free Design",
     href: "/services/kitchen-remodeling",
     image:
-      "https://www.openmindmarketing.ai/images/kitchen/kitchen-hero-main.jpg",
+      "/images/projects/adu-real/adu-kitchen-full.jpg",
   },
   {
     name: "Bathroom Remodeling",
@@ -32,7 +32,7 @@ const SERVICES = [
     cta: "Free ADU Consult",
     href: "/services/adu",
     image:
-      "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-detached-day-v3.jpg",
+      "/images/projects/adu-real/adu-kitchen-living.jpg",
   },
   {
     name: "Room Additions",

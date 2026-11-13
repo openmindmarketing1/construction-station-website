@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import ProcessSteps from "@/components/ProcessSteps";
 import ServiceGallery from "@/components/ServiceGallery";
+import DesignConcepts from "@/components/DesignConcepts";
 import FAQAccordion from "@/components/FAQAccordion";
 import JsonLd from "@/components/JsonLd";
 import { CS } from "@/lib/constants";
@@ -42,13 +43,24 @@ const ADU_TYPES = [
   },
 ];
 
+// Real Construction Station ADU job only (owner-confirmed 2026-11-12; metadata stripped).
 const GALLERY = [
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-detached-day-v3.jpg", alt: "Detached ADU completed in California backyard — daytime" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-garage-conversion-v3.jpg", alt: "Garage conversion to ADU — Inland Empire" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-interior-living-v3.jpg", alt: "ADU interior living space — modern finishes" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-detached-evening-v3.jpg", alt: "Detached ADU at evening — exterior lighting" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-under-construction-v3.jpg", alt: "ADU under construction — framing stage" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-aerial-view-v3.jpg", alt: "Aerial view of completed ADU on California property" },
+  { src: "/images/projects/adu-real/adu-kitchen-living.jpg", alt: "Kitchen and living room in a finished Construction Station ADU" },
+  { src: "/images/projects/adu-real/adu-exterior-door.jpg", alt: "Entry door of a finished Construction Station ADU" },
+  { src: "/images/projects/adu-real/adu-kitchen-island.jpg", alt: "Quartz kitchen island in a finished Construction Station ADU" },
+  { src: "/images/projects/adu-real/adu-open-plan.jpg", alt: "Open-plan kitchen and living area in a finished Construction Station ADU" },
+  { src: "/images/projects/adu-real/adu-hallway.jpg", alt: "Arched hallway in a finished Construction Station ADU" },
+  { src: "/images/projects/adu-real/adu-kitchen-corner.jpg", alt: "Oak shaker cabinets in a finished Construction Station ADU kitchen" },
+];
+
+// AI-generated renderings (Ideogram). Shown only under DesignConcepts, never as built work.
+const CONCEPTS = [
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-detached-day-v3.jpg", alt: "AI-generated rendering of a detached backyard ADU (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-garage-conversion-v3.jpg", alt: "AI-generated rendering of a garage-conversion ADU (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-interior-living-v3.jpg", alt: "AI-generated rendering of an ADU living space (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-detached-evening-v3.jpg", alt: "AI-generated rendering of a detached ADU at evening (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-under-construction-v3.jpg", alt: "AI-generated rendering of ADU framing (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-aerial-view-v3.jpg", alt: "AI-generated aerial rendering of a backyard ADU (design concept)" },
 ];
 
 const PROJECTS = [
@@ -400,6 +412,8 @@ export default function ADUPage() {
           <ServiceGallery images={GALLERY} />
         </div>
       </section>
+
+      <DesignConcepts title="ADU design ideas" images={CONCEPTS} />
 
       {/* ADU Types */}
       <section className="bg-cream py-20 lg:py-24">

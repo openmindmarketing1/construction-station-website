@@ -47,22 +47,23 @@ const SITE_URL =
 
 // Deliberately mixed across trades — the whole point of this page is that
 // Construction Station is not a one-room contractor.
+// Real Construction Station work only. AI renderings never go in this gallery.
 const GALLERY = [
   {
-    src: "https://www.openmindmarketing.ai/images/kitchen/kitchen-hero-main.jpg",
-    alt: "Kitchen remodel completed by Construction Station in the Inland Empire",
+    src: "/images/projects/adu-real/adu-kitchen-full.jpg",
+    alt: "Kitchen built by Construction Station in an Inland Empire ADU",
   },
   {
-    src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Bathroom%20Images/v3/bathroom-master-luxury-v3.jpg",
-    alt: "Luxury master bathroom with a freestanding soaking tub and marble finishes",
+    src: "/images/projects/adu-real/adu-kitchen-living.jpg",
+    alt: "Kitchen and living room in a finished Construction Station ADU",
   },
   {
-    src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/ADU%20Images/v3/adu-detached-day-v3.jpg",
-    alt: "Detached accessory dwelling unit built in a backyard",
+    src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/real/room-addition-completed.jpg",
+    alt: "Completed two-story room addition by Construction Station",
   },
   {
-    src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-open-concept-v3.jpg",
-    alt: "Open-concept kitchen transformation with a large island",
+    src: "/images/projects/adu-real/adu-open-plan.jpg",
+    alt: "Open-plan kitchen and living area in a finished Construction Station ADU",
   },
 ];
 

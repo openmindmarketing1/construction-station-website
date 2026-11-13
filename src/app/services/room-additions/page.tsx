@@ -6,6 +6,7 @@ import ProcessSteps from "@/components/ProcessSteps";
 import FAQAccordion from "@/components/FAQAccordion";
 import ServiceCityLinksStrip from "@/components/ServiceCityLinksStrip";
 import JsonLd from "@/components/JsonLd";
+import DesignConcepts from "@/components/DesignConcepts";
 import { CS } from "@/lib/constants";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
 import { PER_SQ_FT_DRIVERS, PRICES, PRICE_NOTE } from "@/lib/prices";
@@ -17,11 +18,16 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services/room-additions" },
 };
 
+// Real Construction Station work only. AI renderings go in CONCEPTS.
 const GALLERY = [
   { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/real/room-addition-completed.jpg", alt: "Completed two-story room addition with pool — Inland Empire" },
   { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/real/room-addition-framing.jpg", alt: "Room addition framing stage with crew on site" },
   { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/real/room-addition-scaffolding.jpg", alt: "Room addition scaffolding during construction" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/v3/room-addition-v3.jpg", alt: "Professional room addition rendering — Construction Station" },
+];
+
+// AI-generated renderings (Ideogram): shown only under DesignConcepts, never as built work.
+const CONCEPTS = [
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/v3/room-addition-v3.jpg", alt: "AI-generated rendering of a home with a room addition (design concept)" },
 ];
 
 const STEPS = [
@@ -226,6 +232,8 @@ export default function RoomAdditionsPage() {
           <ServiceGallery images={GALLERY} />
         </div>
       </section>
+
+      <DesignConcepts title="Room addition design ideas" images={CONCEPTS} />
 
       <ProcessSteps steps={STEPS} />
       <FAQAccordion faqs={FAQS} />

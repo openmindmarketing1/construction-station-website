@@ -7,6 +7,7 @@ import ProcessSteps from "@/components/ProcessSteps";
 import FAQAccordion from "@/components/FAQAccordion";
 import CtaSection from "@/components/CtaSection";
 import JsonLd from "@/components/JsonLd";
+import DesignConcepts from "@/components/DesignConcepts";
 import { CS } from "@/lib/constants";
 import { BUSINESS_REF } from "@/lib/business-schema";
 
@@ -17,10 +18,15 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services/commercial" },
 };
 
+// Real Construction Station work only. AI renderings go in CONCEPTS.
 const GALLERY = [
   { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/real/commercial-concrete-1.jpg", alt: "Commercial concrete work — rebar detail" },
   { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/real/commercial-concrete-2.jpg", alt: "Commercial construction — wide shot rebar and foundation" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/v3/commercial-construction-v3.jpg", alt: "Modern commercial office interior remodel — Southern California" },
+];
+
+// AI-generated renderings (Ideogram): shown only under DesignConcepts, never as built work.
+const CONCEPTS = [
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/v3/commercial-construction-v3.jpg", alt: "AI-generated rendering of a modern commercial office interior (design concept)" },
 ];
 
 const STEPS = [
@@ -514,6 +520,8 @@ export default function CommercialPage() {
           <ServiceGallery images={GALLERY} />
         </div>
       </section>
+
+      <DesignConcepts title="Commercial design ideas" images={CONCEPTS} />
 
       <ProcessSteps steps={STEPS} />
 

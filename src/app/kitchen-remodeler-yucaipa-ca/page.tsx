@@ -8,6 +8,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import CalendlyEmbed from "@/components/CalendlyEmbed";
 import KitchenQuickForm from "@/components/KitchenQuickForm";
 import JsonLd from "@/components/JsonLd";
+import DesignConcepts from "@/components/DesignConcepts";
 import { CS } from "@/lib/constants";
 import { CALLBACK_PROMISE_SHORT, MISSED_CALL_LINE } from "@/lib/callback-promise";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
@@ -26,18 +27,23 @@ export const metadata: Metadata = {
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://constructionstation.com";
 
+// Real Construction Station work only. AI renderings go in CONCEPTS.
 const GALLERY = [
   {
-    src: "https://www.openmindmarketing.ai/images/kitchen/kitchen-hero-main.jpg",
-    alt: "Kitchen remodel completed by Construction Station in Yucaipa CA",
+    src: "/images/projects/adu-real/adu-kitchen-full.jpg",
+    alt: "Kitchen built by Construction Station in an Inland Empire ADU",
   },
+];
+
+// AI-generated renderings (Ideogram): shown only under DesignConcepts, never as built work.
+const CONCEPTS = [
   {
     src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-modern-v3.jpg",
-    alt: "Modern Yucaipa kitchen remodel with shaker cabinets and quartz island",
+    alt: "AI-generated rendering of a modern kitchen with shaker cabinets and a quartz island (design concept)",
   },
   {
     src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-open-concept-v3.jpg",
-    alt: "Open-concept kitchen transformation — Yucaipa CA",
+    alt: "AI-generated rendering of an open-concept kitchen with a large island (design concept)",
   },
 ];
 
@@ -361,6 +367,8 @@ export default function KitchenRemodelerYucaipaPage() {
           </div>
         </div>
       </section>
+
+      <DesignConcepts title="Kitchen design ideas" images={CONCEPTS} />
 
       {/* 5. Before / After Project Examples */}
       <section className="bg-white py-20 lg:py-24">

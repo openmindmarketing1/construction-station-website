@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ServiceHero from "@/components/ServiceHero";
-import ServiceGallery from "@/components/ServiceGallery";
 import ProcessSteps from "@/components/ProcessSteps";
 import FAQAccordion from "@/components/FAQAccordion";
 import JsonLd from "@/components/JsonLd";
+import DesignConcepts from "@/components/DesignConcepts";
 import { CS } from "@/lib/constants";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
 import { PRICES, PRICE_NOTE } from "@/lib/prices";
@@ -16,8 +16,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services/windows-and-doors" },
 };
 
-const GALLERY = [
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/v3/windows-doors-v3.jpg", alt: "Modern window and door replacement — black frame windows on California craftsman home" },
+// AI-generated renderings (Ideogram): shown only under DesignConcepts, never as built work.
+const CONCEPTS = [
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/v3/windows-doors-v3.jpg", alt: "AI-generated rendering of black-frame windows on a craftsman home (design concept)" },
 ];
 
 const STEPS = [
@@ -208,24 +209,7 @@ export default function WindowsAndDoorsPage() {
       </article>
 
       {/* Gallery */}
-      <section className="bg-cream py-20 lg:py-24">
-        <div className="max-w-7xl mx-auto px-5 lg:px-10">
-          <div className="text-center mb-12">
-            <div className="flex items-center justify-center gap-3 mb-4">
-              <span className="w-10 h-px bg-gold" />
-              <span className="text-gold text-xs uppercase tracking-[0.4em]">
-                Recent Installations
-              </span>
-              <span className="w-10 h-px bg-gold" />
-            </div>
-            <h2 className="font-display text-navy text-4xl md:text-5xl leading-[1]">
-              Built for{" "}
-              <span className="italic text-gold">desert sun</span>.
-            </h2>
-          </div>
-          <ServiceGallery images={GALLERY} />
-        </div>
-      </section>
+      <DesignConcepts title="Window and door design ideas" images={CONCEPTS} />
 
       <ProcessSteps steps={STEPS} />
       <FAQAccordion faqs={FAQS} />

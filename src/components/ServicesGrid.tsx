@@ -219,7 +219,7 @@ export default function ServicesGrid() {
           >
             <Image
               src="https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Service%20Images/v3/flooring-v3.jpg"
-              alt="Residential flooring installation in Yucaipa, CA — luxury vinyl plank open-concept living room"
+              alt="AI-generated illustration of an open living room with vinyl plank flooring"
               fill
               className="object-cover transition-transform duration-700 group-hover:scale-105"
               sizes="100vw"

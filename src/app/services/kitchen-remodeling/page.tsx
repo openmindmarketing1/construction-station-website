@@ -10,6 +10,7 @@ import CalendlyEmbed from "@/components/CalendlyEmbed";
 import KitchenQuickForm from "@/components/KitchenQuickForm";
 import ServiceCityLinksStrip from "@/components/ServiceCityLinksStrip";
 import JsonLd from "@/components/JsonLd";
+import DesignConcepts from "@/components/DesignConcepts";
 import { CS } from "@/lib/constants";
 import { CALLBACK_PROMISE_SHORT, MISSED_CALL_LINE } from "@/lib/callback-promise";
 import { BUSINESS_REF } from "@/lib/business-schema";
@@ -31,13 +32,18 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services/kitchen-remodeling" },
 };
 
+// Real Construction Station work only. AI renderings go in CONCEPTS.
 const GALLERY = [
-  { src: "https://www.openmindmarketing.ai/images/kitchen/kitchen-hero-main.jpg", alt: "Kitchen remodel completed by Construction Station — Inland Empire" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-modern-v3.jpg", alt: "Modern kitchen remodel with quartz countertops and shaker cabinets" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-luxury-v3.jpg", alt: "Luxury kitchen remodel with custom cabinetry and stone counters" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-open-concept-v3.jpg", alt: "Open concept kitchen transformation with large island" },
-  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-transformation-v3.jpg", alt: "Full kitchen transformation in the Inland Empire" },
+  { src: "/images/projects/adu-real/adu-kitchen-full.jpg", alt: "Kitchen built by Construction Station in an Inland Empire ADU" },
   { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/1/Design%20Renderings/1779330560547-Gerson_Kitchen_3__1_.jpg", alt: "3D kitchen design rendering by Construction Station" },
+];
+
+// AI-generated renderings (Ideogram): shown only under DesignConcepts, never as built work.
+const CONCEPTS = [
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-modern-v3.jpg", alt: "AI-generated rendering of a modern kitchen with shaker cabinets and a quartz island (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-luxury-v3.jpg", alt: "AI-generated rendering of a kitchen with custom cabinetry and stone counters (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-open-concept-v3.jpg", alt: "AI-generated rendering of an open-concept kitchen with a large island (design concept)" },
+  { src: "https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/business-1/Kitchen%20Images/v3/kitchen-transformation-v3.jpg", alt: "AI-generated rendering of a remodeled kitchen (design concept)" },
 ];
 
 const STEPS = [
@@ -191,6 +197,8 @@ export default function KitchenRemodelingPage() {
           <ServiceGallery images={GALLERY} />
         </div>
       </section>
+
+      <DesignConcepts title="Kitchen design ideas" images={CONCEPTS} />
 
       {/* 3. Lead magnet — lowest commitment */}
       <section className="bg-cream py-16 lg:py-20">
