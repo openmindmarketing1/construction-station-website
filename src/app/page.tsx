@@ -85,7 +85,7 @@ export default async function Home() {
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10">
             <h2 className="font-display text-white text-4xl md:text-5xl lg:text-6xl leading-[1.05] max-w-2xl">
               A Junior ADU in Redlands —{" "}
-              <span className="italic text-gold">in progress now.</span>
+              <span className="italic text-gold">completed July 2026.</span>
             </h2>
             <Link
               href="/projects"
@@ -101,7 +101,7 @@ export default async function Home() {
                 ["Type", "Junior ADU (JADU)"],
                 ["Size", "465 sq ft"],
                 ["Budget", "~$200K all-in"],
-                ["Status", "In Progress"],
+                ["Status", "Completed July 2026"],
               ].map(([k, v]) => (
                 <div
                   key={k}

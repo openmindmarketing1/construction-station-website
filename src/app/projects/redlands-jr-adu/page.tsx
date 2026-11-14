@@ -30,7 +30,7 @@ const articleSchema = {
     "A 465 sq ft Junior ADU in Redlands, CA — new construction incorporating two existing home walls to control cost. $200K all-in budget met.",
   url: `${SITE_URL}/projects/redlands-jr-adu`,
   datePublished: "2026-06-15",
-  dateModified: "2026-06-15",
+  dateModified: "2026-11-13",
   author: BUSINESS_REF,
   publisher: BUSINESS_REF,
   about: {
@@ -59,7 +59,7 @@ const SECTIONS = [
   {
     label: "The Timeline",
     heading: "Design to keys in under a year.",
-    body: "Design and city approvals ran through late 2025. Construction broke ground at the end of March 2026. Completion is scheduled for end of June 2026 — on schedule.",
+    body: "Design and city approvals ran through late 2025. Construction broke ground at the end of March 2026 and was completed in July 2026.",
   },
 ];
 
@@ -69,7 +69,7 @@ const META_CHIPS = [
   { label: "Size", value: "465 sq ft" },
   { label: "Beds / Baths", value: "1 BD / 1 BA" },
   { label: "Budget", value: "~$200K all-in" },
-  { label: "Status", value: "In Progress" },
+  { label: "Status", value: "Completed July 2026" },
 ];
 
 export default function RedlandsJrADUPage() {
@@ -172,11 +172,11 @@ export default function RedlandsJrADUPage() {
             <span className="w-10 h-px bg-gold" />
           </div>
           <h2 className="font-display text-navy text-4xl md:text-5xl text-center mb-4 leading-[1]">
-            Project in{" "}
-            <span className="italic text-gold">Progress</span>
+            Project{" "}
+            <span className="italic text-gold">Complete</span>
           </h2>
           <p className="text-navy/55 text-center text-base max-w-lg mx-auto mb-16">
-            Construction underway since March 2026. Scheduled completion June 2026.
+            Construction started in March 2026 and was completed in July 2026.
           </p>
 
           {ADU_PHOTOS.length > 0 && (

@@ -14,13 +14,13 @@ const PROJECTS = [
     slug: "redlands-jr-adu",
     label: "Junior ADU — Redlands, CA",
     heading: "Making Room for Family",
-    chips: ["465 sq ft", "1 BD / 1 BA", "~$200K all-in", "In Progress"],
+    chips: ["465 sq ft", "1 BD / 1 BA", "~$200K all-in", "Completed July 2026"],
     body: "New-construction Junior ADU sharing two walls with the main home. Design to CO in under a year. Fixed-price contract — no surprises.",
     // IMG_4468 was deleted from storage (2026-10-12); restore the re-uploaded
     // URL here (same Supabase user-assets folder: 1/Jr%20ADU%20Redlands/).
     image: null as string | null,
     cta: "Read the Case Study",
-    status: "In Progress",
+    status: "Completed",
   },
 ];
 
@@ -76,7 +76,7 @@ export default function ProjectsPage() {
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                   )}
-                  <div className="absolute top-4 right-4 inline-flex px-3 py-1 border border-amber-200 bg-amber-100 text-amber-900 text-xs uppercase tracking-wider font-semibold">
+                  <div className="absolute top-4 right-4 inline-flex px-3 py-1 border border-emerald-200 bg-emerald-100 text-emerald-900 text-xs uppercase tracking-wider font-semibold">
                     {project.status}
                   </div>
                 </div>

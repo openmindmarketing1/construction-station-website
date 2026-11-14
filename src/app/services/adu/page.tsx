@@ -71,8 +71,8 @@ const PROJECTS = [
   },
   {
     name: "Redlands Jr ADU / Room Addition",
-    status: "In Progress",
-    badge: "bg-amber-100 text-amber-900 border-amber-200",
+    status: "Completed July 2026",
+    badge: "bg-emerald-100 text-emerald-900 border-emerald-200",
   },
   {
     name: "Lake Elsinore Dual Garage ADU",
@@ -197,7 +197,7 @@ const FAQS = [
   // Design & Construction
   {
     q: "How long does it take to build an ADU from start to finish?",
-    a: "Total ADU timelines: detached ADUs typically take 8–14 months from initial consultation to move-in. Breakdown: feasibility and design (1–2 months), permit submission and approval (2–4 months), construction (4–8 months), final inspection (2–4 weeks). Garage conversions are faster — 6–10 months total because there's no foundation work. Junior ADUs often fall in between at 5–9 months. Our Redlands Jr. ADU broke ground in March 2026 targeting a June 2026 completion — roughly a 4-month construction phase after permits were secured. We provide a written schedule with key milestone dates before you sign anything.",
+    a: "Total ADU timelines: detached ADUs typically take 8–14 months from initial consultation to move-in. Breakdown: feasibility and design (1–2 months), permit submission and approval (2–4 months), construction (4–8 months), final inspection (2–4 weeks). Garage conversions are faster — 6–10 months total because there's no foundation work. Junior ADUs often fall in between at 5–9 months. Our Redlands Jr. ADU broke ground in March 2026 and was completed in July 2026 — roughly a 4-month construction phase after permits were secured. We provide a written schedule with key milestone dates before you sign anything.",
   },
   {
     q: "What is the ADU construction process from start to finish?",
@@ -218,7 +218,7 @@ const FAQS = [
   // Our ADU Experience
   {
     q: "Does Construction Station build all types of ADUs?",
-    a: "Yes. We build the full range: detached new-construction ADUs, attached ADUs, garage conversions (attached and detached), and Junior ADUs. Active and completed projects include a Redlands garage conversion (complete), a Redlands Jr. ADU currently under construction targeting June 2026 completion, and a Lake Elsinore dual-garage ADU in the permitted stage. CSLB License #1108879 covers all ADU construction in California. Most of our work is done by our own W-2 crew. When a project needs a specialty trade, we bring in licensed subcontractors we trust and manage them ourselves.",
+    a: "Yes. We build the full range: detached new-construction ADUs, attached ADUs, garage conversions (attached and detached), and Junior ADUs. Active and completed projects include a Redlands garage conversion (complete), a Redlands Jr. ADU (completed July 2026), and a Lake Elsinore dual-garage ADU in the permitted stage. CSLB License #1108879 covers all ADU construction in California. Most of our work is done by our own W-2 crew. When a project needs a specialty trade, we bring in licensed subcontractors we trust and manage them ourselves.",
   },
   {
     q: "What Inland Empire cities do you serve for ADU construction?",
@@ -360,7 +360,7 @@ export default function ADUPage() {
                 specializing in ADU construction across San Bernardino,
                 Riverside, and Orange counties. We&rsquo;ve completed garage
                 conversions, Junior ADUs, and full detached ADUs — and we
-                have projects currently permitted and under construction.
+                have a dual-garage ADU in Lake Elsinore permitted now.
                 We handle everything: feasibility, design coordination,
                 permits, construction, and final inspection.
               </p>
@@ -491,8 +491,8 @@ export default function ADUPage() {
                 Featured Project
               </span>
               <span className="h-px flex-1 bg-gold/30" />
-              <span className="inline-flex px-3 py-1 border border-amber-200 bg-amber-100 text-amber-900 text-xs uppercase tracking-wider font-semibold">
-                In Progress
+              <span className="inline-flex px-3 py-1 border border-emerald-200 bg-emerald-100 text-emerald-900 text-xs uppercase tracking-wider font-semibold">
+                Completed July 2026
               </span>
             </div>
             <h3 className="font-display text-white text-2xl md:text-3xl lg:text-4xl mb-4 leading-tight">
@@ -502,7 +502,7 @@ export default function ADUPage() {
             <p className="text-white/65 text-sm md:text-base leading-relaxed mb-6 max-w-2xl">
               465 sq ft 1BD/1BA Junior ADU. New construction incorporating two existing home
               walls to reduce cost. ~$200K all-in budget met. Construction started March 2026,
-              completion June 2026.
+              completed July 2026.
             </p>
             <div className="flex flex-wrap gap-4 mb-8">
               {[
