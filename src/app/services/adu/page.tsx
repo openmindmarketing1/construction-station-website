@@ -463,7 +463,7 @@ export default function ADUPage() {
             </div>
             <h2 className="font-display text-navy text-4xl md:text-5xl leading-[1]">
               Completed and{" "}
-              <span className="italic text-gold">in-progress</span>.
+              <span className="italic text-gold">upcoming</span>.
             </h2>
           </div>
           <div className="space-y-4">
