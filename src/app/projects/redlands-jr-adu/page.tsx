@@ -8,7 +8,7 @@ import { BUSINESS_REF } from "@/lib/business-schema";
 export const metadata: Metadata = {
   title: "Junior ADU in Redlands — Making Room for Family",
   description:
-    "How Construction Station built a 465 sq ft Junior ADU in Redlands, CA for a family needing multigenerational housing — on budget and on schedule. See the project details.",
+    "How Construction Station built a 465 sq ft Junior ADU in Redlands, CA for a family needing multigenerational housing — on budget. See the project details.",
   alternates: { canonical: "/projects/redlands-jr-adu" },
 };
 
