@@ -5,7 +5,7 @@ import ServiceHero from "@/components/ServiceHero";
 import TrustBar from "@/components/TrustBar";
 import ProcessSteps from "@/components/ProcessSteps";
 import FAQAccordion from "@/components/FAQAccordion";
-import CalendlyEmbed from "@/components/CalendlyEmbed";
+import { BookOnlineButton } from "@/components/BookingLink";
 import KitchenQuickForm from "@/components/KitchenQuickForm";
 import JsonLd from "@/components/JsonLd";
 import DesignConcepts from "@/components/DesignConcepts";
@@ -565,7 +565,7 @@ export default async function KitchenRemodelerYucaipaPage() {
         </div>
       </section>
 
-      {/* 11. Calendly */}
+      {/* 11. Online booking */}
       <section className="bg-white py-16 lg:py-20">
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
           <div className="text-center mb-10">
@@ -584,7 +584,7 @@ export default async function KitchenRemodelerYucaipaPage() {
               high-pressure pitch. CSLB {CS.license}.
             </p>
           </div>
-          <CalendlyEmbed />
+          <BookOnlineButton project="kitchen" />
         </div>
       </section>
 

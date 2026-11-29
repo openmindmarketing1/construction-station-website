@@ -9,6 +9,7 @@ import { vibeLead } from "@/lib/vibe";
 import { readFirstTouch } from "@/lib/first-touch";
 import { CALLS_V3, consentFieldsV3, TEXTS_CHECKBOX_V3 } from "@/lib/sms-consent";
 import TextsConsentBox from "@/components/TextsConsentBox";
+import BookingLink from "@/components/BookingLink";
 
 type Props = {
   heading: string;
@@ -107,14 +108,13 @@ export default function CtaSection({
                   >
                     Call {CS.phone}
                   </a>
-                  <a
-                    href="https://calendly.com/constructionstation-sales/free-kitchen-design-consultation"
+                  <BookingLink
                     target="_blank"
                     rel="noopener noreferrer"
                     className="border border-white/40 text-white font-body px-8 py-4 uppercase tracking-[0.2em] text-sm hover:border-gold hover:text-gold transition-colors"
                   >
                     Book Online
-                  </a>
+                  </BookingLink>
                 </div>
               )}
             </Reveal>

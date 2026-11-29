@@ -3,7 +3,7 @@ import Image from "next/image";
 import JsonLd from "@/components/JsonLd";
 import CtvCallBar from "@/components/CtvCallBar";
 import CtvQuickForm from "@/components/CtvQuickForm";
-import CtvCalendlyEmbed from "@/components/CtvCalendlyEmbed";
+import { BookOnlineButton } from "@/components/BookingLink";
 import { CS, REVIEWS } from "@/lib/constants";
 import { MISSED_CALL_LINE } from "@/lib/callback-promise";
 import { formatRating, getReviewSummary } from "@/lib/omm-reviews";
@@ -23,7 +23,9 @@ import { formatRating, getReviewSummary } from "@/lib/omm-reviews";
 //  2. VIBE PIXEL. Inherited from the root layout (advertiser MuZz4z), which is
 //     the reason this page belongs on constructionstation.com and not on
 //     openmindmarketing.ai — the pixel is installed here and nowhere else.
-//     Lead events fire on tap-to-call, form success, and Calendly booking.
+//     Lead events fire on tap-to-call and form success. Online bookings open
+//     OMM's booking page in a new tab, which this page can't see, so a
+//     booking does not fire a Vibe lead here.
 //
 //  3. NOINDEX. It must not compete with the rest of the site or pick up
 //     organic traffic that would muddy CTV attribution. No canonical, not in
@@ -232,11 +234,12 @@ export default async function CtvRemodelingPage() {
               {CS.ctvPhone}
             </a>
             {/* Second primary CTA. Deliberately labelled as a CALL, not a
-                consultation or an estimate — the Calendly event is a 30-minute
-                phone call, and someone who books expecting a van in their
-                driveway with a quote has been misled by us, not by Calendly. */}
+                consultation or an estimate — the booking is a 30-minute phone
+                call (the "Phone Consultation" type), and someone who books
+                expecting a van in their driveway with a quote has been misled
+                by us. */}
             <a
-              href="#calendly"
+              href="#book"
               className="flex items-center justify-center gap-3 w-full bg-white text-navy font-body font-bold text-lg py-4 mt-3 tracking-wide active:bg-white/90 md:flex-1 md:mt-0 md:py-5 md:text-xl hover:bg-white/90 transition-colors"
             >
               <svg
@@ -397,10 +400,10 @@ export default async function CtvRemodelingPage() {
           </div>
         </section>
 
-        {/* 6. Book a time — the CTV-specific Calendly event (30-min phone
-            call). scroll-mt keeps the heading clear of the sticky call bar
+        {/* 6. Book a time — OMM's booking page preset to the 30-min Phone
+            Consultation. scroll-mt keeps the heading clear of the sticky call bar
             when the hero CTA jumps here. */}
-        <section id="calendly" className="bg-white px-5 py-12 scroll-mt-4 md:px-8 md:py-16 lg:py-20">
+        <section id="book" className="bg-white px-5 py-12 scroll-mt-4 md:px-8 md:py-16 lg:py-20">
           <div className="max-w-2xl mx-auto md:max-w-3xl">
             <div className="flex items-center gap-3 mb-3">
               <span className="w-8 h-px bg-gold" />
@@ -421,7 +424,7 @@ export default async function CtvRemodelingPage() {
               makes sense to come out and measure after that, we&rsquo;ll set
               that up separately.
             </p>
-            <CtvCalendlyEmbed />
+            <BookOnlineButton type="phone-consultation" label="Pick a Time for Your Call" />
           </div>
         </section>
 

@@ -5,6 +5,7 @@ import ServiceHero from "@/components/ServiceHero";
 import JsonLd from "@/components/JsonLd";
 import { BUSINESS_REF } from "@/lib/business-schema";
 import { PRICES } from "@/lib/prices";
+import BookingLink from "@/components/BookingLink";
 
 export const metadata: Metadata = {
   title: "ADU Floor Plans Inland Empire",
@@ -12,9 +13,6 @@ export const metadata: Metadata = {
     "13 sample ADU floor plans from 400 to 1,200 sq ft — studios, 1-bedrooms, 2-bedrooms, and 3-bedrooms. Detached, attached, and garage-conversion layouts customized to your lot. Inland Empire ADU contractor since 2008.",
   alternates: { canonical: "/services/adu/floor-plans" },
 };
-
-const CALENDLY_URL =
-  "https://calendly.com/constructionstation-sales/free-adu-remodeling-consult";
 
 // Public Supabase bucket folder holding the 3D renderings and 2D plan PDFs.
 const PLAN_ASSET_BASE =
@@ -160,14 +158,14 @@ export default function ADUFloorPlansPage() {
                         View 2D Plan
                       </a>
                     )}
-                    <a
-                      href={CALENDLY_URL}
+                    <BookingLink
+                      project="adu"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center gap-2 bg-navy text-white font-body uppercase tracking-[0.2em] text-xs py-3 hover:bg-gold hover:text-navy transition-colors"
                     >
                       Discuss This Plan
-                    </a>
+                    </BookingLink>
                   </div>
                 </div>
               </article>
@@ -233,15 +231,15 @@ export default function ADUFloorPlansPage() {
             your lot, your jurisdiction, and your budget.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a
-              href={CALENDLY_URL}
+            <BookingLink
+              project="adu"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
             >
               Book Free ADU Consultation
               <span aria-hidden>→</span>
-            </a>
+            </BookingLink>
             <Link
               href="/services/adu"
               className="inline-flex items-center justify-center gap-3 border border-white/40 text-white px-8 py-4 text-base hover:border-gold hover:text-gold transition-colors font-body tracking-wide uppercase"

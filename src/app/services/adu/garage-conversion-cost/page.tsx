@@ -5,6 +5,7 @@ import JsonLd from "@/components/JsonLd";
 import { CS } from "@/lib/constants";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
 import { PER_SQ_FT_DRIVERS, PRICES, PRICE_NOTE } from "@/lib/prices";
+import BookingLink from "@/components/BookingLink";
 
 export const metadata: Metadata = {
   title: {
@@ -15,9 +16,6 @@ export const metadata: Metadata = {
     `Garage conversion cost guide for Yucaipa and the Inland Empire: typically ${PRICES.perSqFt} all-in, depending on the build and your selections. See what drives the price — permits, labor, and materials. CSLB #1108879.`,
   alternates: { canonical: "/services/adu/garage-conversion-cost" },
 };
-
-const CALENDLY_URL =
-  "https://calendly.com/constructionstation-sales/free-adu-remodeling-consult";
 
 const SERVICE_CITIES = [
   "Yucaipa",
@@ -156,15 +154,15 @@ const faqSchema = {
 
 function PrimaryCta({ label = "Get Free Estimate" }: { label?: string }) {
   return (
-    <a
-      href={CALENDLY_URL}
+    <BookingLink
+      project="adu"
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
     >
       {label}
       <span aria-hidden>→</span>
-    </a>
+    </BookingLink>
   );
 }
 

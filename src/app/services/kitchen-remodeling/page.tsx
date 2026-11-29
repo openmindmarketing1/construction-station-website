@@ -6,7 +6,7 @@ import TrustBar from "@/components/TrustBar";
 import ProcessSteps from "@/components/ProcessSteps";
 import FAQAccordion from "@/components/FAQAccordion";
 import LeadMagnetCard from "@/components/LeadMagnetCard";
-import CalendlyEmbed from "@/components/CalendlyEmbed";
+import { BookOnlineButton } from "@/components/BookingLink";
 import KitchenQuickForm from "@/components/KitchenQuickForm";
 import ServiceCityLinksStrip from "@/components/ServiceCityLinksStrip";
 import JsonLd from "@/components/JsonLd";
@@ -387,7 +387,7 @@ export default function KitchenRemodelingPage() {
         </div>
       </section>
 
-      {/* 4. Calendly — medium commitment */}
+      {/* 4. Online booking — medium commitment */}
       <section className="bg-white py-16 lg:py-20">
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
           <div className="text-center mb-10">
@@ -406,7 +406,7 @@ export default function KitchenRemodelingPage() {
               no high-pressure pitch.
             </p>
           </div>
-          <CalendlyEmbed />
+          <BookOnlineButton project="kitchen" />
         </div>
       </section>
 

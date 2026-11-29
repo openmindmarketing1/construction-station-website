@@ -10,6 +10,7 @@ import { CS } from "@/lib/constants";
 import { ADU_CITIES } from "@/lib/adu-cities";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
 import { PER_SQ_FT_DRIVERS, PRICES, PRICE_NOTE } from "@/lib/prices";
+import BookingLink from "@/components/BookingLink";
 
 export const metadata: Metadata = {
   title: "ADU Contractors Inland Empire",
@@ -17,8 +18,6 @@ export const metadata: Metadata = {
     "Licensed ADU general contractor serving the Inland Empire, Temecula Valley, and Desert communities. Detached ADUs, JADUs, garage conversions, and room-addition ADUs up to 1,200 sq ft. Permits to move-in. Call 909-797-6333.",
   alternates: { canonical: "/services/adu" },
 };
-
-const CALENDLY_URL = "https://calendly.com/constructionstation-sales/free-adu-remodeling-consult";
 
 const ADU_TYPES = [
   {
@@ -267,16 +266,16 @@ const faqSchema = {
 
 function PrimaryCta({ id }: { id?: string }) {
   return (
-    <a
+    <BookingLink
+      project="adu"
       id={id}
-      href={CALENDLY_URL}
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
     >
       Book Free ADU Consultation
       <span aria-hidden>→</span>
-    </a>
+    </BookingLink>
   );
 }
 
@@ -287,7 +286,7 @@ export default function ADUPage() {
       <JsonLd data={localBusinessSchema} />
       <JsonLd data={faqSchema} />
 
-      {/* Hero — custom block so we can swap CTAs for Calendly */}
+      {/* Hero — custom block so we can swap CTAs for online booking */}
       <section className="relative bg-navy texture-navy text-white pt-36 pb-0 lg:pt-44 overflow-hidden">
         <div
           className="absolute inset-0 opacity-30 pointer-events-none"

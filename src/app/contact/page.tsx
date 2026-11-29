@@ -5,6 +5,7 @@ import { useState } from "react";
 import { useBotGuard } from "@/lib/bot-guard";
 import dynamic from "next/dynamic";
 import Reveal from "@/components/Reveal";
+import { BookOnlineButton } from "@/components/BookingLink";
 import { CS, SERVICES } from "@/lib/constants";
 import { useHoursRows } from "@/components/HoursContext";
 import { vibeLead } from "@/lib/vibe";
@@ -19,10 +20,6 @@ const ImageUpload = dynamic(() => import("@/components/ImageUpload"), {
       Loading uploader…
     </div>
   ),
-});
-
-const CalendlyWidget = dynamic(() => import("@/components/CalendlyWidget"), {
-  ssr: false,
 });
 
 const PROJECT_TYPES = [
@@ -418,7 +415,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Calendly booking */}
+      {/* Online booking (OMM scheduler) */}
       <section className="bg-white py-16 lg:py-20 border-t border-navy/10">
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
           <div className="text-gold text-xs tracking-[0.3em] uppercase mb-3 text-center">
@@ -430,7 +427,7 @@ export default function ContactPage() {
           <p className="text-navy/70 text-center max-w-xl mx-auto mb-10">
             Skip the phone tag — pick a time that works for you and we&rsquo;ll come to you. Free consultation, no obligation.
           </p>
-          <CalendlyWidget url="https://calendly.com/constructionstation-sales/free-kitchen-design-consultation" />
+          <BookOnlineButton />
         </div>
       </section>
 

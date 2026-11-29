@@ -7,9 +7,6 @@
 import { CS } from "@/lib/constants";
 import { PER_SQ_FT_DRIVERS, PRICES, PRICE_NOTE } from "@/lib/prices";
 
-export const CALENDLY_URL =
-  "https://calendly.com/constructionstation-sales/free-kitchen-design-consultation";
-
 export type ServiceKey =
   | "kitchen-remodeling"
   | "bathroom-remodeling"

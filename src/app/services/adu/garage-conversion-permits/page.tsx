@@ -4,6 +4,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import JsonLd from "@/components/JsonLd";
 import { CS } from "@/lib/constants";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
+import BookingLink from "@/components/BookingLink";
 
 export const metadata: Metadata = {
   title: {
@@ -14,9 +15,6 @@ export const metadata: Metadata = {
     "Everything you need to know about garage conversion permits in Yucaipa and San Bernardino County — costs, timeline, required inspections, and how Construction Station handles the entire permit process. CSLB #1108879.",
   alternates: { canonical: "/services/adu/garage-conversion-permits" },
 };
-
-const CALENDLY_URL =
-  "https://calendly.com/constructionstation-sales/free-adu-remodeling-consult";
 
 const SERVICE_CITIES = [
   "Yucaipa",
@@ -154,15 +152,15 @@ const faqSchema = {
 
 function PrimaryCta({ label = "Book Free Consultation" }: { label?: string }) {
   return (
-    <a
-      href={CALENDLY_URL}
+    <BookingLink
+      project="adu"
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
     >
       {label}
       <span aria-hidden>→</span>
-    </a>
+    </BookingLink>
   );
 }
 

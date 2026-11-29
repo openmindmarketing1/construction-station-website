@@ -3,6 +3,7 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { CS } from "@/lib/constants";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
+import BookingLink from "@/components/BookingLink";
 
 export const metadata: Metadata = {
   title: "ADU Financing Options",
@@ -10,9 +11,6 @@ export const metadata: Metadata = {
     "How to finance your ADU in the Inland Empire — HELOCs, cash-out refinance, construction loans, ADU-specific loans, and the CalHFA ADU Grant Program. Flexible financing through Enhancify. Licensed IE contractor.",
   alternates: { canonical: "/services/adu/financing" },
 };
-
-const CALENDLY_URL =
-  "https://calendly.com/constructionstation-sales/free-adu-remodeling-consult";
 
 const FINANCING_URL = "https://www.constructionstation.com/financing";
 
@@ -87,15 +85,15 @@ const localBusinessSchema = {
 
 function PrimaryCta() {
   return (
-    <a
-      href={CALENDLY_URL}
+    <BookingLink
+      project="adu"
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
     >
       Book Free ADU Consultation
       <span aria-hidden>→</span>
-    </a>
+    </BookingLink>
   );
 }
 

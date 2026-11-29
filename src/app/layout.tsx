@@ -145,8 +145,9 @@ export default async function RootLayout({
             var silently drops the tag on deploy (how the GA4 tag went missing).
             Client-side route changes are covered by <VibeRouteTracker />; the
             lead event fires via vibeLead() (src/lib/vibe.ts) on confirmed
-            submit success in the estimate forms and on Calendly bookings
-            (useCalendlyVibeLead). The cost-guide download deliberately does
+            submit success in the estimate forms. Online bookings happen on
+            OMM's booking page (BookingLink), which this site can't see, so
+            they fire no Vibe lead here. The cost-guide download deliberately does
             NOT fire it — see LeadMagnetCard. */}
         {/* Split for PageSpeed (2026-08-21): the tiny stub+queue runs early so
             no vbpx() call is ever lost; the remote vbpx.js replays the queue

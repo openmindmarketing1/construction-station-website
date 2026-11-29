@@ -3,6 +3,7 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { CS } from "@/lib/constants";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
+import BookingLink from "@/components/BookingLink";
 
 export const metadata: Metadata = {
   title: "ADU Investment & ROI",
@@ -10,9 +11,6 @@ export const metadata: Metadata = {
     "Is an ADU a good investment in the Inland Empire? See regional rent estimates, an example of rental income, and property-value impact for IE homeowners. Serving the Inland Empire since 2008. CSLB #1108879.",
   alternates: { canonical: "/services/adu/investment" },
 };
-
-const CALENDLY_URL =
-  "https://calendly.com/constructionstation-sales/free-adu-remodeling-consult";
 
 type RentRow = {
   region: string;
@@ -62,15 +60,15 @@ const localBusinessSchema = {
 
 function PrimaryCta() {
   return (
-    <a
-      href={CALENDLY_URL}
+    <BookingLink
+      project="adu"
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
     >
       Book Free ADU Consultation
       <span aria-hidden>→</span>
-    </a>
+    </BookingLink>
   );
 }
 

@@ -22,9 +22,7 @@ import {
 } from "@/lib/service-city-pages";
 import { businessEntity } from "@/lib/business-schema";
 import { PER_SQ_FT_DRIVERS, PRICES, PRICE_NOTE } from "@/lib/prices";
-
-const CALENDLY_URL =
-  "https://calendly.com/constructionstation-sales/free-adu-remodeling-consult";
+import BookingLink from "@/components/BookingLink";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://constructionstation.com";
@@ -318,15 +316,15 @@ export default async function ADUCityPage({
             size limits, setbacks, permits, and costs.
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
-            <a
-              href={CALENDLY_URL}
+            <BookingLink
+              project="adu"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
             >
               Book Free ADU Consultation
               <span aria-hidden>→</span>
-            </a>
+            </BookingLink>
             <a
               href={CS.phoneHref}
               className="border border-white/40 text-white px-7 py-4 uppercase tracking-[0.2em] text-sm hover:border-gold hover:text-gold transition-colors text-center"
@@ -495,7 +493,7 @@ export default async function ADUCityPage({
       </section>
 
       {/* 4b. CITY PRE-APPROVED ADU PLANS */}
-      <CityPreApprovedPlans city={city} calendlyUrl={CALENDLY_URL} />
+      <CityPreApprovedPlans city={city} />
 
       {/* 5. RENTAL INCOME ESTIMATE */}
       <section className="bg-white py-20 lg:py-24">
@@ -755,15 +753,15 @@ export default async function ADUCityPage({
             ballpark cost before you commit to anything.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a
-              href={CALENDLY_URL}
+            <BookingLink
+              project="adu"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
             >
               Book Free ADU Consultation
               <span aria-hidden>→</span>
-            </a>
+            </BookingLink>
             <a
               href={CS.phoneHref}
               className="inline-flex items-center justify-center gap-3 border border-white/40 text-white px-8 py-4 text-base hover:border-gold hover:text-gold transition-colors font-body tracking-wide uppercase"

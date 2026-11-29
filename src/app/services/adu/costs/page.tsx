@@ -5,6 +5,7 @@ import JsonLd from "@/components/JsonLd";
 import { CS } from "@/lib/constants";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
 import { PRICES, PRICE_NOTE } from "@/lib/prices";
+import BookingLink from "@/components/BookingLink";
 
 export const metadata: Metadata = {
   title: "ADU Cost in the Inland Empire",
@@ -12,9 +13,6 @@ export const metadata: Metadata = {
     `ADU pricing from a licensed Inland Empire general contractor: typically ${PRICES.perSqFt}, depending on the build and your selections. See what drives the cost — design, permits, sitework, and utilities.`,
   alternates: { canonical: "/services/adu/costs" },
 };
-
-const CALENDLY_URL =
-  "https://calendly.com/constructionstation-sales/free-adu-remodeling-consult";
 
 type BuildRow = { type: string; what: string; lands: string };
 
@@ -143,15 +141,15 @@ const faqSchema = {
 
 function PrimaryCta({ label = "Get Your Free Cost Estimate" }: { label?: string }) {
   return (
-    <a
-      href={CALENDLY_URL}
+    <BookingLink
+      project="adu"
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
     >
       {label}
       <span aria-hidden>→</span>
-    </a>
+    </BookingLink>
   );
 }
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ServiceHero from "@/components/ServiceHero";
 import TrustBar from "@/components/TrustBar";
-import CalendlyEmbed from "@/components/CalendlyEmbed";
+import { BookOnlineButton } from "@/components/BookingLink";
 import JsonLd from "@/components/JsonLd";
 import { CS } from "@/lib/constants";
 import {
@@ -14,6 +14,16 @@ import {
   type ServiceKey,
 } from "@/lib/service-city-pages";
 import { BUSINESS_REF } from "@/lib/business-schema";
+import type { BookingProject } from "@/lib/booking";
+
+// The booking page's "What's your project?" preset for each service.
+const BOOKING_PROJECT: Record<ServiceKey, BookingProject | undefined> = {
+  "kitchen-remodeling": "kitchen",
+  "bathroom-remodeling": "bathroom",
+  flooring: "flooring",
+  "room-additions": undefined,
+  "general-contractor": undefined,
+};
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://constructionstation.com";
@@ -223,7 +233,7 @@ export default function ServiceCityPage({
         </div>
       </section>
 
-      {/* 5. CALENDLY CTA */}
+      {/* 5. ONLINE BOOKING CTA */}
       <section className="bg-cream py-16 lg:py-20">
         <div className="max-w-4xl mx-auto px-5 lg:px-10">
           <div className="text-center mb-10">
@@ -248,7 +258,7 @@ export default function ServiceCityPage({
               .
             </p>
           </div>
-          <CalendlyEmbed />
+          <BookOnlineButton project={BOOKING_PROJECT[serviceKey]} />
         </div>
       </section>
 

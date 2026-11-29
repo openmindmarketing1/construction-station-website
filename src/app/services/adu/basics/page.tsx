@@ -4,6 +4,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import JsonLd from "@/components/JsonLd";
 import { CS } from "@/lib/constants";
 import { businessEntity } from "@/lib/business-schema";
+import BookingLink from "@/components/BookingLink";
 
 export const metadata: Metadata = {
   title: "ADU Basics — What Is an ADU?",
@@ -11,9 +12,6 @@ export const metadata: Metadata = {
     "New to ADUs? Learn what an Accessory Dwelling Unit is, the four types you can build, how many ADUs are allowed on your lot, and the key California ADU laws — explained by a licensed Inland Empire contractor.",
   alternates: { canonical: "/services/adu/basics" },
 };
-
-const CALENDLY_URL =
-  "https://calendly.com/constructionstation-sales/free-adu-remodeling-consult";
 
 const ADU_TYPES = [
   {
@@ -120,15 +118,15 @@ function PrimaryCta({
   label?: string;
 }) {
   return (
-    <a
-      href={CALENDLY_URL}
+    <BookingLink
+      project="adu"
       target="_blank"
       rel="noopener noreferrer"
       className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
     >
       {label}
       <span aria-hidden>→</span>
-    </a>
+    </BookingLink>
   );
 }
 

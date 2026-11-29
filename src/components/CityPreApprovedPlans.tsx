@@ -1,4 +1,5 @@
 import type { ADUCity, CityPreApprovedPlan } from "@/lib/adu-cities";
+import BookingLink from "@/components/BookingLink";
 
 // Public Supabase bucket that hosts the downloadable city plan PDFs.
 const SUPABASE_PUBLIC_BASE =
@@ -72,18 +73,18 @@ function SavingsCallout({ text }: { text: string }) {
   );
 }
 
-function PrimaryCta({ calendlyUrl }: { calendlyUrl: string }) {
+function PrimaryCta() {
   return (
     <div className="text-center mt-10">
-      <a
-        href={calendlyUrl}
+      <BookingLink
+        project="adu"
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center justify-center gap-3 bg-gold text-navy font-body font-semibold px-8 py-4 text-base hover:bg-yellow-400 transition-colors tracking-wide uppercase"
       >
         Book Free Consultation
         <span aria-hidden>→</span>
-      </a>
+      </BookingLink>
     </div>
   );
 }
@@ -98,10 +99,8 @@ function Disclaimer() {
 
 export default function CityPreApprovedPlans({
   city,
-  calendlyUrl,
 }: {
   city: ADUCity;
-  calendlyUrl: string;
 }) {
   const program = city.preApprovedPlans;
   const plans = program.plans ?? [];
@@ -165,7 +164,7 @@ export default function CityPreApprovedPlans({
               handle permits, site plan, and construction end to end.
             </p>
 
-            <PrimaryCta calendlyUrl={calendlyUrl} />
+            <PrimaryCta />
           </>
         ) : program.available ? (
           /* ---- Variant B: available program, no hosted plan sets ---- */
@@ -198,7 +197,7 @@ export default function CityPreApprovedPlans({
               Construction Station can build any city pre-approved plan.
             </p>
 
-            <PrimaryCta calendlyUrl={calendlyUrl} />
+            <PrimaryCta />
           </>
         ) : (
           /* ---- Variant C: no confirmed program — check with city ---- */
@@ -222,7 +221,7 @@ export default function CityPreApprovedPlans({
               pre-approval needed.
             </p>
 
-            <PrimaryCta calendlyUrl={calendlyUrl} />
+            <PrimaryCta />
           </>
         )}
 

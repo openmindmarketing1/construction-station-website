@@ -4,6 +4,7 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { CS } from "@/lib/constants";
 import { BUSINESS_REF } from "@/lib/business-schema";
+import BookingLink from "@/components/BookingLink";
 
 export const metadata: Metadata = {
   title: "Junior ADU in Redlands — Making Room for Family",
@@ -18,9 +19,6 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://constructionstatio
 //   https://ihvgrybmtngekmfjpxnz.supabase.co/storage/v1/object/public/user-assets/1/Jr%20ADU%20Redlands/<id>-IMG_4468.jpeg
 //   (and the same folder for IMG_4469).
 const ADU_PHOTOS: string[] = [];
-
-const CALENDLY_URL =
-  "https://calendly.com/constructionstation-sales/free-adu-remodeling-consult";
 
 const articleSchema = {
   "@context": "https://schema.org",
@@ -215,14 +213,14 @@ export default function RedlandsJrADUPage() {
             you a transparent line-item estimate — free, no commitment.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a
-              href={CALENDLY_URL}
+            <BookingLink
+              project="adu"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-gold text-navy font-body font-semibold uppercase tracking-wider px-8 py-4 hover:bg-yellow-400 transition-colors"
             >
               Book Free Consultation
-            </a>
+            </BookingLink>
             <a
               href={CS.phoneHref}
               className="border border-white/40 text-white font-body font-semibold uppercase tracking-wider px-8 py-4 hover:border-gold hover:text-gold transition-colors"

@@ -5,6 +5,7 @@ import JsonLd from "@/components/JsonLd";
 import TrustBar from "@/components/TrustBar";
 import { businessEntity } from "@/lib/business-schema";
 import { PRICES, PRICE_NOTE } from "@/lib/prices";
+import BookingLink from "@/components/BookingLink";
 
 export const metadata: Metadata = {
   title: "Home Improvement Financing | HELOC, RenoFi & More",
@@ -525,14 +526,13 @@ export default function FinancingPage() {
               </svg>
               Call {CS.phone}
             </a>
-            <a
-              href="https://calendly.com/constructionstation-sales/free-adu-remodeling-consult"
+            <BookingLink
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center border border-white/30 text-white font-body px-8 py-4 hover:border-gold hover:text-gold transition-colors uppercase tracking-[0.2em] text-sm"
             >
               Book Free Consultation
-            </a>
+            </BookingLink>
           </div>
         </div>
       </section>

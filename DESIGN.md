@@ -83,7 +83,7 @@ Reuse the existing library in `src/components/` before building new:
 `ServiceCarousel`, `ServiceGallery`, `BeforeAfterSlider`, `TrustBar`,
 `WhyChooseUs`, `ReviewsSection`, `ProcessSteps`, `FAQAccordion`,
 `CtaSection`, `FloatingCTA`, `KitchenQuickForm`, `FlooringQuickForm`,
-`CalendlyEmbed`/`CalendlyWidget`, `ServiceAreaSection`, `ServiceCityPage`,
+`BookingLink`/`BookOnlineButton`, `ServiceAreaSection`, `ServiceCityPage`,
 `LeadMagnetCard`, `JsonLd`.
 
 City/service landing pages compose from `ServiceCityPage` and
@@ -98,7 +98,7 @@ not the layout, for new locales.
   near every conversion point. Never fabricate reviews, project counts,
   pricing, or timelines (see PRODUCT.md · Evidence on Hand).
 - Every page keeps a call path visible: phone 909-797-6333, quote form, or
-  Calendly, within one scroll.
+  online booking (OMM booking page), within one scroll.
 
 ## Layout & Accessibility
 

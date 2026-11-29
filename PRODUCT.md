@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Homeowners in the Inland Empire, CA (Riverside/San Bernardino counties and desert cities — Yucaipa, Redlands, Riverside, Norco, Eastvale, Perris, Palm Springs, Cathedral City, Palm Desert, and neighbors) researching and hiring a licensed general contractor for a remodel, addition, or ADU. Secondary audience: local business owners needing commercial tenant improvements and buildouts. Users typically arrive from Google Ads or organic search on a specific service + city, compare a few contractors, and convert by calling or submitting a lead form / booking a Calendly consultation.
+Homeowners in the Inland Empire, CA (Riverside/San Bernardino counties and desert cities — Yucaipa, Redlands, Riverside, Norco, Eastvale, Perris, Palm Springs, Cathedral City, Palm Desert, and neighbors) researching and hiring a licensed general contractor for a remodel, addition, or ADU. Secondary audience: local business owners needing commercial tenant improvements and buildouts. Users typically arrive from Google Ads or organic search on a specific service + city, compare a few contractors, and convert by calling or submitting a lead form / booking a consultation on the OMM booking page.
 
 ## Product Purpose
 
@@ -20,7 +20,7 @@ Longevity and trust: operating since 2008, CA licensed #1108879, BBB A+ rated, w
 
 ## Operating Context
 
-Prospects evaluate contractors on proof: license number, years in business, BBB rating, reviews, and photos of completed work (before/after sliders, project galleries). The site carries SEO surfaces — per-service pages, per-city area pages (`src/app/areas/[city]`), service+city landing pages, a 70+ question FAQ, a blog (fed from the OMM CMS via `src/lib/omm-blog.ts`), financing and ADU-guide resources. Lead capture runs through quick-quote forms, a floating CTA, and Calendly embeds.
+Prospects evaluate contractors on proof: license number, years in business, BBB rating, reviews, and photos of completed work (before/after sliders, project galleries). The site carries SEO surfaces — per-service pages, per-city area pages (`src/app/areas/[city]`), service+city landing pages, a 70+ question FAQ, a blog (fed from the OMM CMS via `src/lib/omm-blog.ts`), financing and ADU-guide resources. Lead capture runs through quick-quote forms, a floating CTA, and Book buttons to the OMM booking page.
 
 ## Capabilities and Constraints
 
