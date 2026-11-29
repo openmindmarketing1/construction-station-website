@@ -11,6 +11,7 @@ import DesignConcepts from "@/components/DesignConcepts";
 import { CS } from "@/lib/constants";
 import { CALLBACK_PROMISE_SHORT, MISSED_CALL_LINE } from "@/lib/callback-promise";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
+import { getBusinessHours, hoursSchema } from "@/lib/omm-hours";
 
 export const metadata: Metadata = {
   title: {
@@ -119,26 +120,6 @@ const localBusinessSchema = {
     "Inland Empire, CA",
   ],
   priceRange: "$$",
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"],
-      opens: "07:00",
-      closes: "17:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Friday"],
-      opens: "07:00",
-      closes: "16:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Saturday"],
-      opens: "10:00",
-      closes: "14:00",
-    },
-  ],
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
     credentialCategory: "license",
@@ -184,10 +165,11 @@ const faqSchema = {
   })),
 };
 
-export default function FlooringInstallationPage() {
+export default async function FlooringInstallationPage() {
+  const hours = await getBusinessHours();
   return (
     <>
-      <JsonLd data={localBusinessSchema} />
+      <JsonLd data={{ ...localBusinessSchema, ...hoursSchema(hours) }} />
       <JsonLd data={serviceSchema} />
       <JsonLd data={faqSchema} />
 

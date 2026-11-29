@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { HoursProvider } from "@/components/HoursContext";
+import { getBusinessHours, splitHoursLine } from "@/lib/omm-hours";
 
 export const metadata: Metadata = {
   title: "Get a Free Estimate",
@@ -7,6 +9,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
 };
 
-export default function ContactLayout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+export default async function ContactLayout({ children }: { children: React.ReactNode }) {
+  // The page is a client component, so the hours are fetched here.
+  const hours = await getBusinessHours();
+  return <HoursProvider rows={hours.lines.map(splitHoursLine)}>{children}</HoursProvider>;
 }

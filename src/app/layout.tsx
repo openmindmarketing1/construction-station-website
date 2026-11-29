@@ -15,6 +15,7 @@ import BareRouteGate from "@/components/BareRouteGate";
 import VibePixelFallback from "@/components/VibePixelFallback";
 import { CS } from "@/lib/constants";
 import { businessEntity } from "@/lib/business-schema";
+import { getBusinessHours, hoursSchema } from "@/lib/omm-hours";
 
 const displayFont = DM_Serif_Display({
   weight: ["400"],
@@ -78,14 +79,15 @@ export const metadata: Metadata = {
 // Site-wide entity identity for search engines and AI answer engines. Page-level
 // LocalBusiness/GeneralContractor schemas reference richer location data; this
 // establishes the single canonical Organization across every route.
-const organizationSchema = {
-  "@context": "https://schema.org",
-  ...businessEntity(),
-};
-
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
+  // Hours come from the OMM feed (src/lib/omm-hours.ts), never typed in.
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    ...businessEntity(),
+    ...hoursSchema(await getBusinessHours()),
+  };
   return (
     <html lang="en" className={`${displayFont.variable} ${bodyFont.variable}`}>
       <head>

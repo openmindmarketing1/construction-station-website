@@ -17,6 +17,7 @@ import { CITIES } from "@/config/cities";
 import type { Metadata } from "next";
 import { businessEntity } from "@/lib/business-schema";
 import { getReviewSummary, aggregateRatingSchema } from "@/lib/omm-reviews";
+import { getBusinessHours, hoursSchema } from "@/lib/omm-hours";
 
 // Self-canonical — the root layout deliberately sets none (see layout.tsx).
 export const metadata: Metadata = {
@@ -32,6 +33,7 @@ export const metadata: Metadata = {
 export default async function Home() {
   // Live Google numbers; null hides every number and drops aggregateRating.
   const reviews = await getReviewSummary();
+  const hours = await getBusinessHours();
   const localBusiness = {
     "@context": "https://schema.org",
     ...businessEntity(),
@@ -40,26 +42,7 @@ export default async function Home() {
       "@type": "City",
       name: `${c.name}, ${c.state}`,
     })),
-    openingHoursSpecification: [
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"],
-        opens: "07:00",
-        closes: "17:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Friday",
-        opens: "07:00",
-        closes: "16:00",
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        dayOfWeek: "Saturday",
-        opens: "10:00",
-        closes: "14:00",
-      },
-    ],
+    ...hoursSchema(hours),
     ...aggregateRatingSchema(reviews),
   };
 

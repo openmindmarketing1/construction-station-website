@@ -1,10 +1,12 @@
 import Link from "next/link";
 import Image from "next/image";
-import { CS, SERVICES, HOURS } from "@/lib/constants";
+import { CS, SERVICES } from "@/lib/constants";
+import { getBusinessHours, splitHoursLine } from "@/lib/omm-hours";
 import { CITIES } from "@/config/cities";
 import { cityPageHref } from "@/lib/city-links";
 
-export default function Footer() {
+export default async function Footer() {
+  const hours = (await getBusinessHours()).lines.map(splitHoursLine);
   return (
     <footer className="bg-navy-dark texture-navy text-white relative overflow-hidden">
       {/* Top gold rule */}
@@ -175,20 +177,23 @@ export default function Footer() {
                 {CS.email}
               </a>
               <div className="text-white/70">{CS.address}</div>
-              <div className="pt-3 border-t border-white/10 mt-4">
-                <div className="text-gold text-xs tracking-wider uppercase mb-2">
-                  Hours
-                </div>
-                {HOURS.map((h) => (
-                  <div
-                    key={h.day}
-                    className="flex justify-between text-white/70 text-sm py-0.5"
-                  >
-                    <span>{h.day}</span>
-                    <span>{h.time}</span>
+              {/* No hours until the business confirms them in OMM. */}
+              {hours.length > 0 && (
+                <div className="pt-3 border-t border-white/10 mt-4">
+                  <div className="text-gold text-xs tracking-wider uppercase mb-2">
+                    Hours
                   </div>
-                ))}
-              </div>
+                  {hours.map((h) => (
+                    <div
+                      key={h.day}
+                      className="flex justify-between text-white/70 text-sm py-0.5"
+                    >
+                      <span>{h.day}</span>
+                      <span>{h.time}</span>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
         </div>

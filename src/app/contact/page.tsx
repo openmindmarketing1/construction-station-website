@@ -5,7 +5,8 @@ import { useState } from "react";
 import { useBotGuard } from "@/lib/bot-guard";
 import dynamic from "next/dynamic";
 import Reveal from "@/components/Reveal";
-import { CS, HOURS, SERVICES } from "@/lib/constants";
+import { CS, SERVICES } from "@/lib/constants";
+import { useHoursRows } from "@/components/HoursContext";
 import { vibeLead } from "@/lib/vibe";
 import { readFirstTouch } from "@/lib/first-touch";
 import { TEXTS_CHECKBOX_V3, MARKETING_CHECKBOX_V3, CALLS_V3, consentFieldsV3 } from "@/lib/sms-consent";
@@ -42,6 +43,7 @@ export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const guard = useBotGuard({ honeypot: false });
+  const hours = useHoursRows();
   const [imageUrls, setImageUrls] = useState<string[]>([]);
 
   const [form, setForm] = useState({
@@ -331,20 +333,23 @@ export default function ContactPage() {
                   {CS.email}
                 </a>
 
-                <div className="border-t border-white/10 mt-6 pt-6">
-                  <div className="text-gold text-xs tracking-[0.3em] uppercase mb-3">
-                    Hours
-                  </div>
-                  {HOURS.map((h) => (
-                    <div
-                      key={h.day}
-                      className="flex justify-between text-white/80 text-sm py-1"
-                    >
-                      <span>{h.day}</span>
-                      <span>{h.time}</span>
+                {/* No hours until the business confirms them in OMM. */}
+                {hours.length > 0 && (
+                  <div className="border-t border-white/10 mt-6 pt-6">
+                    <div className="text-gold text-xs tracking-[0.3em] uppercase mb-3">
+                      Hours
                     </div>
-                  ))}
-                </div>
+                    {hours.map((h) => (
+                      <div
+                        key={h.day}
+                        className="flex justify-between text-white/80 text-sm py-1"
+                      >
+                        <span>{h.day}</span>
+                        <span>{h.time}</span>
+                      </div>
+                    ))}
+                  </div>
+                )}
 
                 <div className="border-t border-white/10 mt-6 pt-6 grid grid-cols-2 gap-3 text-sm">
                   <div>
