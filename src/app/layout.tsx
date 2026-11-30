@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Construction Station | Residential & Commercial Construction",
     description:
-      "Award-winning kitchen and bathroom remodeling in the Inland Empire. Licensed, bonded, insured.",
+      "Kitchen and bathroom remodeling in the Inland Empire. Licensed, bonded, insured.",
     images: [`${SITE_URL}/og.jpg`],
   },
   robots: { index: true, follow: true },

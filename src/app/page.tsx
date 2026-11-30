@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   // Inland Empire. "Southern California" is positioning (Coachella Valley +
   // Temecula work), not a ranking target.
   title: {
-    absolute: "Construction Station | Kitchen & Bath Remodeling in Yucaipa",
+    absolute: "Kitchen & Bath Remodeling in Yucaipa & the Inland Empire | Construction Station",
   },
   // "Since 2008" and the license number are two separate facts, never tied
   // together in one clause (2026-10-02, Greg).

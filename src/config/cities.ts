@@ -46,7 +46,7 @@ export const CITIES: City[] = [
     ],
   },
   { name: "San Bernardino", state: "CA", slug: "san-bernardino", county: "San Bernardino", description: "Full-service contractor serving San Bernardino homeowners", population: "222,000" },
-  { name: "Riverside", state: "CA", slug: "riverside", county: "Riverside", description: "Award-winning kitchen and bathroom remodels in Riverside", population: "310,000" ,
+  { name: "Riverside", state: "CA", slug: "riverside", county: "Riverside", description: "Kitchen and bathroom remodels in Riverside", population: "310,000" ,
     seoDescription: "Riverside remodeling — Wood Streets craftsman restorations to Canyon Crest updates. Historic-district aware, City of Riverside permits handled.",
     localContext: [
       "Remodeling in Riverside means knowing which neighborhoods carry historic weight. In the Wood Streets, exterior-visible changes on contributing craftsman homes can trigger design review, and the right move is restoring rather than replacing — we detail kitchens and baths so the street-facing character never comes into question.",
@@ -138,7 +138,7 @@ export const CITIES: City[] = [
       "Values here still leave room between purchase price and remodel budget, which makes Moreno Valley one of the smartest fix-don't-move markets we serve; the city's Building & Safety counter processes straightforward residential permits without drama.",
     ],
   },
-  { name: "Corona", state: "CA", slug: "corona", county: "Riverside", description: "Award-winning kitchen remodels in Corona, CA", population: "168,000" ,
+  { name: "Corona", state: "CA", slug: "corona", county: "Riverside", description: "Kitchen remodels in Corona, CA", population: "168,000" ,
     seoDescription: "Corona CA remodeling — South Corona HOA tracts to the historic downtown grid. Kitchens, baths & room additions, city permits handled.",
     localContext: [
       "South Corona's hillside tracts toward Cleveland National Forest carry HOA review and a 1990s-2000s housing profile — the remodels are kitchen openings, loft conversions, and outdoor rooms built for canyon evenings. The old downtown grid inside the Circle is a century older and remodels like it.",

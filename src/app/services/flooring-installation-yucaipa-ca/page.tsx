@@ -58,7 +58,7 @@ const STEPS = [
     number: "04",
     title: "Expert Installation",
     description:
-      "Installed to manufacturer spec — no shortcuts, no excuses. Our own W-2 crew, plus trusted licensed subs when a specialty trade is needed.",
+      "Installed to manufacturer spec — no shortcuts, no excuses. Installed by professional installers we've worked with for years, under our license (CSLB #1108879).",
   },
   {
     number: "05",
@@ -183,7 +183,7 @@ export default async function FlooringInstallationPage() {
         eyebrow="Service · Flooring"
         title="Flooring Installation in Yucaipa CA"
         italicWord="Yucaipa CA"
-        subtitle="Hardwood, luxury vinyl plank, laminate, carpet, and tile — installed right the first time by Construction Station's own licensed crew. Serving the Inland Empire since 2008. CSLB #1108879."
+        subtitle="Hardwood, luxury vinyl plank, laminate, carpet, and tile — installed right the first time by professional installers we've worked with for years, under our license (CSLB #1108879). Serving the Inland Empire since 2008."
       />
 
       {/* 2. Trust bar */}
@@ -213,7 +213,7 @@ export default async function FlooringInstallationPage() {
                 existing floors, diagnosing and repairing the subfloor,
                 installing your chosen material, and finishing with trim,
                 baseboards, and transitions that look like they were always
-                there. One call, one crew, one warranty.
+                there. One call, one contract, one warranty.
               </p>
 
               <h2 className="font-display text-navy text-3xl mt-10 mb-4">
@@ -322,7 +322,7 @@ export default async function FlooringInstallationPage() {
                 </strong>{" "}
                 (up to 24&times;48&rdquo;), classic ceramic, subway tile, and
                 natural stone including travertine, slate, and marble. Our
-                tile crews are trained in both{" "}
+                tile installers are trained in both{" "}
                 <strong className="text-navy">
                   rectified and non-rectified settings
                 </strong>
@@ -342,8 +342,9 @@ export default async function FlooringInstallationPage() {
                 project that we bring to a full home remodel.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-4">
-                Our own W-2 crew, plus trusted licensed subs when a specialty trade is needed.
-                It&rsquo;s the same team that floors our kitchen and bathroom
+                Our installers are professionals we&rsquo;ve worked with for
+                years, working under our license (CSLB #1108879). They&rsquo;re
+                the same installers who floor our kitchen and bathroom
                 remodels, which means we
                 know how to work around cabinetry, plumbing stub-outs,
                 transitions between rooms, and other real-world challenges that

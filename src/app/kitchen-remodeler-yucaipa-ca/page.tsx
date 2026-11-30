@@ -117,7 +117,7 @@ const FAQS = [
   },
   {
     q: "Who is the best kitchen remodeler in Yucaipa?",
-    a: "Construction Station has been the Inland Empire's trusted kitchen remodeler since 2008 and is headquartered locally in Yucaipa. We hold California Contractor's License #1108879, carry full liability and workers' compensation insurance, and have completed over 250 kitchens across the Inland Empire — dozens of them right here in Yucaipa neighborhoods including Chapman Heights, Yucaipa Village, and Sand Creek. Unlike national chains or big-box install crews, our team is local, our project managers are reachable, and the crew you meet on day one is the same crew that finishes your kitchen. We're rated 5 stars across Google and Houzz, and we back every kitchen with a 12-month workmanship warranty.",
+    a: "Construction Station has been the Inland Empire's trusted kitchen remodeler since 2008 and is headquartered locally in Yucaipa. We hold California Contractor's License #1108879, carry full liability and workers' compensation insurance, and have completed over 250 kitchens across the Inland Empire — dozens of them right here in Yucaipa neighborhoods including Chapman Heights, Yucaipa Village, and Sand Creek. Unlike national chains or big-box install crews, our team is local, our project managers are reachable, and the crew you meet on day one is the same crew that finishes your kitchen. We're rated 4.8 stars on Google, and we back every kitchen with a 12-month workmanship warranty.",
   },
   {
     q: "How long does a kitchen remodel take in Yucaipa?",
@@ -268,7 +268,7 @@ export default async function KitchenRemodelerYucaipaPage() {
                 {[
                   ["Custom cabinetry", "Fully custom-built and semi-custom options — shaker, slab, inset, and transitional styles. Hardware by Top Knobs, Emtek, and Amerock."],
                   ["Quartz & stone countertops", "Caesarstone, Cambria, Silestone, and natural granite or marble. Every slab walked in person before fabrication. Seams templated digitally."],
-                  ["Open-concept conversions", "Load-bearing wall removal, beam installation, and structural engineering coordinated in-house. We build the full permit package."],
+                  ["Open-concept conversions", "Load-bearing wall removal and beam installation, and we coordinate the structural engineering for you. We build the full permit package."],
                   ["Tile backsplash & flooring", "Subway, penny tile, large-format porcelain, herringbone. Precision leveling systems for large-format floor tile without lippage."],
                   ["Appliance integration", "Wolf, Sub-Zero, Thermador, Bosch, KitchenAid. Rough-in dimensions confirmed before drywall. Venting, dedicated circuits, gas lines."],
                   ["Islands & layout optimization", "Traffic flow, prep zones, seating, prep sinks, waterfall edges, drawer dishwashers — designed around how you actually cook."],
