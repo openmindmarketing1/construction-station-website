@@ -7,7 +7,8 @@ import { CS } from "@/lib/constants";
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
 
 export const metadata: Metadata = {
-  title: "Interior & Exterior Painting",
+  // Says where (2026-11-29); the brand is added once by the layout template.
+  title: "Interior & Exterior Painting, Inland Empire",
   description:
     "Interior and exterior painting across the Inland Empire from Construction Station — on its own or as part of your remodel. Every job is quoted after a free consultation. CSLB #1108879. Call 909-797-6333.",
   alternates: { canonical: "/services/painting" },

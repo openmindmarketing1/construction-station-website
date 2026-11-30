@@ -306,8 +306,12 @@ export default async function ADUCityPage({
             City Guide · {city.region}
           </div>
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1] mb-7">
-            ADU Regulations in{" "}
-            <span className="italic text-gold">{city.name}</span>, California
+            {city.h1 ?? (
+              <>
+                ADU Regulations in{" "}
+                <span className="italic text-gold">{city.name}</span>, California
+              </>
+            )}
           </h1>
           <p className="text-white/80 text-base md:text-lg max-w-3xl mb-9 leading-relaxed">
             Everything you need to know about building an ADU in {city.name} —

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import ServiceHero from "@/components/ServiceHero";
 import TrustBar from "@/components/TrustBar";
 import ProcessSteps from "@/components/ProcessSteps";
@@ -14,12 +15,16 @@ import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
 import { getBusinessHours, hoursSchema } from "@/lib/omm-hours";
 
 export const metadata: Metadata = {
+  // Built around the Yucaipa showroom (2026-11-29, Greg) so "flooring
+  // contractor yucaipa" lands here instead of on the homepage. Showroom
+  // facts are only the ones already on the site: the address and "see
+  // flooring and remodeling materials in person". No typed-in hours.
   title: {
     absolute:
-      "Flooring Installation Yucaipa CA | Construction Station",
+      "Yucaipa Flooring Showroom & Installation | Construction Station",
   },
   description:
-    "Expert flooring installation in Yucaipa CA — hardwood, LVP, laminate, carpet, and tile. Free estimates. Licensed CSLB #1108879. Serving Redlands, Beaumont, Loma Linda & the Inland Empire.",
+    "See flooring and remodeling materials in person at our showroom, 33145 Yucaipa Blvd, Yucaipa. Hardwood, LVP, laminate, carpet and tile installed. Free estimates. CSLB #1108879.",
   alternates: {
     canonical: "/services/flooring-installation-yucaipa-ca",
   },
@@ -209,6 +214,29 @@ export default async function FlooringInstallationPage() {
                 installing your chosen material, and finishing with trim,
                 baseboards, and transitions that look like they were always
                 there. One call, one crew, one warranty.
+              </p>
+
+              <h2 className="font-display text-navy text-3xl mt-10 mb-4">
+                Visit Our Yucaipa Showroom
+              </h2>
+              <p className="text-navy/75 leading-[1.8] mb-5">
+                See flooring and remodeling materials in person at our
+                showroom,{" "}
+                <strong className="text-navy">
+                  33145 Yucaipa Blvd, Yucaipa, CA 92399
+                </strong>
+                . Prefer to choose at home? We bring samples to you, from
+                hundreds of hardwood, LVP, laminate, carpet, and tile options.
+                Founded in 2008 as Carpet Station; now Construction Station
+                Flooring and Design. Our flooring side still operates as
+                Carpet Station. Hours and directions are on our{" "}
+                <Link
+                  href="/contact"
+                  className="text-gold-dark underline decoration-gold/50 hover:text-navy transition-colors"
+                >
+                  contact page
+                </Link>
+                .
               </p>
 
               <h2 className="font-display text-navy text-3xl mt-10 mb-4">

@@ -13,9 +13,11 @@ import {
 } from "@/lib/omm-reviews";
 
 export const metadata: Metadata = {
-  title: "About Us",
+  // Descriptive, unique title (2026-11-29): "About Us" told Google nothing.
+  // "BBB A+" removed — unconfirmed since 2026-10-12.
+  title: { absolute: "About Construction Station | Yucaipa Contractor Since 2008" },
   description:
-    "Meet Gregory Pilon and Gustavo Mancilla — the owners behind Construction Station. Founded in 2008 as Carpet Station; now Construction Station Flooring and Design. Licensed GC CSLB #1108879, BBB A+.",
+    "Meet Gregory Pilon and Gustavo Mancilla, the owners behind Construction Station. Founded in 2008 as Carpet Station; now Construction Station Flooring and Design. CSLB #1108879.",
   alternates: { canonical: "/about" },
 };
 
@@ -34,7 +36,7 @@ const timeline = (reviews: ReviewSummary | null) => [
     year: "Today",
     event: `${reviews ? `${reviewCountLabel(reviews.count)}. ` : ""}16+ cities. One team.`,
     detail:
-      "Licensed General Contractor (CSLB #1108879), BBB A+ accredited, serving the Inland Empire from Redlands to Riverside, Yucaipa to Victorville.",
+      "Licensed General Contractor (CSLB #1108879), serving the Inland Empire from Redlands to Riverside, Yucaipa to Victorville.",
   },
 ];
 
@@ -97,12 +99,13 @@ const WHY_US = [
   },
 ];
 
-// Live Google rating, or (no live numbers) the BBB rating in its place.
+// Live Google rating, or (no live numbers) no rating stat at all — the old
+// "BBB A+" fallback was an unconfirmed claim (removed 2026-11-29).
 const trustStats = (reviews: ReviewSummary | null) => [
   { value: "2008", label: "Founded in" },
-  reviews
-    ? { value: `${formatRating(reviews.rating)}★`, label: `From ${reviewCountLabel(reviews.count)}` }
-    : { value: "A+", label: "BBB rated" },
+  ...(reviews
+    ? [{ value: `${formatRating(reviews.rating)}★`, label: `From ${reviewCountLabel(reviews.count)}` }]
+    : []),
   { value: "16+", label: "Inland Empire cities served" },
   { value: "#1108879", label: "CSLB License" },
 ];
@@ -110,7 +113,7 @@ const trustStats = (reviews: ReviewSummary | null) => [
 const FAQS = [
   {
     q: "Are you licensed and insured?",
-    a: "Yes. Construction Station is a licensed general contractor in California (CSLB #1108879), and we carry full insurance. We're also BBB A+ rated, and our customers' Google reviews are on our reviews page.",
+    a: "Yes. Construction Station is a licensed general contractor in California (CSLB #1108879), and we carry full insurance. Our customers' Google reviews are on our reviews page.",
   },
   {
     q: "Do you offer a warranty?",
@@ -138,7 +141,7 @@ const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: [
-    { "@type": "Question", name: "Are you licensed and insured?", acceptedAnswer: { "@type": "Answer", text: "Yes. Construction Station is a licensed general contractor in California (CSLB #1108879), and we carry full insurance. We're also BBB A+ rated, and our customers' Google reviews are on our reviews page." } },
+    { "@type": "Question", name: "Are you licensed and insured?", acceptedAnswer: { "@type": "Answer", text: "Yes. Construction Station is a licensed general contractor in California (CSLB #1108879), and we carry full insurance. Our customers' Google reviews are on our reviews page." } },
     { "@type": "Question", name: "Do you offer a warranty?", acceptedAnswer: { "@type": "Answer", text: "Yes. We warranty all of our workmanship for 12 months from the date of installation, and many of the products we install carry their own, longer manufacturer warranties." } },
     { "@type": "Question", name: "Do you offer financing?", acceptedAnswer: { "@type": "Answer", text: "Yes — we offer financing options, and you can find the details in the financing section of our website." } },
     { "@type": "Question", name: "Do you handle permitting?", acceptedAnswer: { "@type": "Answer", text: "Yes. When a project calls for permits — or when a customer requests them — we manage the entire permitting process from application through final inspection." } },

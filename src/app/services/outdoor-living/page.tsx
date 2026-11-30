@@ -11,12 +11,14 @@ import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
 export const metadata: Metadata = {
   // `absolute` bypasses the root layout's "%s | Construction Station" template
   // so the brand isn't appended twice.
+  // 2026-11-29: shortened (was 85 chars), and the description now says only
+  // what the page body says — the body offers Alumawood, never "Duralum".
   title: {
     absolute:
-      "Patio Cover Installation Yucaipa CA | Aluminum & Duralum Covers | Construction Station",
+      "Patio Covers & Outdoor Living in Yucaipa | Construction Station",
   },
   description:
-    "Professional patio cover installation in Yucaipa CA. Aluminum, Duralum, and wood patio covers. Licensed contractor, free estimates. Call (909) 797-6333.",
+    "Alumawood and custom wood patio covers, pergolas, outdoor kitchens and concrete patios in Yucaipa, Redlands and across the Inland Empire. Free estimates. Call (909) 797-6333.",
   alternates: { canonical: "/services/outdoor-living" },
 };
 

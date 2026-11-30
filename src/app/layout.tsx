@@ -102,7 +102,16 @@ export default async function RootLayout({
         {/* Google tag (gtag.js) — GA4 + Google Ads. lazyOnload (2026-08-21):
             gtag was 230ms+ of main-thread work inside the Lighthouse TBT
             window on throttled mobile; loading after window.load keeps the
-            pageview + Ads config intact while freeing first-load. */}
+            pageview + Ads config intact while freeing first-load.
+
+            GA4 reports only from the live site (2026-11-29): Vercel previews
+            and localhost were landing in the production property. The
+            hostname is hardcoded on purpose — an env var that is unset on
+            deploy is how this tag went missing once before. The apex is
+            canonical (www 301s to it in next.config.mjs). The loader URL alone
+            sends no GA4 hit (checked headless: 0 collect requests on
+            localhost). Google Ads is deliberately unchanged and still
+            configures on every host. */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-CG9QRL26H7"
           strategy="lazyOnload"
@@ -112,7 +121,9 @@ export default async function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-CG9QRL26H7');
+            if (location.hostname === 'constructionstation.com') {
+              gtag('config', 'G-CG9QRL26H7');
+            }
             gtag('config', 'AW-16750133133');
           `}
         </Script>

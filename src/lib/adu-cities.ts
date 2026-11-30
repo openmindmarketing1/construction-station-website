@@ -52,6 +52,10 @@ export type ADUCity = {
   // the regulations start. Under 100 words, one CTA. Highland only for now
   // (2026-10-02); see services/adu/[city]/page.tsx.
   builderIntro?: string;
+  // Optional H1 override for a city whose seoTitle leads with "ADU Builder":
+  // the H1 then matches the title instead of reading "ADU Regulations in …".
+  // The regulations content below stays. Highland only (2026-11-29).
+  h1?: string;
   // City pre-approved / permit-ready ADU plan program. Always present (defaults
   // to { available: false }); merged in from PRE_APPROVED_BY_SLUG below.
   preApprovedPlans: CityPreApprovedProgram;
@@ -179,6 +183,7 @@ const BASE_CITIES: Omit<ADUCity, "regionKey" | "preApprovedPlans">[] = [
     // "Since 2008" and the license number are two separate facts, never tied
     // together in one clause (Greg).
     seoTitle: "ADU Builder in Highland, CA — Design, Permits & Build | Construction Station",
+    h1: "ADU Builder in Highland, CA",
     seoDescription:
       "ADU builder in Highland, CA — design, City of Highland permits, and construction under one contract. Serving the Inland Empire since 2008. CSLB #1108879. Free 3D rendering & line-item quote.",
     builderIntro:

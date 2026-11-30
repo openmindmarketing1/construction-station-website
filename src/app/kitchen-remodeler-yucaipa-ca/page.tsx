@@ -16,9 +16,11 @@ import { getBusinessHours, hoursSchema } from "@/lib/omm-hours";
 import { PRICES, PRICE_NOTE } from "@/lib/prices";
 
 export const metadata: Metadata = {
+  // Kitchen only (2026-11-29, Greg): the old "Kitchen & Bathroom … |
+  // Affordable" title split Yucaipa kitchen searches across four pages.
   title: {
     absolute:
-      "Kitchen & Bathroom Remodel Yucaipa CA | Affordable",
+      "Kitchen Remodeling in Yucaipa, CA | Construction Station",
   },
   description:
     "Construction Station is Yucaipa's kitchen remodeler — custom cabinets, quartz countertops, tile work, and open-concept transformations. Free in-home consultation. CSLB #1108879. (909) 797-6333.",

@@ -22,8 +22,14 @@ import { getBusinessHours, hoursSchema } from "@/lib/omm-hours";
 // Self-canonical — the root layout deliberately sets none (see layout.tsx).
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  // "Southern California" is positioning (Coachella Valley + Temecula work),
-  // not a ranking target — the H1 and title stay on the Inland Empire.
+  // Title names Yucaipa (Greg, 2026-11-29, reversing the 2026-10-02 "title
+  // stays on the Inland Empire" call): Google ranks this page at 8–17 for
+  // ~1,300 Yucaipa remodeling impressions per 90 days. The H1 stays on the
+  // Inland Empire. "Southern California" is positioning (Coachella Valley +
+  // Temecula work), not a ranking target.
+  title: {
+    absolute: "Construction Station | Kitchen & Bath Remodeling in Yucaipa",
+  },
   // "Since 2008" and the license number are two separate facts, never tied
   // together in one clause (2026-10-02, Greg).
   description:
@@ -127,7 +133,7 @@ export default async function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
             {[
               {
-                label: "Kitchen Remodel Yucaipa CA",
+                label: "Kitchen Remodeling in Yucaipa",
                 href: "/kitchen-remodeler-yucaipa-ca",
                 note: "Custom kitchens — free in-home consultation",
               },
@@ -137,9 +143,9 @@ export default async function Home() {
                 note: "Detached ADUs, garage conversions, JADUs",
               },
               {
-                label: "Flooring Installation Yucaipa",
+                label: "Yucaipa Flooring Showroom & Installation",
                 href: "/services/flooring-installation-yucaipa-ca",
-                note: "Hardwood, LVP, tile — full service",
+                note: "Showroom at 33145 Yucaipa Blvd — hardwood, LVP, tile",
               },
               {
                 label: "Bathroom Remodeling",
@@ -159,6 +165,22 @@ export default async function Home() {
               </Link>
             ))}
           </div>
+          {/* Body links to pages Google had only reached through the nav and
+              footer ("Discovered – currently not indexed", 2026-11). */}
+          <p className="text-center text-navy/70 text-sm mt-8">
+            Also from our Yucaipa team:{" "}
+            <Link href="/services/outdoor-living" className="text-gold-dark underline decoration-gold/50 hover:text-navy transition-colors">
+              patio covers &amp; outdoor living
+            </Link>
+            {" · "}
+            <Link href="/services/painting" className="text-gold-dark underline decoration-gold/50 hover:text-navy transition-colors">
+              interior &amp; exterior painting
+            </Link>
+            {" · "}
+            <Link href="/about" className="text-gold-dark underline decoration-gold/50 hover:text-navy transition-colors">
+              meet the owners and team
+            </Link>
+          </p>
         </div>
       </section>
 
