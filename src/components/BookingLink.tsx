@@ -1,22 +1,23 @@
 "use client";
 
 import { useEffect, useState, type AnchorHTMLAttributes } from "react";
-import { BOOKING_URL, bookingUrlWithAttribution, type BookingProject } from "@/lib/booking";
+import { BOOKING_URL, IN_HOME_TYPE, bookingUrlWithAttribution, type BookingProject } from "@/lib/booking";
 import { readFirstTouch } from "@/lib/first-touch";
 
 // A Book / Schedule button: a link to CS's OMM booking page. The server
 // renders the plain BOOKING_URL; on mount the visitor's UTMs, ad click id and
 // landing page (first touch / last click, src/lib/first-touch.ts) are added,
-// so a booking is credited to the same click a form lead would be.
+// so a booking is credited to the same click a form lead would be, plus this
+// page's address and the appointment type (in-home unless the page says).
 export default function BookingLink({
   project,
-  type,
+  type = IN_HOME_TYPE,
   children,
   ...rest
 }: Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href"> & {
   /** Preset answer to the booking page's "What's your project?". */
   project?: BookingProject;
-  /** Preset appointment type, by name slug (e.g. "phone-consultation"). */
+  /** Preset appointment type, by name slug; in-home unless given (e.g. PHONE_TYPE). */
   type?: string;
 }) {
   const [href, setHref] = useState(BOOKING_URL);
@@ -27,6 +28,7 @@ export default function BookingLink({
         pageParams: new URLSearchParams(window.location.search),
         project,
         type,
+        pageHref: window.location.href,
       })
     );
   }, [project, type]);

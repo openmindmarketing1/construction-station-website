@@ -4,6 +4,7 @@ import JsonLd from "@/components/JsonLd";
 import CtvCallBar from "@/components/CtvCallBar";
 import CtvQuickForm from "@/components/CtvQuickForm";
 import { BookOnlineButton } from "@/components/BookingLink";
+import { PHONE_TYPE } from "@/lib/booking";
 import { CS, REVIEWS } from "@/lib/constants";
 import { MISSED_CALL_LINE } from "@/lib/callback-promise";
 import { formatRating, getReviewSummary } from "@/lib/omm-reviews";
@@ -24,8 +25,9 @@ import { formatRating, getReviewSummary } from "@/lib/omm-reviews";
 //     the reason this page belongs on constructionstation.com and not on
 //     openmindmarketing.ai — the pixel is installed here and nowhere else.
 //     Lead events fire on tap-to-call and form success. Online bookings open
-//     OMM's booking page in a new tab, which this page can't see, so a
-//     booking does not fire a Vibe lead here.
+//     OMM's booking page in a new tab; that page fires the Vibe lead (same
+//     pixel) itself once the booking is confirmed (OMM
+//     src/lib/scheduler/conversion-tags.ts).
 //
 //  3. NOINDEX. It must not compete with the rest of the site or pick up
 //     organic traffic that would muddy CTV attribution. No canonical, not in
@@ -424,7 +426,7 @@ export default async function CtvRemodelingPage() {
               makes sense to come out and measure after that, we&rsquo;ll set
               that up separately.
             </p>
-            <BookOnlineButton type="phone-consultation" label="Pick a Time for Your Call" />
+            <BookOnlineButton type={PHONE_TYPE} label="Pick a Time for Your Call" />
           </div>
         </section>
 
