@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     template: "%s | Construction Station",
   },
   description:
-    "Serving the Inland Empire since 2008. CSLB #1108879. Kitchen remodeling, bathroom renovations, ADUs, room additions. Free design session worth $299. Call 909-797-6333.",
+    "Serving the Inland Empire since 2008. CSLB #1108879. Kitchens, bathrooms, ADUs, additions. Design session: a $299 value — free for new clients. 909-797-6333.",
   keywords: [
     "kitchen remodeling",
     "bathroom remodeling",

@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   // "Since 2008" and the license number are two separate facts, never tied
   // together in one clause (2026-10-02, Greg).
   description:
-    "Southern California contractor serving the Inland Empire since 2008. CSLB #1108879. Kitchen and bathroom remodeling, ADUs, room additions. Free design session worth $299. Call 909-797-6333.",
+    "Serving the Inland Empire since 2008. CSLB #1108879. Kitchen & bathroom remodeling, ADUs. Design session: a $299 value — free for new clients. 909-797-6333.",
 };
 
 export default async function Home() {
@@ -187,7 +187,7 @@ export default async function Home() {
       <RecentPosts />
       <CtaSection
         heading="Ready to Start Your Project?"
-        subheading="Free design session — normally $299. Book yours today and get a 3D rendering plus a line-item estimate within a week."
+        subheading="Your design session is a $299 value — free for new clients. Book yours today and get a 3D rendering plus a line-item estimate within a week."
       />
     </>
   );

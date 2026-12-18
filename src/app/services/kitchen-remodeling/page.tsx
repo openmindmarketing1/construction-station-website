@@ -50,7 +50,7 @@ const STEPS = [
   {
     number: "01",
     title: "Free Design Consultation",
-    description: "60-minute in-home walkthrough. Normally $299 — free for new clients.",
+    description: "60-minute in-home walkthrough. A $299 value — free for new clients.",
   },
   {
     number: "02",
@@ -133,7 +133,7 @@ const FAQS = [
   },
   {
     q: "Do you offer kitchen design services?",
-    a: "Yes. Every kitchen remodel starts with a free in-home design consultation — normally $299, included at no charge for new clients. Our designer measures your space, discusses your lifestyle and cooking habits, reviews your inspiration images, and develops a floor plan with cabinet layout. We then produce 3D photorealistic renderings showing the finished kitchen — every cabinet, countertop, tile, and fixture — before any order is placed. The design process is included in your project cost; we don't charge separately for revisions. Our goal is for you to love the design on paper before construction begins.",
+    a: "Yes. Every kitchen remodel starts with an in-home design consultation — a $299 value, free for new clients. Our designer measures your space, discusses your lifestyle and cooking habits, reviews your inspiration images, and develops a floor plan with cabinet layout. We then produce 3D photorealistic renderings showing the finished kitchen — every cabinet, countertop, tile, and fixture — before any order is placed. The design process is included in your project cost; we don't charge separately for revisions. Our goal is for you to love the design on paper before construction begins.",
   },
 ];
 
@@ -160,7 +160,7 @@ export default function KitchenRemodelingPage() {
       "@type": "Offer",
       price: "0",
       priceCurrency: "USD",
-      description: "Free in-home design consultation (normally $299)",
+      description: "In-home design consultation: a $299 value — free for new clients",
     },
   };
 
@@ -402,7 +402,7 @@ export default function KitchenRemodelingPage() {
             </h2>
             <p className="text-navy/65 max-w-lg mx-auto text-sm leading-relaxed">
               Book your free 60-minute design consultation directly on our
-              calendar. Normally $299 — free for new clients. No obligation,
+              calendar. A $299 value — free for new clients. No obligation,
               no high-pressure pitch.
             </p>
           </div>

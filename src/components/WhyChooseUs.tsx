@@ -10,8 +10,8 @@ const ITEMS = [
   {
     n: "02",
     title: "Free Design Sessions",
-    body: "Most contractors charge $299+ for a design consultation. New clients get ours free — including a custom 3D rendering and detailed line-item estimate.",
-    pull: "$299 design — free for new clients",
+    body: "Your design consultation is a $299 value — free for new clients, including a custom 3D rendering and detailed line-item estimate.",
+    pull: "$299 value — free for new clients",
   },
   {
     n: "03",

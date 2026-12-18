@@ -55,7 +55,7 @@ const STEPS = [
     number: "01",
     title: "Free In-Home Consultation",
     description:
-      "We come to your Yucaipa home, measure the space, and discuss your vision. Normally $299 — free for new clients.",
+      "We come to your Yucaipa home, measure the space, and discuss your vision. A $299 value — free for new clients.",
   },
   {
     number: "02",
@@ -174,7 +174,7 @@ const serviceSchema = {
     "@type": "Offer",
     price: "0",
     priceCurrency: "USD",
-    description: "Free in-home kitchen design consultation (normally $299)",
+    description: "In-home kitchen design consultation: a $299 value — free for new clients",
   },
 };
 
@@ -580,7 +580,7 @@ export default async function KitchenRemodelerYucaipaPage() {
             </h2>
             <p className="text-navy/65 max-w-lg mx-auto text-sm leading-relaxed">
               Book your free 60-minute kitchen design consultation for your Yucaipa
-              home. Normally $299 — free for new clients. No obligation, no
+              home. A $299 value — free for new clients. No obligation, no
               high-pressure pitch. CSLB {CS.license}.
             </p>
           </div>

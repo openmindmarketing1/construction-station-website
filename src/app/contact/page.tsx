@@ -134,7 +134,7 @@ export default function ContactPage() {
             Get your <span className="italic text-gold">free</span> estimate.
           </Reveal>
           <p className="text-white/75 max-w-xl text-base md:text-lg">
-            No obligation. Our design consultations are normally $299 — free
+            No obligation. Our design consultations are a $299 value — free
             for new clients. {CALLBACK_PROMISE_SHORT}
           </p>
         </div>

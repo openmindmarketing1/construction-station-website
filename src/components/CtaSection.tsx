@@ -19,7 +19,7 @@ type Props = {
 
 export default function CtaSection({
   heading,
-  subheading = "Free design session — normally $299. Book yours today.",
+  subheading = "Your design session is a $299 value — free for new clients. Book yours today.",
   showForm = false,
 }: Props) {
   const [name, setName] = useState("");

@@ -5,7 +5,7 @@ import { getBusinessHours, splitHoursLine } from "@/lib/omm-hours";
 export const metadata: Metadata = {
   title: "Get a Free Estimate",
   description:
-    "Book your free design consultation — normally $299, free for new clients. Construction Station serves the Inland Empire. Call 909-797-6333 or fill out our estimate form.",
+    "Book your design consultation: a $299 value — free for new clients. Serving the Inland Empire. Call 909-797-6333 or fill out our estimate form.",
   alternates: { canonical: "/contact" },
 };
 

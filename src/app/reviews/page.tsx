@@ -211,7 +211,7 @@ export default async function ReviewsPage() {
 
       <CtaSection
         heading="Ready to start your project?"
-        subheading="Free design session — normally $299. Book yours today and see why our customers keep coming back."
+        subheading="Your design session is a $299 value — free for new clients. Book yours today and see why our customers keep coming back."
       />
     </>
   );
