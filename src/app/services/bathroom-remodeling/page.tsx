@@ -50,7 +50,7 @@ const STEPS = [
   {
     number: "05",
     title: "Final Walkthrough",
-    description: "12-month workmanship warranty + lifetime tile warranty.",
+    description: "12-month workmanship warranty, plus the manufacturer's warranty on materials.",
   },
 ];
 
@@ -65,7 +65,7 @@ const FAQS = [
   },
   {
     q: "What does the bathroom remodel process look like?",
-    a: "Our process: (1) Demolition — all existing tile, fixtures, vanity, and flooring down to studs; (2) Rough plumbing — relocate or rough in new drain, supply, or vent lines; (3) Rough electrical — new circuits, exhaust fan, and lighting rough-in; (4) Waterproofing — Schluter Kerdi, Wedi panels, or RedGard membrane on all shower walls; (5) Backer board installation in wet areas; (6) Tile installation — shower walls, shower floor, and floor tile; (7) Drywall and paint; (8) Flooring; (9) Vanity and countertop; (10) Plumbing finish — faucets, showerheads, toilets; (11) Electrical finish — light fixtures, exhaust fan, outlets; (12) Accessories — towel bars, mirrors, toilet paper holders; (13) Final cleanup and walkthrough.",
+    a: "Our process: (1) Demolition — all existing tile, fixtures, vanity, and flooring down to studs; (2) Rough plumbing — relocate or rough in new drain, supply, or vent lines; (3) Rough electrical — new circuits, exhaust fan, and lighting rough-in; (4) Waterproofing — a waterproofing membrane system on all shower walls; (5) Backer board installation in wet areas; (6) Tile installation — shower walls, shower floor, and floor tile; (7) Drywall and paint; (8) Flooring; (9) Vanity and countertop; (10) Plumbing finish — faucets, showerheads, toilets; (11) Electrical finish — light fixtures, exhaust fan, outlets; (12) Accessories — towel bars, mirrors, toilet paper holders; (13) Final cleanup and walkthrough.",
   },
   {
     q: "Can you convert a bathtub to a walk-in shower?",
@@ -85,7 +85,7 @@ const FAQS = [
   },
   {
     q: "How do I choose a shower system?",
-    a: "Start with basic configuration: single showerhead vs. rain head vs. combination. Then select valve brand — Kohler, Moen, Delta, Grohe, and Hansgrohe represent different price-to-quality tiers. Consider add-ons: body spray jets (require a high-capacity water heater), handheld, thermostatic valve (precise temperature control, ideal for families). For most full bathroom remodels, we recommend a thermostatic system with rain head and handheld — approximately $800–$2,500 in fixtures depending on brand. Body sprays and steam generators are luxury upgrades that add to scope. We guide you based on your budget and existing water heater capacity.",
+    a: "Start with basic configuration: single showerhead vs. rain head vs. combination. Then select the valve — manufacturers cover different price-to-quality tiers. Consider add-ons: body spray jets (require a high-capacity water heater), handheld, thermostatic valve (precise temperature control, ideal for families). For most full bathroom remodels, we recommend a thermostatic system with rain head and handheld — approximately $800–$2,500 in fixtures depending on the fixtures you choose. Body sprays and steam generators are luxury upgrades that add to scope. We guide you based on your budget and existing water heater capacity.",
   },
   {
     q: "Can you add a bathroom to my home?",
@@ -97,7 +97,7 @@ const FAQS = [
   },
   {
     q: "How do I prevent mold in a remodeled bathroom?",
-    a: "Mold prevention starts in construction. The most important factor is proper waterproofing — we use Schluter Kerdi membrane or Wedi panels on all shower walls, never mastic adhesive (which is not waterproof long-term). Niches, curbs, and benches are pre-sloped and membrane-wrapped. Beyond construction: install a properly sized exhaust fan (at minimum 1 CFM per square foot of bathroom area) that vents to the exterior; use grout sealer annually in the shower; squeegee glass after each use; run the exhaust fan for 20–30 minutes after showering. A well-waterproofed bathroom with proper ventilation rarely develops mold issues under normal residential use.",
+    a: "Mold prevention starts in construction. The most important factor is proper waterproofing — we use a waterproofing membrane system on all shower walls, never mastic adhesive (which is not waterproof long-term). Niches, curbs, and benches are pre-sloped and membrane-wrapped. Beyond construction: install a properly sized exhaust fan (at minimum 1 CFM per square foot of bathroom area) that vents to the exterior; use grout sealer annually in the shower; squeegee glass after each use; run the exhaust fan for 20–30 minutes after showering. A well-waterproofed bathroom with proper ventilation rarely develops mold issues under normal residential use.",
   },
   {
     q: "What is a wet room and is it right for my home?",
@@ -172,24 +172,22 @@ export default function BathroomRemodelingPage() {
                 refresh to a full primary suite gut renovation.{" "}
                 <strong className="text-navy">Walk-in showers</strong> —
                 including curbless, zero-threshold designs — are our most
-                requested upgrade. We waterproof with Schluter Kerdi or
-                Wedi systems before any tile goes down. Linear drains,
+                requested upgrade. We install a waterproofing
+                membrane system before any tile goes down. Linear drains,
                 rainfall heads, body sprays, and frameless glass are all
                 part of the conversation.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Freestanding tubs</strong>{" "}
-                from Kohler, Victoria + Albert, and MTI Baths are installed
-                with proper structural support and floor-mounted filler
+                are installed with proper structural support and floor-mounted filler
                 lines. We coordinate with structural engineers when cast
                 iron tubs require reinforced floor joists.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Tile work and waterproofing</strong>{" "}
                 is what separates a 5-year bathroom from a 30-year
-                bathroom. We never use mastic in wet areas. We use Schluter
-                Kerdi, Wedi panels, or RedGard liquid membrane behind every
-                shower wall. Niches, benches, and curbs are pre-sloped and
+                bathroom. We never use mastic in wet areas. We use a
+                waterproofing membrane system behind every shower wall. Niches, benches, and curbs are pre-sloped and
                 membrane-wrapped.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
@@ -210,9 +208,9 @@ export default function BathroomRemodelingPage() {
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Flooring</strong> uses
                 large-format porcelain tile, natural stone, or premium
-                LVP. Heated floors (Schluter Ditra-Heat or WarmlyYours)
-                are an affordable upgrade, with lifetime element
-                warranties.
+                LVP. Heated floors are an affordable upgrade, and the
+                heating system is backed by the manufacturer&rsquo;s
+                warranty.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Accessibility upgrades</strong>{" "}

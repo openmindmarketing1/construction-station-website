@@ -90,13 +90,13 @@ const PROJECTS = [
     year: "2025",
     scope: "Full gut remodel — shaker cabinets, quartz waterfall island, new hardwood floors, relocated gas range",
     before: "Closed galley layout with popcorn ceilings and laminate counters from 1988",
-    after: "Open-concept L-shape, 12 ft quartz island, Wolf 36\" range, custom range hood",
+    after: "Open-concept L-shape, 12 ft quartz island, 36\" pro-style range, custom range hood",
     budget: "$82,000",
   },
   {
     neighborhood: "Yucaipa Village Area",
     year: "2024",
-    scope: "Mid-range refresh — new Shiloh cabinetry, Cambria countertops, tile backsplash, Bosch appliance package",
+    scope: "Mid-range refresh — new semi-custom cabinetry, quartz countertops, tile backsplash, new appliance package",
     before: "Builder-grade oak cabinets with peel-and-stick backsplash",
     after: "White shaker soft-close cabinets, Calacatta Quartz counters, subway tile backsplash, under-cabinet lighting",
     budget: "$48,000",
@@ -106,7 +106,7 @@ const PROJECTS = [
     year: "2024",
     scope: "Open-concept conversion — load-bearing wall removed, new island added, full cabinetry and appliance replacement",
     before: "Closed kitchen disconnected from family room — no island, no sight lines to backyard",
-    after: "Open plan, 10 ft island with breakfast bar seating, waterfall quartz edge, Thermador appliance suite",
+    after: "Open plan, 10 ft island with breakfast bar seating, waterfall quartz edge, high-end appliance suite",
     budget: "$96,000",
   },
 ];
@@ -122,7 +122,7 @@ const FAQS = [
   },
   {
     q: "How long does a kitchen remodel take in Yucaipa?",
-    a: `${KITCHEN_TIMELINE} City of Yucaipa Building & Safety permits for kitchen work are typically issued within 2–3 weeks, and we file for permits before demo so the permit is in hand the day work starts. We give every client a written project calendar before signing — and we hit our dates.`,
+    a: `${KITCHEN_TIMELINE} City of Yucaipa Building & Safety permits for kitchen work are typically issued within 2–3 weeks, and we file for permits before demo so the permit is in hand the day work starts. We give every client a written project calendar before signing.`,
   },
   {
     q: "Do you pull permits for kitchen remodels in Yucaipa?",
@@ -266,11 +266,11 @@ export default async function KitchenRemodelerYucaipaPage() {
               </p>
               <ul className="list-none space-y-3 mb-6">
                 {[
-                  ["Custom cabinetry", "Fully custom-built and semi-custom options — shaker, slab, inset, and transitional styles. Hardware by Top Knobs, Emtek, and Amerock."],
-                  ["Quartz & stone countertops", "Caesarstone, Cambria, Silestone, and natural granite or marble. Every slab walked in person before fabrication. Seams templated digitally."],
+                  ["Custom cabinetry", "Fully custom-built and semi-custom options — shaker, slab, inset, and transitional styles."],
+                  ["Quartz & stone countertops", "Quartz, quartzite, and natural granite or marble. Every slab walked in person before fabrication. Seams templated digitally."],
                   ["Open-concept conversions", "Load-bearing wall removal and beam installation, and we coordinate the structural engineering for you. We build the full permit package."],
                   ["Tile backsplash & flooring", "Subway, penny tile, large-format porcelain, herringbone. Precision leveling systems for large-format floor tile without lippage."],
-                  ["Appliance integration", "Wolf, Sub-Zero, Thermador, Bosch, KitchenAid. Rough-in dimensions confirmed before drywall. Venting, dedicated circuits, gas lines."],
+                  ["Appliance integration", "Mid-grade to luxury appliances. Rough-in dimensions confirmed before drywall. Venting, dedicated circuits, gas lines."],
                   ["Islands & layout optimization", "Traffic flow, prep zones, seating, prep sinks, waterfall edges, drawer dishwashers — designed around how you actually cook."],
                 ].map(([title, desc]) => (
                   <li key={title} className="flex gap-3">

@@ -40,7 +40,7 @@ const STEPS = [
     number: "02",
     title: "Permit-Set Drawings",
     description:
-      "Our drafting team produces permit-ready architectural and MEP drawings coordinated with your designer or architect.",
+      "We coordinate permit-ready architectural and MEP drawings with your designer or architect.",
   },
   {
     number: "03",
@@ -69,7 +69,7 @@ const FAQS = [
   },
   {
     q: "Do you do tenant improvements?",
-    a: "Yes — TIs are a core part of our commercial business. We execute tenant improvements for office tenants, medical and dental practices, fitness studios, salons, urgent care clinics, and specialty retail. Our scope covers everything from demising walls and MEP rough-ins to suspended ceilings, flooring, millwork, and final finishes. We produce permit-ready drawings in-house and handle all city submittals, plan check responses, and inspections.",
+    a: "Yes — TIs are a core part of our commercial business. We execute tenant improvements for office tenants, medical and dental practices, fitness studios, salons, urgent care clinics, and specialty retail. Our scope covers everything from demising walls and MEP rough-ins to suspended ceilings, flooring, millwork, and final finishes. We coordinate permit-ready drawings and handle all city submittals, plan check responses, and inspections.",
   },
   {
     q: "Can you build out a restaurant space?",
@@ -194,7 +194,7 @@ export default function CommercialPage() {
                 permit timelines are less predictable, and a delayed Certificate
                 of Occupancy carries real financial consequences for your
                 business. We&rsquo;ve built our commercial practice around
-                eliminating those risks — with in-house permit drawings,
+                eliminating those risks — with permit drawings we coordinate,
                 published milestone schedules, and a single project manager
                 accountable from groundbreak to CO.
               </p>
@@ -273,8 +273,8 @@ export default function CommercialPage() {
                   urgent care centers across the Inland Empire.
                 </p>
                 <p className="text-navy/75 leading-[1.8]">
-                  We produce permit-ready architectural drawings in-house,
-                  coordinate with structural and MEP engineers when required,
+                  We coordinate permit-ready architectural drawings, along with
+                  structural and MEP engineers when required,
                   and manage all city plan check interactions. Most TI projects
                   in Inland Empire jurisdictions reach permit approval within
                   3–6 weeks of submittal. We track every plan check comment in
@@ -549,8 +549,8 @@ export default function CommercialPage() {
                 body: "One project manager from permit submittal through Certificate of Occupancy. No passing blame between GC and subs.",
               },
               {
-                title: "In-House Permit Drawings",
-                body: "We produce permit-ready architectural drawings in-house, eliminating the gap between architect delivery and contractor execution.",
+                title: "Permit Drawings We Coordinate",
+                body: "We coordinate permit-ready architectural drawings, closing the gap between architect delivery and contractor execution.",
               },
               {
                 title: `Licensed ${CS.license}`,

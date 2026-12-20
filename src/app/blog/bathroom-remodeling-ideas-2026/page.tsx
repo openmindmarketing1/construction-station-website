@@ -58,10 +58,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "What flooring brands does Construction Station carry?",
+      name: "What flooring does Construction Station carry?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We carry Anderson Tuftex, Shaw Floors, Mannington, Mohawk, American Olean, Armstrong Flooring, Bruce Flooring, and more. Visit Carpet Station, our sister company at carpet-station.com, for flooring samples.",
+        text: "We carry carpet, hardwood, luxury vinyl plank, laminate, and tile. Visit Carpet Station, our sister company at carpet-station.com, for flooring samples.",
       },
     },
     {
@@ -226,8 +226,8 @@ export default function Page() {
               a: "Porcelain tile and waterproof luxury vinyl plank (LVP) are the two best options. Both resist mineral buildup and clean up easily. Natural stone looks gorgeous but needs regular sealing.",
             },
             {
-              q: "What flooring brands does Construction Station carry?",
-              a: "We carry Anderson Tuftex, Shaw Floors, Mannington, Mohawk, American Olean, Armstrong Flooring, Bruce Flooring, and more. Visit Carpet Station, our sister company at carpet-station.com, for flooring samples.",
+              q: "What flooring does Construction Station carry?",
+              a: "We carry carpet, hardwood, luxury vinyl plank, laminate, and tile. Visit Carpet Station, our sister company at carpet-station.com, for flooring samples.",
             },
             {
               q: "Can you remodel a bathroom without moving the plumbing?",

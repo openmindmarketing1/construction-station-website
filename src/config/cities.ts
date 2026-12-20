@@ -51,7 +51,7 @@ export const CITIES: City[] = [
     localContext: [
       "Remodeling in Riverside means knowing which neighborhoods carry historic weight. In the Wood Streets, exterior-visible changes on contributing craftsman homes can trigger design review, and the right move is restoring rather than replacing — we detail kitchens and baths so the street-facing character never comes into question.",
       "Canyon Crest and Mission Grove are a different job entirely: 1970s-90s stock where the work is opening up compartmentalized floor plans and updating the original systems. UCR's faculty and staff make up a steady share of our clients on that side of town.",
-      "City of Riverside runs its own Building & Safety with online plan check, and our drawings go through it regularly. For the older grid — anything near downtown or Victoria Avenue's citrus-era homes — budget conversations start with what is behind the plaster, and we scope exploratory work honestly.",
+      "City of Riverside runs its own Building & Safety with online plan check, and the plans we submit go through it regularly. For the older grid — anything near downtown or Victoria Avenue's citrus-era homes — budget conversations start with what is behind the plaster, and we scope exploratory work honestly.",
     ],
   },
   { name: "Fontana", state: "CA", slug: "fontana", county: "San Bernardino", description: "Trusted home renovation contractor in Fontana", population: "220,000" ,
@@ -81,7 +81,7 @@ export const CITIES: City[] = [
   { name: "Upland", state: "CA", slug: "upland", county: "San Bernardino", description: "Premium renovation services in Upland", population: "78,000" ,
     seoDescription: "Upland remodeling contractor — north Upland customs below San Antonio Heights to downtown-era bungalows. Kitchens, baths & additions.",
     localContext: [
-      "North Upland, climbing toward San Antonio Heights, is custom-home territory: bigger lots, view lines, and remodels that involve structural moves — vaulting ceilings, widening openings, building out primary suites. Those projects live or die on engineering, and ours is stamped before we bid final numbers.",
+      "North Upland, climbing toward San Antonio Heights, is custom-home territory: bigger lots, view lines, and remodels that involve structural moves — vaulting ceilings, widening openings, building out primary suites. Those projects live or die on engineering, so we coordinate the structural engineering before we give you final numbers.",
       "South of Foothill, the streets around historic downtown Upland hold early-1900s bungalows and postwar cottages where charm and old infrastructure share the walls. We keep the character — built-ins, casings, roof lines — while replacing what the decades wore out.",
       "Upland's Euclid Avenue median and mature canopy set a tone the city takes seriously at plan check for street-visible work. Our crews are twenty minutes away, which keeps inspection-day scheduling simple.",
     ],

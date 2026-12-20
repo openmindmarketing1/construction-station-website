@@ -140,7 +140,7 @@ export default function Page() {
         <li>Extensive showroom selection — see and feel the latest trends before you buy</li>
         <li>Professional installation with a flawless finish</li>
         <li>Financing options available to make your dream floors a reality</li>
-        <li>Complete satisfaction guarantee on every project</li>
+        <li>12-month workmanship warranty on every project</li>
         <li>No-pressure sales approach — we help you make informed decisions at your own pace</li>
       </ul>
 

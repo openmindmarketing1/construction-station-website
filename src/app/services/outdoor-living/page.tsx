@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   // `absolute` bypasses the root layout's "%s | Construction Station" template
   // so the brand isn't appended twice.
   // 2026-11-29: shortened (was 85 chars), and the description now says only
-  // what the page body says — the body offers Alumawood, never "Duralum".
+  // what the page body says — no product brand names (2026-12-20).
   title: {
     absolute:
       "Patio Covers & Outdoor Living in Yucaipa | Construction Station",
   },
   description:
-    "Alumawood and custom wood patio covers, pergolas, outdoor kitchens and concrete patios in Yucaipa, Redlands and across the Inland Empire. Free estimates. Call (909) 797-6333.",
+    "Aluminum and custom wood patio covers, pergolas, outdoor kitchens and concrete patios in Yucaipa, Redlands and across the Inland Empire. Free estimates. Call (909) 797-6333.",
   alternates: { canonical: "/services/outdoor-living" },
 };
 
@@ -58,15 +58,15 @@ const STEPS = [
 const FAQS = [
   {
     q: "How much does a patio cover cost in the Inland Empire?",
-    a: "Every patio cover and outdoor living build is quoted after a free consultation. The price depends on the material (Alumawood, solid wood, or steel), attached vs freestanding, post style, and ceiling fan/lighting integration — plus any concrete pad, built-in BBQ, or lighting. The consultation ends with a transparent line-item quote.",
+    a: "Every patio cover and outdoor living build is quoted after a free consultation. The price depends on the material (aluminum, solid wood, or steel), attached vs freestanding, post style, and ceiling fan/lighting integration — plus any concrete pad, built-in BBQ, or lighting. The consultation ends with a transparent line-item quote.",
   },
   {
-    q: "Alumawood vs wood vs solid roof — which is best for the Inland Empire?",
-    a: "All three work — they just solve different problems. Alumawood is low-maintenance, never rots or warps, and handles 110-degree summers without fading. Wood (cedar, redwood, Doug fir) looks warmer and accepts stain but requires re-staining every 3–5 years. Solid-roof covers (insulated panel or stick-framed with shingle or tile to match the house) give you true shade, allow ceiling-mounted fans and recessed lighting, and add real square footage feel. We help you compare side-by-side during your consultation.",
+    q: "Aluminum vs wood vs solid roof — which is best for the Inland Empire?",
+    a: "All three work — they just solve different problems. Aluminum with a woodgrain finish is low-maintenance, never rots or warps, and handles 110-degree summers without fading. Wood (cedar, redwood, Doug fir) looks warmer and accepts stain but requires re-staining every 3–5 years. Solid-roof covers (insulated panel or stick-framed with shingle or tile to match the house) give you true shade, allow ceiling-mounted fans and recessed lighting, and add real square footage feel. We help you compare side-by-side during your consultation.",
   },
   {
     q: "Can you build an outdoor kitchen with gas, water, and electrical?",
-    a: "Yes — and we run all three correctly. Gas lines tie into the meter with proper sizing for your BBQ load (Wolf, DCS, Blaze, Lynx, and Twin Eagles are all in our regular rotation). Water and drain lines for sinks are permitted and freeze-protected. Dedicated 20-amp circuits and GFCI outlets for refrigeration, lighting, and accessory appliances are part of the scope. Stone veneer, stucco, and stainless cabinetry options all available.",
+    a: "Yes — and we run all three correctly. Gas lines tie into the meter with proper sizing for your BBQ load. Water and drain lines for sinks are permitted and freeze-protected. Dedicated 20-amp circuits and GFCI outlets for refrigeration, lighting, and accessory appliances are part of the scope. Stone veneer, stucco, and stainless cabinetry options all available.",
   },
   {
     q: "Do I need permits for a patio cover or pergola?",
@@ -74,7 +74,7 @@ const FAQS = [
   },
   {
     q: "How long does an outdoor living build take?",
-    a: "A standalone alumawood patio cover runs 1–2 weeks from permit pull. A concrete patio with cover runs 3–4 weeks (concrete cure time is the bottleneck). A full outdoor living build with cover, concrete, built-in BBQ, fire feature, and lighting typically runs 6–10 weeks. We give you a written calendar before signing and update it weekly.",
+    a: "A standalone aluminum patio cover runs 1–2 weeks from permit pull. A concrete patio with cover runs 3–4 weeks (concrete cure time is the bottleneck). A full outdoor living build with cover, concrete, built-in BBQ, fire feature, and lighting typically runs 6–10 weeks. We give you a written calendar before signing and update it weekly.",
   },
 ];
 
@@ -85,7 +85,7 @@ const serviceSchema = {
   provider: BUSINESS_REF,
   areaServed: { "@type": "Place", name: "Inland Empire, California" },
   description:
-    "Custom patio covers, alumawood patio covers, outdoor kitchens, concrete patios, pergolas, and outdoor living spaces. Serving the Inland Empire since 2008. CSLB #1108879.",
+    "Custom patio covers, aluminum patio covers, outdoor kitchens, concrete patios, pergolas, and outdoor living spaces. Serving the Inland Empire since 2008. CSLB #1108879.",
 };
 
 const localBusinessSchema = {
@@ -125,7 +125,7 @@ export default function OutdoorLivingPage() {
         eyebrow="Service · Outdoor Living"
         title="Outdoor Living Spaces & Patio Covers in the Inland Empire"
         italicWord="Inland Empire"
-        subtitle="Custom patio covers, alumawood covers, outdoor kitchens, concrete patios, and pergolas. Built for Inland Empire weather and the way you actually live."
+        subtitle="Custom patio covers, aluminum covers, outdoor kitchens, concrete patios, and pergolas. Built for Inland Empire weather and the way you actually live."
       />
 
       <article className="bg-white py-20 lg:py-24">
@@ -150,12 +150,12 @@ export default function OutdoorLivingPage() {
                 climate, ours.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
-                <strong className="text-navy">Alumawood patio covers</strong>{" "}
+                <strong className="text-navy">Aluminum patio covers</strong>{" "}
                 are our most-installed product for one reason: they last.
                 Powder-coated extruded aluminum with a baked-on woodgrain
                 finish handles 110-degree heat without warping, never
-                rots, never needs re-staining, and carries lifetime
-                manufacturer warranties. Lattice, solid-roof, and
+                rots, never needs re-staining, and is backed by the
+                manufacturer&rsquo;s warranty. Lattice, solid-roof, and
                 insulated-panel options are all available — picked based
                 on whether you want filtered shade, full shade, or true
                 indoor-style room feel.
@@ -166,15 +166,14 @@ export default function OutdoorLivingPage() {
                 matters more than maintenance. Cedar and redwood pergolas
                 with stained beams, exposed rafter tails, and copper
                 accents look stunning against Spanish-style and craftsman
-                homes. We engineer the structure to local snow and wind
-                loads and seal everything correctly the first time.
+                homes. We coordinate the structural engineering for local snow
+                and wind loads and seal everything correctly the first time.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Outdoor kitchens</strong>{" "}
                 are where the Inland Empire lifestyle lives. We build with
                 stainless cabinetry, stone veneer, or stucco finishes to
-                match the house. Wolf, DCS, Blaze, Lynx, and Twin Eagles
-                BBQs are all in our regular rotation. Side burners, pizza
+                match the house. Built-in BBQs, side burners, pizza
                 ovens, kegerators, ice makers, and outdoor refrigeration
                 tie into properly sized gas, water, and electrical
                 infrastructure — permitted and inspected.
@@ -192,7 +191,7 @@ export default function OutdoorLivingPage() {
                 <strong className="text-navy">Pergolas</strong> — both
                 attached and freestanding — define an outdoor room without
                 fully enclosing it. Adjustable louvered pergolas (motorized
-                aluminum systems from StruXure, Equinox, and similar) give
+                aluminum systems) give
                 you on-demand shade or open sky with a remote. Traditional
                 wood pergolas with climbing vines and overhead string
                 lights are timeless and far cheaper.
@@ -217,7 +216,7 @@ export default function OutdoorLivingPage() {
               <p className="text-navy/75 leading-[1.8]">
                 Most importantly: <strong className="text-navy">one project
                 manager, one written schedule, one warranty.</strong>{" "}
-                Whether you&rsquo;re adding a simple alumawood cover to
+                Whether you&rsquo;re adding a simple aluminum cover to
                 shade the back slider or building a full outdoor living
                 suite with cover, kitchen, fire feature, and lighting, we
                 bring the same standards and the same warranty.

@@ -217,8 +217,8 @@ export default function CityPreApprovedPlans({
             )}
 
             <p className="text-navy/80 leading-relaxed text-center max-w-2xl mx-auto">
-              Construction Station can also submit our own engineered plans — no
-              pre-approval needed.
+              Construction Station can also submit engineered plans we coordinate
+              for your project — no pre-approval needed.
             </p>
 
             <PrimaryCta />

@@ -45,7 +45,7 @@ const STEPS = [
   {
     number: "05",
     title: "Final Walkthrough & Warranty",
-    description: "Operation test on every unit, weather seal verification, and lifetime install warranty in writing.",
+    description: "Operation test on every unit and weather seal verification. Windows and doors are backed by the manufacturer's warranty, and our workmanship by our 12-month warranty.",
   },
 ];
 
@@ -59,8 +59,8 @@ const FAQS = [
     a: "Yes, especially in San Bernardino County. Upgrading from single-pane or 1990s aluminum frames to modern Low-E dual-pane vinyl or fiberglass typically cuts heating and cooling costs 15–30% and dramatically reduces hot-spot rooms on west-facing walls. Look for U-factor below 0.30 and SHGC below 0.25 for the Inland Empire climate.",
   },
   {
-    q: "What brands of windows and doors do you install?",
-    a: "We install Milgard, Anlin, Pella, Marvin, Andersen, and Simonton — chosen per project based on price point, climate performance, and aesthetic. For entry doors we work with Therma-Tru, Plastpro, Masonite, and custom shops. We&rsquo;re not locked into a single brand, so we recommend what actually fits your home and budget.",
+    q: "How do you choose which windows and doors to install?",
+    a: "We choose energy-efficient windows per project based on price point, climate performance, and aesthetic. For entry doors we work with fiberglass, steel, and solid wood, including custom shops. We’re not locked into a single manufacturer, so we recommend what actually fits your home and budget. The windows and doors are backed by the manufacturer's warranty.",
   },
   {
     q: "Do I need a permit to replace windows?",
@@ -157,7 +157,7 @@ export default function WindowsAndDoorsPage() {
                 open up the back of your home to your outdoor living space.
                 Standard 6-foot openings can become 8-, 10-, or 12-foot
                 multi-panel sliders with the right header engineering.
-                We&rsquo;ve installed everything from a basic Milgard
+                We&rsquo;ve installed everything from a basic
                 2-panel slider to multi-panel telescoping doors and
                 disappearing pocket sliders.
               </p>
@@ -174,8 +174,7 @@ export default function WindowsAndDoorsPage() {
                 tone the second someone walks up. We install fiberglass,
                 steel, and solid-wood entry doors with smart-lock
                 pre-wiring, multi-point locking hardware, sidelights, and
-                custom transoms. Therma-Tru, Plastpro, Masonite, and custom
-                wood shops are all in our regular rotation.
+                custom transoms, including doors from custom wood shops.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Installation done correctly.</strong>{" "}
@@ -197,11 +196,9 @@ export default function WindowsAndDoorsPage() {
                 San Bernardino County and pull permits where required.
               </p>
               <p className="text-navy/75 leading-[1.8]">
-                Every installation comes with a lifetime workmanship
-                warranty on installation labor and manufacturer warranty
-                pass-through on the units themselves — Milgard, Anlin,
-                Pella, Marvin, Andersen, and Simonton are all backed by
-                their respective glass-breakage and frame warranties.
+                The windows and doors themselves are backed by the
+                manufacturer&rsquo;s warranty, and our installation work is
+                covered by our 12-month workmanship warranty.
               </p>
             </div>
           </div>

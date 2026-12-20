@@ -21,9 +21,9 @@ const ITEMS = [
   },
   {
     n: "04",
-    title: "On-Time Guarantee",
-    body: "Schedule slipping is the #1 contractor complaint. We sequence trades in-house, order materials before demo, and hit promised completion dates — in writing.",
-    pull: "Written completion dates",
+    title: "Written Completion Dates",
+    body: "Schedule slipping is the #1 contractor complaint. We order materials before demo, and your completion date is written into your contract.",
+    pull: "In writing, in your contract",
   },
 ];
 

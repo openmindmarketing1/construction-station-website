@@ -96,7 +96,7 @@ const GENERAL_SERVICES = [
     title: "Kitchen Remodeling",
     href: "/services/kitchen-remodeling",
     blurb:
-      "A permit is triggered the moment plumbing, gas, or electrical circuits move — which covers most full kitchen remodels. We draw the plans, run plan check, and build the permit fees into your fixed price.",
+      "A permit is triggered the moment plumbing, gas, or electrical circuits move — which covers most full kitchen remodels. We coordinate the plans, run plan check, and build the permit fees into your fixed price.",
   },
   {
     title: "Bathroom Remodeling",
@@ -108,7 +108,7 @@ const GENERAL_SERVICES = [
     title: "Room Additions",
     href: "/services/room-additions",
     blurb:
-      "Additions get full structural plan review — foundation design, framing calcs, and Title 24 energy compliance. Our engineering is stamped before we bid final numbers, so plan check doesn't stall the schedule.",
+      "Additions get full structural plan review — foundation design, framing calcs, and Title 24 energy compliance. We coordinate the structural engineering before we give you final numbers, so it's ready for plan check.",
   },
   {
     title: "Windows & Doors",

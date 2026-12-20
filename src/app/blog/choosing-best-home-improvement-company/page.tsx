@@ -117,7 +117,7 @@ export default function Page() {
         {[
           ["Visit the Showroom", "See flooring and remodeling materials in person. We're located at 33145 Yucaipa Blvd, Yucaipa, CA 92399."],
           ["Ask for a Detailed Contract", "Ensure it outlines the timeline, costs, and scope of work before anything starts."],
-          ["Confirm Warranties & Follow-Ups", "Construction Station offers installation guarantees and post-installation check-ins."],
+          ["Confirm Warranties & Follow-Ups", "Construction Station offers a 12-month workmanship warranty and post-installation check-ins."],
         ].map(([title, desc], i) => (
           <li key={i} className="flex gap-4">
             <span className="font-display text-gold text-2xl leading-none mt-1 shrink-0">0{i + 1}</span>
@@ -136,7 +136,7 @@ export default function Page() {
         <li>Free estimates &amp; in-home measurements</li>
         <li>Shop-at-home service — we bring samples to you</li>
         <li>Financing options available</li>
-        <li>Complete satisfaction guarantee</li>
+        <li>12-month workmanship warranty</li>
         <li>Our own W-2 installation crew, plus licensed specialty subcontractors we manage</li>
         <li>Furniture moving &amp; removal included</li>
         <li>Post-installation follow-ups</li>

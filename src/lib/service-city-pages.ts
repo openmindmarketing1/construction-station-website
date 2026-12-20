@@ -162,7 +162,7 @@ export const SERVICE_CITY_SERVICES: ServiceCityService[] = [
       "We install hardwood and engineered wood, luxury vinyl plank (LVP), laminate, carpet, and porcelain or natural stone tile — and we'll tell you honestly which material belongs in which room, because we also build the kitchens and bathrooms around those floors.",
     ],
     included: [
-      { title: "Luxury Vinyl Plank (LVP)", blurb: "100% waterproof planks from COREtec, Shaw, Pergo, and Karndean — the region's most popular floor." },
+      { title: "Luxury Vinyl Plank (LVP)", blurb: "100% waterproof planks in realistic wood and stone looks — the region's most popular floor." },
       { title: "Hardwood & Engineered Wood", blurb: "Solid and engineered hardwood in oak, hickory, maple, and walnut, plus sand-and-finish restoration." },
       { title: "Laminate", blurb: "AC4/AC5-rated laminate with realistic embossed textures for high-traffic living areas." },
       { title: "Tile & Stone", blurb: "Large-format porcelain up to 24×48\", ceramic, and natural stone with precision leveling systems." },

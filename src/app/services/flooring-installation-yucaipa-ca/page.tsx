@@ -274,8 +274,7 @@ export default async function FlooringInstallationPage() {
                 without glue or nails, which means faster installation and
                 easier future replacement. It&rsquo;s pet-friendly,
                 kid-friendly, and stands up to the high foot traffic and UV
-                exposure of Southern California living. Brands we install
-                include COREtec, Shaw, Pergo, and Karndean.
+                exposure of Southern California living.
               </p>
 
               <h3 className="font-display text-navy text-xl mt-6 mb-2">

@@ -75,8 +75,8 @@ export default function Page() {
 
       <h2 className="font-display text-navy text-3xl mt-12 mb-4">2. Not All Flooring Is Created Equal</h2>
       <p className="text-navy/80 leading-[1.8] mb-5">
-        Quality varies dramatically between brands and price points. Premium manufacturers like Shaw,
-        Mohawk, and Mannington invest in better materials, more realistic textures, and longer-lasting
+        Quality varies dramatically between brands and price points. Premium manufacturers
+        invest in better materials, more realistic textures, and longer-lasting
         finishes. Cheaper options save money upfront but often show wear faster, fade in sunlight, and
         lack the warranties that protect your investment. When comparing quotes, make sure you&rsquo;re
         comparing apples to apples.
@@ -152,7 +152,7 @@ export default function Page() {
       </p>
       <ul className="list-disc list-outside pl-6 space-y-2 text-navy/80 mb-6">
         <li>Free in-home consultations to assess your space and discuss your vision</li>
-        <li>Top brands like Shaw, Mohawk, Mannington, and Daltile</li>
+        <li>Carpet, hardwood, luxury vinyl plank, laminate, and tile</li>
         <li>Expert installation backed by manufacturer warranties</li>
         <li>No-pressure guidance from a team that genuinely cares about your home</li>
       </ul>

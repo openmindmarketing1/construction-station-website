@@ -162,8 +162,9 @@ export default function Page() {
       <p className="text-navy/80 leading-[1.8] mb-5">
         Not all warranties offer equal protection. Some cover only manufacturing defects; others
         include wear, staining, and installation issues. Ask: what&rsquo;s covered, is there a
-        workmanship guarantee, and what maintenance is required to keep the warranty valid. We work
-        exclusively with premium brands like Shaw, Mohawk, Mannington, and Daltile.
+        workmanship guarantee, and what maintenance is required to keep the warranty valid. The
+        flooring we install is backed by the manufacturer&rsquo;s warranty, and our own work by a
+        12-month workmanship warranty.
       </p>
 
       <h2 className="font-display text-navy text-3xl mt-12 mb-4">Tip 9: Coordinate Flooring With Other Renovations</h2>

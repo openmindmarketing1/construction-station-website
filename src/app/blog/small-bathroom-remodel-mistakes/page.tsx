@@ -182,7 +182,7 @@ export default function Page() {
           ["Free In-Home Consultation", "We visit your space, take precise measurements, discuss your vision, and identify potential challenges early."],
           ["Custom Design Planning", "We maximize your bathroom's potential — proper layout, appropriately sized fixtures, built-in storage, and material selections that perform in wet environments."],
           ["Expert Construction", "We manage every trade: plumbing, electrical, waterproofing, tile, and finishing. It's mostly our own W-2 crew, plus licensed specialty trades. We pull necessary permits and coordinate inspections."],
-          ["Post-Project Support", "We stand behind our work with a satisfaction guarantee and remain available if any questions arise down the road."],
+          ["Post-Project Support", "We stand behind our work with a 12-month workmanship warranty and remain available if any questions arise down the road."],
         ].map(([title, desc], i) => (
           <li key={i} className="flex gap-4">
             <span className="font-display text-gold text-2xl leading-none mt-1 shrink-0">0{i + 1}</span>
@@ -198,10 +198,10 @@ export default function Page() {
       <ul className="list-disc list-outside pl-6 space-y-2 text-navy/80 mb-6">
         <li>Free in-home consultations and measurements</li>
         <li>Transparent pricing with detailed estimates — no hidden fees</li>
-        <li>Premium materials from Shaw, Daltile, Mohawk, and Mannington</li>
+        <li>Premium flooring and tile materials</li>
         <li>Expert installation backed by manufacturer warranties</li>
         <li>All necessary permits pulled and inspections coordinated</li>
-        <li>One-year installation guarantee on all remodeling work</li>
+        <li>12-month workmanship warranty on all remodeling work</li>
       </ul>
 
       <h2 className="font-display text-navy text-3xl mt-12 mb-4">FAQ</h2>

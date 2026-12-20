@@ -106,11 +106,11 @@ const FAQS = [
   },
   {
     q: "What countertop materials do you recommend?",
-    a: "Quartz (engineered stone) is our most popular recommendation — non-porous (no sealing required), extremely durable, and available in hundreds of colors. We install Caesarstone, Cambria, and Silestone regularly. Natural granite adds unique character and holds up well with periodic sealing. Quartzite offers marble-like aesthetics with better hardness. Marble is beautiful but porous and prone to etching from acids — best in lower-traffic areas or for clients who embrace natural patina. Modern laminate countertops work well for budget-conscious remodels. We walk every natural stone slab in person before fabrication.",
+    a: "Quartz (engineered stone) is our most popular recommendation — non-porous (no sealing required), extremely durable, and available in hundreds of colors. We install it regularly. Natural granite adds unique character and holds up well with periodic sealing. Quartzite offers marble-like aesthetics with better hardness. Marble is beautiful but porous and prone to etching from acids — best in lower-traffic areas or for clients who embrace natural patina. Modern laminate countertops work well for budget-conscious remodels. We walk every natural stone slab in person before fabrication.",
   },
   {
     q: "How do I choose kitchen cabinets?",
-    a: "Start with door style — shaker is the most popular and timeless, flat-panel is contemporary, raised-panel is traditional. Then consider face-frame vs. frameless construction, material (plywood box vs. MDF, solid wood vs. thermofoil doors), and finish (paint, stain, or factory laminate). The biggest value decision is stock vs. semi-custom vs. custom. We carry semi-custom lines from Shiloh, Wellborn, and Decora — quality products with hundreds of configurations at mid-range pricing. During your design consultation we'll show samples from all tiers and help you match cabinet quality to your budget and timeline.",
+    a: "Start with door style — shaker is the most popular and timeless, flat-panel is contemporary, raised-panel is traditional. Then consider face-frame vs. frameless construction, material (plywood box vs. MDF, solid wood vs. thermofoil doors), and finish (paint, stain, or factory laminate). The biggest value decision is stock vs. semi-custom vs. custom. We carry semi-custom lines — quality products with hundreds of configurations at mid-range pricing. During your design consultation we'll show samples from all tiers and help you match cabinet quality to your budget and timeline.",
   },
   {
     q: "What's the difference between stock, semi-custom, and custom cabinets?",
@@ -126,7 +126,7 @@ const FAQS = [
   },
   {
     q: "How much should I budget for kitchen appliances?",
-    a: "Appliance budgets range from $3,000–$6,000 for mid-grade (GE, Whirlpool, Frigidaire), $6,000–$15,000 for premium (Bosch, KitchenAid, Samsung), and $15,000–$40,000+ for luxury (Wolf, Sub-Zero, Thermador, Miele). Construction Station installs all tiers and coordinates directly with appliance reps to confirm rough-in dimensions. A common mistake: clients allocate nearly all their budget to cabinetry and countertops and are surprised by appliance costs. We include a recommended appliance budget in every estimate so you have the complete picture before signing.",
+    a: "Appliance budgets range from $3,000–$6,000 for mid-grade, $6,000–$15,000 for premium, and $15,000–$40,000+ for luxury. Construction Station installs all tiers and coordinates directly with appliance reps to confirm rough-in dimensions. A common mistake: clients allocate nearly all their budget to cabinetry and countertops and are surprised by appliance costs. We include a recommended appliance budget in every estimate so you have the complete picture before signing.",
   },
   {
     q: "Can you remodel a kitchen in stages?",
@@ -262,15 +262,14 @@ export default function KitchenRemodelingPage() {
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Custom cabinetry</strong> sets
                 the tone of the room. We offer fully custom-built options as
-                well as semi-custom lines from Shiloh, Wellborn, and Decora.
+                well as semi-custom lines.
                 Our installers obsess over reveals, scribe lines, and crown
                 returns — the small details that separate $40k kitchens from
                 $80k kitchens.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Countertops</strong> are
-                templated digitally for seamless seams. Quartz options like
-                Caesarstone, Cambria, and Silestone run alongside natural
+                templated digitally for seamless seams. Quartz options run alongside natural
                 granite and marble selections from local stone yards. We
                 walk every slab in person before fabrication.
               </p>
@@ -284,8 +283,8 @@ export default function KitchenRemodelingPage() {
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Appliance integration</strong>{" "}
-                is engineered into the layout from day one. We&rsquo;re
-                Wolf, Sub-Zero, Thermador, and Bosch installers, and we coordinate
+                is engineered into the layout from day one. We
+                install mid-grade to luxury appliances, and we coordinate
                 directly with appliance reps to confirm rough-in dimensions
                 and venting before drywall closes up.
               </p>

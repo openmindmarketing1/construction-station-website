@@ -67,8 +67,8 @@ export default function Page() {
 
       <h2 className="font-display text-navy text-3xl mt-12 mb-4">Modern Aluminum Patio Covers</h2>
       <p className="text-navy/80 leading-[1.8] mb-5">
-        At Construction Station, we specialize in professional installation of <strong className="text-navy">DuraLum
-        Aluminum Patio Covers</strong>. We love these for their durability, ease of maintenance, and
+        At Construction Station, we specialize in professional installation of <strong className="text-navy">aluminum
+        patio covers</strong>. We love these for their durability, ease of maintenance, and
         clean modern look.
       </p>
       <ul className="list-disc list-outside pl-6 space-y-3 text-navy/80 mb-6">
@@ -127,7 +127,7 @@ export default function Page() {
         <li>Extensive showroom selection — see and feel materials before you buy</li>
         <li>Professional installation with a flawless finish</li>
         <li>Financing options available</li>
-        <li>Complete satisfaction guarantee</li>
+        <li>12-month workmanship warranty</li>
         <li>No-pressure sales approach</li>
       </ul>
       </BlogPostLayout>
