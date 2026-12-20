@@ -67,7 +67,7 @@ export const CITIES: City[] = [
     localContext: [
       "Rancho Cucamonga's building department flags what locals already know: the Etiwanda wind zone is real. Patio covers, additions, and anything with a roof plane up toward Alta Loma and Etiwanda gets engineered for uplift, and we design for it from the first drawing instead of failing plan check.",
       "The city splits between older Alta Loma half-acre properties — horse lots, custom ranches, 1970s systems — and the master-planned Victoria communities where HOA architectural committees review exterior changes before the city will. We run both approval tracks in parallel to keep schedules honest.",
-      "This is one of the Inland Empire's strongest home-value markets, and our Rancho clients typically remodel to a higher finish level: full-height backsplashes, panel-ready appliances, real stone. The permit counter at Civic Center Drive sees our plans often.",
+      "This is one of the Inland Empire's strongest home-value markets, and our Rancho clients typically remodel to a higher finish level: full-height backsplashes, panel-ready appliances, real stone. The permit counter at Civic Center Drive sees the plans we submit often.",
     ],
   },
   { name: "Ontario", state: "CA", slug: "ontario", county: "San Bernardino", description: "Expert home remodeling in Ontario, CA", population: "185,000" ,
