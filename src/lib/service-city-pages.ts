@@ -6,6 +6,7 @@
 
 import { CS } from "@/lib/constants";
 import { PER_SQ_FT_DRIVERS, PRICES, PRICE_NOTE } from "@/lib/prices";
+import { KITCHEN_TIMELINE } from "@/lib/approved-wording";
 
 export type ServiceKey =
   | "kitchen-remodeling"
@@ -93,7 +94,7 @@ export const SERVICE_CITY_SERVICES: ServiceCityService[] = [
       },
       {
         q: `How long does a kitchen remodel take in ${city.name}?`,
-        a: `Once materials are on site and permits are issued, most ${city.name} kitchen remodels take 4–8 weeks of construction. Add 3–6 weeks before that for design, material ordering, and permitting. We give you a written schedule before demo day and keep one project team on your job from start to finish, which is how we avoid stop-start delays.`,
+        a: `${KITCHEN_TIMELINE} We give you a written schedule before demo day and keep one project team on your job from start to finish, which is how we avoid stop-start delays.`,
       },
       {
         q: `Do I need a permit to remodel a kitchen in ${city.name}?`,

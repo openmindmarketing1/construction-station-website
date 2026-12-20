@@ -14,6 +14,7 @@ import { CALLBACK_PROMISE_SHORT, MISSED_CALL_LINE } from "@/lib/callback-promise
 import { BUSINESS_REF, businessEntity } from "@/lib/business-schema";
 import { getBusinessHours, hoursSchema } from "@/lib/omm-hours";
 import { PRICES, PRICE_NOTE } from "@/lib/prices";
+import { DESIGN_CONSULTATION, KITCHEN_TIMELINE } from "@/lib/approved-wording";
 
 export const metadata: Metadata = {
   // Kitchen only (2026-11-29, Greg): the old "Kitchen & Bathroom … |
@@ -121,7 +122,7 @@ const FAQS = [
   },
   {
     q: "How long does a kitchen remodel take in Yucaipa?",
-    a: "A full kitchen remodel in Yucaipa typically runs 6–10 weeks from demo to final walkthrough. A cosmetic refresh (cabinet refacing, new countertops only) can finish in 2–3 weeks. If your project involves moving plumbing, removing a load-bearing wall, or adding an island that requires new electrical circuits, add 2–4 weeks. City of Yucaipa Building & Safety permits for kitchen work are typically issued within 2–3 weeks, and we file for permits before demo so the permit is in hand the day work starts. We give every client a written project calendar before signing — and we hit our dates.",
+    a: `${KITCHEN_TIMELINE} City of Yucaipa Building & Safety permits for kitchen work are typically issued within 2–3 weeks, and we file for permits before demo so the permit is in hand the day work starts. We give every client a written project calendar before signing — and we hit our dates.`,
   },
   {
     q: "Do you pull permits for kitchen remodels in Yucaipa?",
@@ -137,7 +138,7 @@ const FAQS = [
   },
   {
     q: "Do you handle the kitchen design, or do I need to hire a designer?",
-    a: "We handle design in-house — it's included with every full kitchen project at no additional charge. Our designer visits your Yucaipa home, measures the space, reviews your Pinterest board and lifestyle priorities, and produces photoreal 3D renderings before a single cabinet is ordered. You're welcome to bring your own designer or interior architect; we work seamlessly with outside designers and pay close attention to their specifications.",
+    a: `We handle design in-house. ${DESIGN_CONSULTATION} Our designer visits your Yucaipa home, measures the space, reviews your Pinterest board and lifestyle priorities, and produces photoreal 3D renderings before a single cabinet is ordered. You're welcome to bring your own designer or interior architect; we work seamlessly with outside designers and pay close attention to their specifications.`,
   },
 ];
 

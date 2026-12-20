@@ -15,6 +15,7 @@ import { CS } from "@/lib/constants";
 import { CALLBACK_PROMISE_SHORT, MISSED_CALL_LINE } from "@/lib/callback-promise";
 import { BUSINESS_REF } from "@/lib/business-schema";
 import { PRICES, PRICE_NOTE } from "@/lib/prices";
+import { DESIGN_CONSULTATION, KITCHEN_TIMELINE } from "@/lib/approved-wording";
 
 export const metadata: Metadata = {
   // `absolute` bypasses the root layout's "%s | Construction Station" template
@@ -81,7 +82,7 @@ const FAQS = [
   },
   {
     q: "How long does a kitchen remodel take?",
-    a: "Most full kitchen remodels with Construction Station take 4–8 weeks from demo to final walkthrough. A cosmetic refresh — new cabinet doors, countertops, and appliances without moving plumbing or electrical — can finish in 3–4 weeks. Full gut remodels with custom cabinetry (4–8 week manufacturing lead time), layout changes, and new flooring typically run 8–12 weeks total. We provide a written project schedule before you sign anything, with each phase and its expected start and finish date.",
+    a: `${KITCHEN_TIMELINE} We provide a written project schedule before you sign anything, with each phase and its expected start and finish date.`,
   },
   {
     q: "What is the kitchen remodel process?",
@@ -101,7 +102,7 @@ const FAQS = [
   },
   {
     q: "Can I stay in my home during a kitchen remodel?",
-    a: "Yes — most clients do. You'll temporarily lose access to the kitchen itself for 4–8 weeks. Many families set up a temporary kitchen with a microwave, electric skillet, mini-fridge, and coffee maker in the dining room or garage. We install construction-grade barriers to contain dust and protect adjacent rooms, clean the site daily, and schedule deliveries to minimize driveway disruption. Families with young children or special dietary needs should budget for restaurant and grocery delivery spending during the active phase.",
+    a: "Yes — most clients do. You'll temporarily lose access to the kitchen itself during construction, which takes 2–4 weeks for most kitchens. Many families set up a temporary kitchen with a microwave, electric skillet, mini-fridge, and coffee maker in the dining room or garage. We install construction-grade barriers to contain dust and protect adjacent rooms, clean the site daily, and schedule deliveries to minimize driveway disruption. Families with young children or special dietary needs should budget for restaurant and grocery delivery spending during the active phase.",
   },
   {
     q: "What countertop materials do you recommend?",
@@ -133,7 +134,7 @@ const FAQS = [
   },
   {
     q: "Do you offer kitchen design services?",
-    a: "Yes. Every kitchen remodel starts with an in-home design consultation — a $299 value, free for new clients. Our designer measures your space, discusses your lifestyle and cooking habits, reviews your inspiration images, and develops a floor plan with cabinet layout. We then produce 3D photorealistic renderings showing the finished kitchen — every cabinet, countertop, tile, and fixture — before any order is placed. The design process is included in your project cost; we don't charge separately for revisions. Our goal is for you to love the design on paper before construction begins.",
+    a: `Yes. ${DESIGN_CONSULTATION} Our designer measures your space, discusses your lifestyle and cooking habits, reviews your inspiration images, and develops a floor plan with cabinet layout. We then produce 3D photorealistic renderings showing the finished kitchen — every cabinet, countertop, tile, and fixture — before any order is placed. Our goal is for you to love the design on paper before construction begins.`,
   },
 ];
 
