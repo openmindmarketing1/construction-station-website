@@ -254,9 +254,10 @@ export default function KitchenRemodelingPage() {
                 <strong className="text-navy">custom shaker, slab, and
                 inset cabinetry</strong>, fabricate quartz, granite, and marble
                 countertops, and execute precision tile and stone work. From a
-                galley refresh to a full open-concept transformation, the same
-                crew handles framing, electrical, plumbing, drywall, tile,
-                cabinetry, and final touch-ups.
+                galley refresh to a full open-concept transformation, we run
+                framing, electrical, plumbing, drywall, tile, cabinetry, and
+                final touch-ups as one project — mostly our own W-2 crew, plus
+                licensed specialty trades we manage.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Custom cabinetry</strong> sets

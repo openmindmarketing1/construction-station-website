@@ -60,7 +60,7 @@ export default function AreasHubPage() {
         eyebrow="Service Area"
         title="Areas We Serve"
         italicWord="Serve"
-        subtitle={`One crew, ${ADU_CITIES.length}+ cities. From our Yucaipa–Redlands base across the Inland Empire, High Desert, Temecula Valley, Coachella Valley, and Orange County–adjacent communities — same standards, every job.`}
+        subtitle={`One contractor, ${ADU_CITIES.length}+ cities. From our Yucaipa–Redlands base across the Inland Empire, High Desert, Temecula Valley, Coachella Valley, and Orange County–adjacent communities, with the same standards on every job.`}
       />
 
       <TrustBar />

@@ -181,7 +181,7 @@ export default function Page() {
         {[
           ["Free In-Home Consultation", "We visit your space, take precise measurements, discuss your vision, and identify potential challenges early."],
           ["Custom Design Planning", "We maximize your bathroom's potential — proper layout, appropriately sized fixtures, built-in storage, and material selections that perform in wet environments."],
-          ["Expert Construction", "Our skilled team handles every trade: plumbing, electrical, waterproofing, tile, and finishing. We pull necessary permits and coordinate inspections."],
+          ["Expert Construction", "We manage every trade: plumbing, electrical, waterproofing, tile, and finishing. It's mostly our own W-2 crew, plus licensed specialty trades. We pull necessary permits and coordinate inspections."],
           ["Post-Project Support", "We stand behind our work with a satisfaction guarantee and remain available if any questions arise down the road."],
         ].map(([title, desc], i) => (
           <li key={i} className="flex gap-4">

@@ -62,7 +62,7 @@ export default function PaintingPage() {
         eyebrow="Service · Painting"
         title="Interior & Exterior Painting in the Inland Empire"
         italicWord="Inland Empire"
-        subtitle="Interior and exterior painting from the same licensed team that builds your remodel. Quoted after a free consultation. CSLB #1108879."
+        subtitle="Interior and exterior painting from the same licensed contractor that builds your remodel. Quoted after a free consultation. CSLB #1108879."
       />
 
       <article className="bg-white py-20 lg:py-24">
@@ -79,7 +79,7 @@ export default function PaintingPage() {
                 Construction Station does interior and exterior painting
                 across the Inland Empire. Book it as its own project, or add
                 it to a kitchen, bath, room addition, or ADU we&rsquo;re
-                already building, so one team handles the work from start to
+                already building, so one contractor manages it all from start to
                 finish.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
@@ -127,7 +127,7 @@ export default function PaintingPage() {
             >
               <div className="font-display text-navy text-2xl">Bathroom Remodeling</div>
               <div className="text-navy/60 text-sm mt-1">
-                One team, start to finish
+                One project manager, start to finish
               </div>
             </Link>
             <Link

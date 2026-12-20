@@ -25,7 +25,7 @@ export default function ServiceAreaSection() {
           </h2>
           <p className="text-navy/70 text-base md:text-lg max-w-xl mx-auto">
             From Redlands to Riverside, we bring premium craftsmanship to your
-            neighborhood — with the same crew, same standards, every job.
+            neighborhood, with the same standards on every job.
           </p>
         </Reveal>
 

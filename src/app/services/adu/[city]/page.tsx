@@ -141,7 +141,7 @@ const STEPS = [
     number: "04",
     title: "Construction",
     description:
-      "Same Construction Station crew handles foundation, framing, MEP, drywall, and finish — start to keys.",
+      "We build it mostly with our own W-2 crew, plus licensed specialty trades we manage, from foundation and framing through MEP, drywall, and finish.",
   },
   {
     number: "05",
@@ -629,7 +629,7 @@ export default async function ADUCityPage({
             </h2>
             <p className="text-navy/70 mt-5 max-w-2xl mx-auto leading-relaxed">
               The ADU rules above are only part of what we build in {city.name}.
-              The same crew handles kitchens, bathrooms, room additions, and
+              We also build kitchens, bathrooms, room additions, and
               windows — permitted through the same building department.
             </p>
           </div>

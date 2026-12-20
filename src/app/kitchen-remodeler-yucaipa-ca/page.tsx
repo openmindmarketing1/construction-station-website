@@ -118,7 +118,7 @@ const FAQS = [
   },
   {
     q: "Who is the best kitchen remodeler in Yucaipa?",
-    a: "Construction Station has been the Inland Empire's trusted kitchen remodeler since 2008 and is headquartered locally in Yucaipa. We hold California Contractor's License #1108879, carry full liability and workers' compensation insurance, and have completed over 250 kitchens across the Inland Empire — dozens of them right here in Yucaipa neighborhoods including Chapman Heights, Yucaipa Village, and Sand Creek. Unlike national chains or big-box install crews, our team is local, our project managers are reachable, and the crew you meet on day one is the same crew that finishes your kitchen. We're rated 4.8 stars on Google, and we back every kitchen with a 12-month workmanship warranty.",
+    a: "Construction Station has been the Inland Empire's trusted kitchen remodeler since 2008 and is headquartered locally in Yucaipa. We hold California Contractor's License #1108879, carry full liability and workers' compensation insurance, and have completed over 250 kitchens across the Inland Empire — dozens of them right here in Yucaipa neighborhoods including Chapman Heights, Yucaipa Village, and Sand Creek. Unlike national chains or big-box install crews, our team is local, our project managers are reachable, and the work is done mostly by our own W-2 crew, plus licensed specialty trades we manage. We're rated 4.8 stars on Google, and we back every kitchen with a 12-month workmanship warranty.",
   },
   {
     q: "How long does a kitchen remodel take in Yucaipa?",
@@ -252,9 +252,8 @@ export default async function KitchenRemodelerYucaipaPage() {
               <p className="text-navy/75 leading-[1.8] mb-5">
                 California Contractor&rsquo;s License{" "}
                 <strong className="text-navy">{CS.license}</strong>. Bonded and
-                insured. Most of our work is done by our own W-2 crew. When a project needs a specialty trade, we bring in licensed subcontractors we trust and manage them ourselves. The
-                same people you meet at the design consultation are the people
-                installing your cabinets.
+                insured. Most of our work is done by our own W-2 crew. When a project needs a specialty trade, we bring in licensed subcontractors we trust and manage them ourselves. You
+                have one project manager to call from start to finish.
               </p>
 
               <h2 className="font-display text-navy text-3xl mt-10 mb-4">

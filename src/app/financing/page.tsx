@@ -86,7 +86,7 @@ const STEPS = [
   {
     number: "04",
     title: "We Start Building",
-    body: "Once funding is confirmed, your project goes on our schedule. Same licensed crew, same quality — just a smarter way to pay for it.",
+    body: "Once funding is confirmed, your project goes on our schedule. The work and the quality are the same — just a smarter way to pay for it.",
   },
 ];
 

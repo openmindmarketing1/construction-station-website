@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     absolute: "Home Remodeling in the Inland Empire | Construction Station",
   },
   description:
-    "Kitchens, bathrooms, additions, ADUs and flooring by one licensed local crew. Free in-home consultation. CSLB #1108879.",
+    "Kitchens, bathrooms, additions, ADUs and flooring by one licensed local contractor. Free in-home consultation. CSLB #1108879.",
   // Deliberately noindex — TV traffic only. No canonical: a canonical on a
   // noindexed page sends mixed signals about which URL should rank.
   robots: { index: false, follow: false, nocache: true },
@@ -100,7 +100,7 @@ const SCOPES = [
   {
     title: "Whole-Home",
     blurb:
-      "Windows and doors, patio covers and outdoor living. One contractor, one contract, one crew that shows up.",
+      "Windows and doors, patio covers and outdoor living. One contractor, one contract, one number to call.",
   },
 ];
 
@@ -208,7 +208,7 @@ export default async function CtvRemodelingPage() {
             </h1>
             <p className="text-white/85 text-[15px] leading-relaxed mb-5 md:text-lg lg:mb-7">
               Kitchens, bathrooms, additions, ADUs and flooring — built by one
-              licensed local crew that has been at it since {CS.founded}.
+              licensed local contractor that has been at it since {CS.founded}.
             </p>
 
             {/* Primary action. Big, thumb-height, first thing they can hit.
@@ -306,8 +306,8 @@ export default async function CtvRemodelingPage() {
             </div>
             <p className="text-navy/70 text-sm leading-relaxed mt-6">
               Most of our clients start with one room and keep going. Because
-              it&rsquo;s the same crew, the same project manager and the same
-              contract, the second project is always easier than the first.
+              it&rsquo;s the same company, the same project manager and the same
+              kind of contract, the second project is always easier than the first.
             </p>
           </div>
         </section>

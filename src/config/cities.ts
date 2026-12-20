@@ -151,7 +151,7 @@ export const CITIES: City[] = [
     localContext: [
       "Beaumont is one of Riverside County's fastest-growing cities, and its housing profile shows it: large master-planned communities — Sundance, Tournament Hills, Fairway Canyon — full of 2005-and-newer homes. The remodels here are upgrades and completions, not gut jobs: extending builder kitchens, finishing California rooms, converting dens to bedrooms.",
       "The San Gorgonio Pass wind is a design input, not a footnote. Patio covers and additions get engineered for gusts that flatten box-store pergolas, and exterior material choices favor what the pass cannot peel off.",
-      "Every one of those HOA communities has architectural review ahead of the city's permit counter, and we run both queues at once. Beaumont sits twenty minutes from our base, so it gets the same crew consistency as our Redlands-Yucaipa core.",
+      "Every one of those HOA communities has architectural review ahead of the city's permit counter, and we run both queues at once. Beaumont sits twenty minutes from our base, so it gets the same attention as our Redlands-Yucaipa core.",
     ],
   },
   { name: "Calimesa", state: "CA", slug: "calimesa", county: "Riverside", description: "Kitchen, bath, and home renovation in Calimesa", population: "13,000" ,
@@ -183,7 +183,7 @@ export const CITIES: City[] = [
     localContext: [
       "Norco isn't a typical suburb, and remodeling here shouldn't be typical either. \"Horsetown USA\" mandates animal-keeping lots across most of the city — half-acre-plus parcels, horse trails where sidewalks would be, and a working western character that runs from Old Norco to the hillside homes of Norco Hills. Landmarks like Pumpkin Rock, Ingalls Park, the SilverLakes Sports Complex, and Norco College anchor a community that does things its own way.",
       "The housing stock leans on 1960s–1980s single-story ranch homes: solid bones, generous footprints, and original kitchens and bathrooms that are overdue for finishes worthy of these properties. We open galley kitchens to family rooms, rebuild era-original bathrooms, run durable flooring that stands up to boots and dogs, and design additions that use Norco's big lots to expand outward — while respecting corral sightlines, trailer access, and the city's animal-keeping lot standards.",
-      "Construction Station is about 40 minutes from Norco via the 60 and I-15 — the same in-house crew that has built across the Inland Empire from our Yucaipa headquarters since 2008. We pull permits through the City of Norco Planning and Building Department and price every project as a fixed, line-item contract.",
+      "Construction Station is about 40 minutes from Norco via the 60 and I-15. We've built across the Inland Empire from our Yucaipa headquarters since 2008, mostly with our own W-2 crew, plus licensed specialty trades we manage. We pull permits through the City of Norco Planning and Building Department and price every project as a fixed, line-item contract.",
     ],
     faqs: [
       {
@@ -225,7 +225,7 @@ export const CITIES: City[] = [
     localContext: [
       "Eastvale is one of California's youngest cities — incorporated in 2010 and built almost entirely in one generation, as former dairy land became master-planned neighborhoods of two-story family homes between the late 1990s and mid-2010s. From the blocks around Harada Heritage Park to the homes near Eastvale Gateway and The Merge, the city has modern infrastructure everywhere and the same story in nearly every house: great bones, builder-grade finishes.",
       "That makes Eastvale the Inland Empire's best remodeling value story. Because the electrical, plumbing, and framing are modern, your budget goes to what you see — custom kitchens replacing the 2005 builder package, tub-to-shower conversions with frameless glass, whole-home LVP replacing original carpet and beige tile, and additions for families outgrowing the floor plan. Most Eastvale neighborhoods have HOAs, and we prepare and shepherd architectural-review submittals alongside city permits as standard practice.",
-      "Eastvale anchors the western edge of our service area, about 45 minutes from our Yucaipa headquarters via the 60. Same in-house crew, same fixed-price contracts, same standards we've kept across the Inland Empire since 2008.",
+      "Eastvale anchors the western edge of our service area, about 45 minutes from our Yucaipa headquarters via the 60. You get the same fixed-price contracts and the same standards we've kept across the Inland Empire since 2008.",
     ],
     faqs: [
       {
@@ -351,12 +351,12 @@ export const CITIES: City[] = [
     localContext: [
       "Cathedral City sits in the heart of the Coachella Valley between Palm Springs and Rancho Mirage, and it's the valley's value story: the same desert light, mountain views, and indoor-outdoor lifestyle at a friendlier price of entry. The Cathedral City Cove — the hillside grid of 1960s–1980s homes tucked against the Santa Rosa foothills — is the city's remodeling heartland, joined by Panorama, Dream Homes, and newer neighborhoods toward Rio Vista, with the revitalized downtown Arts & Entertainment District bringing fresh energy.",
       "Serving the Coachella Valley means building for the desert, and we do it as standard practice: porcelain and heat-rated LVP floors that stay cool through 110° summers, UV-stable finishes, quartz surfaces, and additions engineered to climate-zone-15 Title 24 requirements. In the Cove, hillside lots get honest structural attention — stepped foundations, drainage designed for foothill runoff — handled by our in-house engineering.",
-      "Because Cathedral City's neighborhood values keep rising, quality renovation returns more here per dollar than almost anywhere in the valley. We pull permits through Cathedral City Building and Safety and quote every project as a fixed line-item price — about an hour from our Yucaipa headquarters, on the same crew rotation as our Palm Springs and Palm Desert work.",
+      "Because Cathedral City's neighborhood values keep rising, quality renovation returns more here per dollar than almost anywhere in the valley. We pull permits through Cathedral City Building and Safety and quote every project as a fixed line-item price — about an hour from our Yucaipa headquarters, on the same schedule rotation as our Palm Springs and Palm Desert work.",
     ],
     faqs: [
       {
         q: "Does Construction Station serve Cathedral City?",
-        a: "Yes — Cathedral City is part of our regular Coachella Valley rotation, about an hour from our Yucaipa headquarters down I-10. Same in-house crew, same fixed-price contracts, and free in-home consultations.",
+        a: "Yes — Cathedral City is part of our regular Coachella Valley rotation, about an hour from our Yucaipa headquarters down I-10. You get the same fixed-price contracts and free in-home consultations, and the work is done mostly by our own W-2 crew, plus licensed specialty trades we manage.",
       },
       {
         q: "What remodeling services do you offer in Cathedral City?",

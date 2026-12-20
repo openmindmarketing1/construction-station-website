@@ -145,9 +145,10 @@ export default function RoomAdditionsPage() {
                 without giving up your neighborhood, school district, or
                 mortgage rate. We&rsquo;ve been adding rooms across the
                 Inland Empire since 2008 — Yucaipa, Redlands, Loma Linda,
-                Beaumont, Highland, and San Bernardino — and the same
-                Construction Station crew handles foundation, framing,
-                roofing, electrical, plumbing, drywall, and finish.
+                Beaumont, Highland, and San Bernardino. We run
+                foundation, framing, roofing, electrical, plumbing, drywall,
+                and finish as one project: mostly our own W-2 crew, plus
+                licensed specialty trades we manage.
               </p>
               <p className="text-navy/75 leading-[1.8] mb-5">
                 <strong className="text-navy">Master suite additions</strong>{" "}

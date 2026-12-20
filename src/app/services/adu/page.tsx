@@ -99,7 +99,7 @@ const STEPS = [
   {
     number: "04",
     title: "Construction",
-    description: "Same Construction Station crew handles foundation, framing, MEP, drywall, and finish — start to keys.",
+    description: "We build it mostly with our own W-2 crew, plus licensed specialty trades we manage, from foundation and framing through MEP, drywall, and finish.",
   },
   {
     number: "05",

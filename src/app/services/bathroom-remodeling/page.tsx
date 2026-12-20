@@ -223,7 +223,7 @@ export default function BathroomRemodelingPage() {
               <p className="text-navy/75 leading-[1.8]">
                 Whether you&rsquo;re finishing a guest bath for resale or
                 building the spa-like primary suite you&rsquo;ve sketched
-                for a decade, we bring the same crew, same standards, and
+                for a decade, we bring the same standards and the
                 same warranty to every job.
               </p>
             </div>

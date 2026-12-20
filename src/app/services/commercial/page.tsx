@@ -182,7 +182,7 @@ export default function CommercialPage() {
             <div className="col-span-12 md:col-span-9 prose prose-lg max-w-none">
               <p className="text-navy/85 text-lg leading-[1.7] mb-6">
                 Construction Station has been serving commercial clients across
-                the Inland Empire since 2008. The same licensed team, the same
+                the Inland Empire since 2008. The same licensed contractor, the same
                 permitting discipline, and the same accountability
                 approach we apply to residential work comes standard on every
                 commercial project — from a 500 sq ft suite refresh in Redlands

@@ -220,7 +220,7 @@ export default function OutdoorLivingPage() {
                 Whether you&rsquo;re adding a simple alumawood cover to
                 shade the back slider or building a full outdoor living
                 suite with cover, kitchen, fire feature, and lighting, we
-                bring the same crew, same standards, and same warranty.
+                bring the same standards and the same warranty.
               </p>
             </div>
           </div>

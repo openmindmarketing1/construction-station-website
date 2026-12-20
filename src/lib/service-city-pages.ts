@@ -77,7 +77,7 @@ export const SERVICE_CITY_SERVICES: ServiceCityService[] = [
       "Custom cabinetry, quartz countertops, islands, and full-gut kitchen transformations.",
     intro: [
       "The kitchen is where a remodel earns its keep — it's the room you use every day and the first thing an appraiser and a buyer look at. Construction Station has been designing and building kitchens across Southern California since 2008, from focused cabinet-and-countertop refreshes to full-gut transformations with wall removals, new islands, and all-new electrical and plumbing.",
-      "Every kitchen starts with a free in-home design session. We measure the space, talk through how your family actually cooks and gathers, and follow up with a written, fixed-price proposal — no allowances that balloon later, no surprise change orders. The same licensed crew that demos your kitchen installs the last cabinet pull.",
+      "Every kitchen starts with a free in-home design session. We measure the space, talk through how your family actually cooks and gathers, and follow up with a written, fixed-price proposal — no allowances that balloon later, no surprise change orders. From demo to the last cabinet pull, the work is done mostly by our own W-2 crew, plus licensed specialty trades we manage.",
     ],
     included: [
       { title: "Custom Cabinetry", blurb: "Semi-custom and full-custom cabinet lines, soft-close hardware, and storage built around how you cook." },
@@ -118,7 +118,7 @@ export const SERVICE_CITY_SERVICES: ServiceCityService[] = [
       "Walk-in showers, freestanding tubs, and spa-quality primary bath renovations.",
     intro: [
       "Bathrooms are the highest-stakes rooms in a remodel: the most waterproofing, the most trades in the smallest space, and the most visible difference between careful work and shortcuts. Construction Station builds bathrooms the way they should be built — proper shower pans and waterproof membranes behind the tile, pressure-tested plumbing, and ventilation sized for the room.",
-      "Whether it's converting a never-used tub into a walk-in shower, rebuilding a hall bath for kids, or creating a true spa-style primary suite with a freestanding tub and heated floors, one licensed crew handles demolition through the final bead of caulk.",
+      "Whether it's converting a never-used tub into a walk-in shower, rebuilding a hall bath for kids, or creating a true spa-style primary suite with a freestanding tub and heated floors, we manage the job from demolition through the final bead of caulk.",
     ],
     included: [
       { title: "Walk-In Showers", blurb: "Curbless and low-curb showers with frameless glass, bench seating, and full waterproof membrane systems." },
@@ -159,7 +159,7 @@ export const SERVICE_CITY_SERVICES: ServiceCityService[] = [
       "Hardwood, LVP, laminate, carpet, and tile, installed by professional installers we've worked with for years, under our license (CSLB #1108879).",
     intro: [
       "The right flooring transforms a house; the wrong installation ruins it. Construction Station is a full-service flooring contractor — not a big-box install crew. We remove your existing floors, diagnose and level the subfloor, install moisture barriers where they're needed, lay your chosen material to manufacturer spec, and finish with baseboards, thresholds, and transitions that look like they were always there.",
-      "We install hardwood and engineered wood, luxury vinyl plank (LVP), laminate, carpet, and porcelain or natural stone tile — and we'll tell you honestly which material belongs in which room, because we're the same team that builds kitchens and bathrooms around those floors.",
+      "We install hardwood and engineered wood, luxury vinyl plank (LVP), laminate, carpet, and porcelain or natural stone tile — and we'll tell you honestly which material belongs in which room, because we also build the kitchens and bathrooms around those floors.",
     ],
     included: [
       { title: "Luxury Vinyl Plank (LVP)", blurb: "100% waterproof planks from COREtec, Shaw, Pergo, and Karndean — the region's most popular floor." },
@@ -217,7 +217,7 @@ export const SERVICE_CITY_SERVICES: ServiceCityService[] = [
       },
       {
         q: `How long does a room addition take in ${city.name}?`,
-        a: `Plan on 3–6 months from signed contract to final inspection for a typical ${city.name} addition: 6–10 weeks for design, engineering, and permits, then 10–16 weeks of construction. Second-story additions run longer. We provide a written schedule and keep the same crew on your project throughout.`,
+        a: `Plan on 3–6 months from signed contract to final inspection for a typical ${city.name} addition: 6–10 weeks for design, engineering, and permits, then 10–16 weeks of construction. Second-story additions run longer. We provide a written schedule and keep one project manager on your project throughout.`,
       },
       {
         q: `Do I need a permit for a room addition in ${city.name}?`,
@@ -332,7 +332,7 @@ export const SERVICE_CITY_PROFILES: ServiceCityProfile[] = [
     cityIntro:
       "Eastvale incorporated in 2010, making it one of the youngest cities in California, and it grew almost entirely in one generation — former dairy land transformed into master-planned neighborhoods of two-story family homes between the late 1990s and mid-2010s. That gives Eastvale a housing stock unlike its neighbors: nearly every home has modern electrical, modern plumbing, and an HOA — and nearly every home also has the same builder-grade kitchen, baths, and flooring it was sold with. From the neighborhoods around Harada Heritage Park to the homes near Eastvale Gateway and The Merge, the city is entering its first big remodel cycle, and the difference between builder-grade and custom is dramatic.",
     proximity:
-      "Eastvale anchors the western edge of our Inland Empire service area, about 45 minutes from our Yucaipa headquarters via the 60 — the same in-house crew, the same standards.",
+      "Eastvale anchors the western edge of our Inland Empire service area, about 45 minutes from our Yucaipa headquarters via the 60, with the same standards we keep close to home.",
     permitNote: "the City of Eastvale's Building and Safety Division",
     angles: {
       "kitchen-remodeling":
@@ -344,7 +344,7 @@ export const SERVICE_CITY_PROFILES: ServiceCityProfile[] = [
       "room-additions":
         "Eastvale families rarely add on because the house is failing — they add on because they're growing faster than the floor plan. The most common projects are downstairs bedroom-and-bath additions for multi-generational living, extended great rooms opening to the yard, and loft-to-bedroom conversions. Eastvale's HOAs add an architectural-review step to most additions, and we prepare and shepherd that submittal alongside the city permit so both approvals move in parallel.",
       "general-contractor":
-        "Eastvale homeowners tend to hire a general contractor for whole-home refreshes: flooring, kitchen, baths, and paint executed as one coordinated project on a 2005-era home that's structurally excellent but stylistically frozen at purchase. Running it as a single project with one crew costs less and finishes months faster than hiring trades piecemeal — and we handle the HOA architectural paperwork that most Eastvale communities require for anything visible from the street.",
+        "Eastvale homeowners tend to hire a general contractor for whole-home refreshes: flooring, kitchen, baths, and paint executed as one coordinated project on a 2005-era home that's structurally excellent but stylistically frozen at purchase. Running it as a single project with one contractor costs less and finishes months faster than hiring trades piecemeal — and we handle the HOA architectural paperwork that most Eastvale communities require for anything visible from the street.",
     },
     serviceFaq: {
       "kitchen-remodeling": {
@@ -386,13 +386,13 @@ export const SERVICE_CITY_PROFILES: ServiceCityProfile[] = [
       "kitchen-remodeling":
         "Perris kitchens split into two very different projects. In the older neighborhoods near downtown, a kitchen remodel is the right moment to modernize what's behind the walls — many pre-1980 homes need a panel upgrade or circuit additions to support modern appliances, and we fold that into the project while the walls are open. In May Ranch, Villages of Avalon, and the newer tracts, it's the classic builder-grade-to-custom upgrade: full-height cabinets, quartz, an island that actually anchors the great room. Either way, Perris's strong price-to-value market means a well-built kitchen returns more at appraisal here than in most of the region.",
       "bathroom-remodeling":
-        "In Perris's older housing stock, bathroom remodels frequently double as plumbing renewals — original galvanized supply lines are still hiding in pre-1970s homes near downtown, and replacing them while the walls are already open costs a fraction of doing it later. In the newer subdivisions, the work is cosmetic-to-luxury: tub-to-shower conversions, quartz-topped double vanities, and porcelain tile replacing builder fiberglass. Both versions get the same waterproofing standards and the same in-house crew.",
+        "In Perris's older housing stock, bathroom remodels frequently double as plumbing renewals — original galvanized supply lines are still hiding in pre-1970s homes near downtown, and replacing them while the walls are already open costs a fraction of doing it later. In the newer subdivisions, the work is cosmetic-to-luxury: tub-to-shower conversions, quartz-topped double vanities, and porcelain tile replacing builder fiberglass. Both versions get the same waterproofing standards.",
       flooring:
         "Perris summers regularly push past 100°F, and hard-surface flooring is the practical answer — tile and LVP stay cooler underfoot, handle swamp-cooler-to-AC humidity swings, and shrug off the dust that comes with a fast-growing city still surrounded by open land. Whole-home LVP is our most requested Perris project, replacing tired carpet and mismatched tile in one pass. In older homes we check subfloors carefully; decades of settling near downtown often call for leveling that makes the new floor look — and last — dramatically better.",
       "room-additions":
         "Perris has some of the Inland Empire's most favorable addition economics: land is generous, many lots in the established neighborhoods are 7,200 sq ft or larger, and the cost of adding a bedroom or primary suite is far below the cost of trading up in today's market. Growing families in May Ranch and Villages of Avalon add downstairs bedrooms for relatives; owners of older homes near downtown add primary suites their floor plans never had. We design to match — stucco, roofline, and window proportions — so the addition reads original.",
       "general-contractor":
-        "A general contractor in Perris has to be fluent in two building eras at once: 1950s bungalows with undocumented past 'improvements' that need careful discovery, and 2015-plus tract homes where the challenge is upgrading finishes without voiding builder warranties. Construction Station runs both kinds of projects weekly across the Inland Empire. One crew, one fixed-price contract, and permits handled through the City of Perris from submittal to final.",
+        "A general contractor in Perris has to be fluent in two building eras at once: 1950s bungalows with undocumented past 'improvements' that need careful discovery, and 2015-plus tract homes where the challenge is upgrading finishes without voiding builder warranties. Construction Station runs both kinds of projects weekly across the Inland Empire. One contractor, one fixed-price contract, and permits handled through the City of Perris from submittal to final.",
     },
     serviceFaq: {
       "kitchen-remodeling": {
@@ -441,7 +441,7 @@ export const SERVICE_CITY_PROFILES: ServiceCityProfile[] = [
       "room-additions":
         "Additions in Palm Springs live or die on rooflines. The city's flat and low-slung butterfly roofs make a badly matched addition instantly visible, so we design extensions that continue the original geometry — and where the home sits in a historic district or is a Class 1 site, we manage the design review that comes with it. Casita additions and great-room expansions with multi-slide glass walls to the pool are the signature projects, engineered to climate-zone-15 Title 24 requirements with cooling loads calculated honestly for the desert.",
       "general-contractor":
-        "General contracting in Palm Springs spans full restorations of Alexander-era homes, whole-home updates of 1970s–1990s properties, and investor renovations on vacation-rental timelines. It demands things generic contractors miss: familiarity with historic-district review, desert-rated mechanical sizing, materials that survive the sun, and scheduling that works around the October-to-May season when owners and guests are in residence. Construction Station serves the Coachella Valley with the same in-house crew model we've run in the Inland Empire since 2008.",
+        "General contracting in Palm Springs spans full restorations of Alexander-era homes, whole-home updates of 1970s–1990s properties, and investor renovations on vacation-rental timelines. It demands things generic contractors miss: familiarity with historic-district review, desert-rated mechanical sizing, materials that survive the sun, and scheduling that works around the October-to-May season when owners and guests are in residence. Construction Station serves the Coachella Valley the way we've worked in the Inland Empire since 2008: mostly our own W-2 crew, plus licensed specialty trades we manage.",
     },
     serviceFaq: {
       "kitchen-remodeling": {
