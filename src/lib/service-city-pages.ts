@@ -82,7 +82,7 @@ export const SERVICE_CITY_SERVICES: ServiceCityService[] = [
     included: [
       { title: "Custom Cabinetry", blurb: "Semi-custom and full-custom cabinet lines, soft-close hardware, and storage built around how you cook." },
       { title: "Countertops & Backsplash", blurb: "Quartz, granite, and porcelain surfaces with full-height backsplash and waterfall island options." },
-      { title: "Layout & Wall Removals", blurb: "Open-concept conversions with engineered beams, permits, and structural calcs handled in-house." },
+      { title: "Layout & Wall Removals", blurb: "Open-concept conversions with engineered beams. We coordinate the structural engineering and handle the permits." },
       { title: "Lighting & Electrical", blurb: "Recessed lighting, under-cabinet LEDs, dedicated appliance circuits, and panel upgrades where needed." },
       { title: "Plumbing & Fixtures", blurb: "Sink and faucet relocations, pot fillers, and new supply and drain lines run to code." },
       { title: "Flooring & Finish", blurb: "Tile, LVP, or hardwood flooring plus paint, trim, and final detailing — one contract, one warranty." },
@@ -206,7 +206,7 @@ export const SERVICE_CITY_SERVICES: ServiceCityService[] = [
       { title: "Bedroom & Suite Additions", blurb: "Extra bedrooms and full primary suites with baths and walk-in closets." },
       { title: "Family & Great Rooms", blurb: "Open living space additions that flow into the existing kitchen and dining areas." },
       { title: "Second-Story Additions", blurb: "Full and partial second stories where lot coverage is tight but square footage isn't." },
-      { title: "Design & Engineering", blurb: "Architectural drawings, structural calcs, and Title 24 energy compliance done in-house." },
+      { title: "Design & Engineering", blurb: "We coordinate the architectural drawings, structural engineering, and Title 24 energy compliance for your project." },
       { title: "Permits & Inspections", blurb: "We submit, manage plan check, and walk every city inspection through final." },
       { title: "Seamless Matching", blurb: "Rooflines, stucco texture, siding, and interior finishes matched so the addition doesn't read as one." },
     ],
@@ -487,7 +487,7 @@ export const SERVICE_CITY_PROFILES: ServiceCityProfile[] = [
       flooring:
         "Cathedral City floors follow desert logic — porcelain tile and heat-rated LVP that stay cool through 110° summers and handle the fine sand that finds its way into every Coachella Valley home. Whole-home flooring swaps are the most common project here: pulling a patchwork of 1980s carpet, parquet, and tile from a Cove home and running one continuous pale plank or large-format porcelain floor transforms the space more per dollar than any other single upgrade.",
       "room-additions":
-        "Cathedral City additions punch above their weight because land and neighborhood pricing leave room to build value. Primary-suite additions on Cove homes — many of which were built with modest bedroom wings — are the signature project, followed by casita additions that serve as guest quarters or rental space. Hillside lots in the Cove need real structural attention to slope and drainage, which our in-house engineering handles, and everything is built to climate-zone-15 Title 24 energy requirements.",
+        "Cathedral City additions punch above their weight because land and neighborhood pricing leave room to build value. Primary-suite additions on Cove homes — many of which were built with modest bedroom wings — are the signature project, followed by casita additions that serve as guest quarters or rental space. Hillside lots in the Cove need real structural attention to slope and drainage, so we coordinate the structural engineering for the project, and everything is built to climate-zone-15 Title 24 energy requirements.",
       "general-contractor":
         "Cathedral City is where Coachella Valley investors and homeowners get the most renovation for the money, and our general-contracting work here reflects it: whole-home updates of Cove properties, pre-sale renovations, and phased remodels that take a dated house to desert-modern over a season or two. Desert-rated materials as standard practice, and permits handled through Cathedral City Building and Safety from submittal to final. Our own W-2 crew, plus trusted licensed subs when a specialty trade is needed.",
     },

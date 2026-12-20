@@ -204,7 +204,7 @@ export const CITIES: City[] = [
       },
       {
         q: "Can you remodel an older Norco ranch home?",
-        a: "That's our favorite kind of Norco project. Most 1960s–1980s ranch homes here have great bones — we open up closed floor plans with engineered beams, modernize electrical panels and plumbing while walls are open, and match new work to the home's original character. Structural engineering and permits are handled in-house.",
+        a: "That's our favorite kind of Norco project. Most 1960s–1980s ranch homes here have great bones — we open up closed floor plans with engineered beams, modernize electrical panels and plumbing while walls are open, and match new work to the home's original character. We coordinate the structural engineering and handle the permits.",
       },
       {
         q: "Are you licensed and insured for work in Norco?",
@@ -350,7 +350,7 @@ export const CITIES: City[] = [
       "Cathedral City contractor for kitchens, baths, flooring, ADUs & additions. Cathedral City remodeling with desert-rated materials & fixed pricing. (909) 797-6333.",
     localContext: [
       "Cathedral City sits in the heart of the Coachella Valley between Palm Springs and Rancho Mirage, and it's the valley's value story: the same desert light, mountain views, and indoor-outdoor lifestyle at a friendlier price of entry. The Cathedral City Cove — the hillside grid of 1960s–1980s homes tucked against the Santa Rosa foothills — is the city's remodeling heartland, joined by Panorama, Dream Homes, and newer neighborhoods toward Rio Vista, with the revitalized downtown Arts & Entertainment District bringing fresh energy.",
-      "Serving the Coachella Valley means building for the desert, and we do it as standard practice: porcelain and heat-rated LVP floors that stay cool through 110° summers, UV-stable finishes, quartz surfaces, and additions engineered to climate-zone-15 Title 24 requirements. In the Cove, hillside lots get honest structural attention — stepped foundations, drainage designed for foothill runoff — handled by our in-house engineering.",
+      "Serving the Coachella Valley means building for the desert, and we do it as standard practice: porcelain and heat-rated LVP floors that stay cool through 110° summers, UV-stable finishes, quartz surfaces, and additions engineered to climate-zone-15 Title 24 requirements. In the Cove, hillside lots get honest structural attention — stepped foundations, drainage designed for foothill runoff — with structural engineering we coordinate for the project.",
       "Because Cathedral City's neighborhood values keep rising, quality renovation returns more here per dollar than almost anywhere in the valley. We pull permits through Cathedral City Building and Safety and quote every project as a fixed line-item price — about an hour from our Yucaipa headquarters, on the same schedule rotation as our Palm Springs and Palm Desert work.",
     ],
     faqs: [
