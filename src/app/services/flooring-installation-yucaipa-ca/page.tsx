@@ -227,6 +227,9 @@ export default async function FlooringInstallationPage() {
                 </strong>
                 . Prefer to choose at home? We bring samples to you, from
                 hundreds of hardwood, LVP, laminate, carpet, and tile options.
+                The showroom carries Shaw and Mohawk carpet and hard-surface
+                flooring, plus other lines, and our main tile suppliers are
+                Daltile and Arizona Tile, along with other brands.
                 Founded in 2008 as Carpet Station; now Construction Station
                 Flooring and Design. Our flooring side still operates as
                 Carpet Station. Hours and directions are on our{" "}

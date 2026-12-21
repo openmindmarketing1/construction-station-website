@@ -81,7 +81,7 @@ const FAQS = [
   },
   {
     q: "What tile options do you recommend for bathrooms?",
-    a: "For bathroom floors, we recommend slip-resistant porcelain tile with a coefficient of friction (COF) of 0.42 or higher — large-format 12×24 or 24×24 looks contemporary and is easy to maintain. For shower walls, rectified porcelain in 12×24 or 12×48 plank format is our most popular choice — minimal grout lines, consistent appearance, easy to clean. Natural stone (marble, travertine) is beautiful but requires periodic sealing. Subway tile (3×6 or 4×8) is a classic, budget-friendly option. Mosaic tile works well for shower floors where smaller pieces accommodate the slope to the drain. We carry samples from multiple distributors and bring options to match your aesthetic and budget.",
+    a: "For bathroom floors, we recommend slip-resistant porcelain tile with a coefficient of friction (COF) of 0.42 or higher — large-format 12×24 or 24×24 looks contemporary and is easy to maintain. For shower walls, rectified porcelain in 12×24 or 12×48 plank format is our most popular choice — minimal grout lines, consistent appearance, easy to clean. Natural stone (marble, travertine) is beautiful but requires periodic sealing. Subway tile (3×6 or 4×8) is a classic, budget-friendly option. Mosaic tile works well for shower floors where smaller pieces accommodate the slope to the drain. Our main tile suppliers are Daltile and Arizona Tile, along with other brands, and we bring samples to match your aesthetic and budget.",
   },
   {
     q: "How do I choose a shower system?",
