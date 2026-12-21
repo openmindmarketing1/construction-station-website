@@ -1,3 +1,5 @@
+import { PRICES, PRICE_NOTE } from "@/lib/prices";
+
 export type RegionKey =
   | "ie-core"
   | "high-desert"
@@ -52,6 +54,13 @@ export type ADUCity = {
   // the regulations start. Under 100 words, one CTA. Highland only for now
   // (2026-10-02); see services/adu/[city]/page.tsx.
   builderIntro?: string;
+  // Optional hero paragraph in place of the generic "Everything you need to
+  // know…" line (Temecula, 2026-12-21).
+  heroIntro?: string;
+  // Optional headed paragraphs after the quick-stats bar, and FAQs after the
+  // shared ones (visible list and FAQPage data).
+  extraSections?: { heading: string; body: string }[];
+  extraFaqs?: { q: string; a: string }[];
   // Optional H1 override for a city whose seoTitle leads with "ADU Builder":
   // the H1 then matches the title instead of reading "ADU Regulations in …".
   // The regulations content below stays. Highland only (2026-11-29).
@@ -182,12 +191,30 @@ const BASE_CITIES: Omit<ADUCity, "regionKey" | "preApprovedPlans">[] = [
     // searcher wants (a builder), description states services + CTA.
     // "Since 2008" and the license number are two separate facts, never tied
     // together in one clause (Greg).
-    seoTitle: "ADU Builder in Highland, CA — Design, Permits & Build | Construction Station",
+    // 2026-12-21: the owner-approved Page Doctor update (title, description,
+    // opening, cost and permit sections, consultation FAQ).
+    seoTitle: "ADU Builder Highland, CA | Design, Permits & Build",
     h1: "ADU Builder in Highland, CA",
     seoDescription:
-      "ADU builder in Highland, CA — design, City of Highland permits, and construction under one contract. Serving the Inland Empire since 2008. CSLB #1108879. Free 3D rendering & line-item quote.",
+      "ADU contractors in Highland, CA. Design, permits & construction—one contract. Licensed CSLB #1108879. Free 3D rendering & estimate. Call (909) 797-6333.",
     builderIntro:
-      "Construction Station builds ADUs in Highland from design through final inspection — one company, one fixed-price contract, one warranty. Serving the Inland Empire since 2008. CSLB #1108879, bonded and insured. We verify whether your parcel falls under Highland or San Bernardino County rules before drawing plans, and provide a free 3D rendering and line-item quote before any money changes hands.",
+      "Construction Station builds ADUs in Highland from design through move-in — detached, garage conversion, and Junior ADUs up to 1,200 sq ft. We handle permits, 3D design rendering, and construction under one fixed-price contract. Licensed General Contractor CSLB #1108879. Serving the Inland Empire since 2008.",
+    extraSections: [
+      {
+        heading: "What Does an ADU Cost in Highland?",
+        body: `ADUs in Highland typically run ${PRICES.perSqFt}, all-in: design, permits, and construction, including a panel upgrade if needed. Agency fees or a new meter are listed in your estimate. ${PRICE_NOTE}`,
+      },
+      {
+        heading: "How Do We Handle Permits?",
+        body: "Construction Station manages the entire permitting process, from application through final inspection.",
+      },
+    ],
+    extraFaqs: [
+      {
+        q: "What happens during the free consultation?",
+        a: "A project coordinator visits your home, assesses your parcel, reviews your ideas, and follows up within 5 business days with a written line-item estimate and 3D rendering. No obligation, no high-pressure sales pitch.",
+      },
+    ],
   },
   {
     slug: "calimesa",
@@ -661,6 +688,16 @@ const BASE_CITIES: Omit<ADUCity, "regionKey" | "preApprovedPlans">[] = [
       "Temecula sits at the southern end of the Temecula Valley and is the cultural and economic anchor of the southwest Inland Empire — wine country, Old Town, Pechanga Resort, the Promenade, and a substantial professional commuter base working in San Diego County via the 15. The city has the most detailed local ADU ordinance in our service area: ADUs must bear the same street address as the primary residence with a 'Unit 2' identifier, water and sewer letters of service availability are required before the building permit is issued, short-term rentals under 30 days are prohibited (and enforced), and ADU exterior design must match the primary residence. Construction Station handles the address coordination with the city, requests the water and sewer letters from EMWD and RCWD, and coordinates the design-matching requirements with the architect as part of the standard ADU package.",
     whyBuild:
       "Temecula has the strongest ADU rental economics of any city in the southwest Inland Empire. The professional commuter base working in San Diego County, the substantial Pechanga Resort and Temecula Valley Wine Country workforce, and the broader tourism economy all support premium long-term ADU rents. Temecula property values consistently rank among the highest in Riverside County, which means ADU appraisal lift in absolute dollar terms is among the best in our service area. The 25 ft attached-ADU height allowance enables real two-story room-addition ADUs on existing two-story homes — a particularly useful option in the Vintage Hills, Redhawk, and Crowne Hill neighborhoods. The water and sewer letter requirement is a process step rather than a roadblock, and Construction Station handles those requests as standard procedure on every Temecula project.",
+    // 2026-12-21: the owner-approved Page Doctor update.
+    seoTitle: "Temecula ADU Laws & Costs | Construction Station",
+    heroIntro:
+      "Building an ADU in Temecula follows California state law plus local rules unique to the city. Here's what Temecula requires, what it costs, and how long permits take.",
+    extraFaqs: [
+      {
+        q: "How long does a Temecula ADU take to build?",
+        a: "Permits take about 60 days under California law. After that, the construction timeline depends on the scope of your project. We put your completion date in writing in the contract.",
+      },
+    ],
   },
   {
     slug: "palm-springs",

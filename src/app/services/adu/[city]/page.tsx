@@ -190,6 +190,7 @@ function buildFaqs(city: ADUCity) {
       q: `Does Construction Station build ADUs in ${city.name}?`,
       a: `Yes. Construction Station is a licensed California general contractor and has been building ADUs across the Inland Empire, Temecula Valley, Desert, and Orange County–adjacent communities. In business since 2008. CSLB ${CS.license}. We handle the entire ${city.name} project — feasibility, design, structural engineering, permits, construction, and final inspection — under one fixed-price contract and one warranty.`,
     },
+    ...(city.extraFaqs ?? []),
   ];
 }
 
@@ -312,8 +313,8 @@ export default async function ADUCityPage({
             )}
           </h1>
           <p className="text-white/80 text-base md:text-lg max-w-3xl mb-9 leading-relaxed">
-            Everything you need to know about building an ADU in {city.name} —
-            size limits, setbacks, permits, and costs.
+            {city.heroIntro ??
+              `Everything you need to know about building an ADU in ${city.name} — size limits, setbacks, permits, and costs.`}
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
             <BookingLink
@@ -375,6 +376,24 @@ export default async function ADUCityPage({
           </div>
         </div>
       </section>
+
+      {/* 2.5 EXTRA SECTIONS — optional, city.extraSections */}
+      {city.extraSections && (
+        <section className="bg-cream py-16 lg:py-20">
+          <div className="max-w-4xl mx-auto px-5 lg:px-10 space-y-10">
+            {city.extraSections.map((s) => (
+              <div key={s.heading}>
+                <h2 className="font-display text-navy text-3xl md:text-4xl leading-tight mb-4">
+                  {s.heading}
+                </h2>
+                <p className="text-navy/80 text-base md:text-lg leading-relaxed">
+                  {s.body}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* 3. HOW MANY ADUs */}
       <section className="bg-white py-20 lg:py-24">
