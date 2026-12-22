@@ -176,7 +176,7 @@ function buildFaqs(city: ADUCity) {
     },
     {
       q: `How long does it take to get an ADU permit in ${city.name}?`,
-      a: `California state law caps ADU plan-check review at 60 days, and ${city.name} processes ADU permits within that window. Total time from signed contract to permit-in-hand typically runs 8–14 weeks, including design, structural engineering, Title 24 energy compliance, and any plan-check corrections. Construction begins immediately after the permit is issued.`,
+      a: `California state law caps ADU plan-check review at 60 days, and ${city.name} processes ADU permits within that window. Construction begins immediately after the permit is issued.`,
     },
     {
       q: `Can I rent my ADU in ${city.name}?`,
@@ -188,7 +188,7 @@ function buildFaqs(city: ADUCity) {
     },
     {
       q: `Does Construction Station build ADUs in ${city.name}?`,
-      a: `Yes. Construction Station is a licensed California general contractor and has been building ADUs across the Inland Empire, Temecula Valley, Desert, and Orange County–adjacent communities. In business since 2008. CSLB ${CS.license}. We handle the entire ${city.name} project — feasibility, design, structural engineering, permits, construction, and final inspection — under one fixed-price contract and one warranty.`,
+      a: `Yes. Construction Station is a licensed California general contractor and has been building ADUs across the Inland Empire, Temecula Valley, Desert, and Orange County–adjacent communities. In business since 2008. CSLB ${CS.license}. We handle the entire ${city.name} project — feasibility, design, structural engineering, permits, construction, and final inspection — under one fixed-price contract.`,
     },
     ...(city.extraFaqs ?? []),
   ];

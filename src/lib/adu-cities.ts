@@ -198,7 +198,7 @@ const BASE_CITIES: Omit<ADUCity, "regionKey" | "preApprovedPlans">[] = [
     seoDescription:
       "ADU contractors in Highland, CA. Design, permits & construction—one contract. Licensed CSLB #1108879. Free 3D rendering & estimate. Call (909) 797-6333.",
     builderIntro:
-      "Construction Station builds ADUs in Highland from design through move-in — detached, garage conversion, and Junior ADUs up to 1,200 sq ft. We handle permits, 3D design rendering, and construction under one fixed-price contract. Licensed General Contractor CSLB #1108879. Serving the Inland Empire since 2008.",
+      "Construction Station builds ADUs in Highland from design through move-in — detached ADUs up to 1,200 sq ft, garage conversions, and Junior ADUs. We handle permits, 3D design rendering, and construction under one fixed-price contract. Licensed General Contractor CSLB #1108879. Serving the Inland Empire since 2008.",
     extraSections: [
       {
         heading: "What Does an ADU Cost in Highland?",
